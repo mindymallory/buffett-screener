@@ -63,6 +63,18 @@ def load_env() -> None:
             if "=" in line and not line.lstrip().startswith("#"):
                 k, v = line.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+    # A Windows user variable set with `setx` reaches new processes, but not ones whose parent
+    # started earlier (a long-running app). Read it from the registry in that case.
+    if sys.platform == "win32" and not os.environ.get("SEC_USER_AGENT"):
+        try:
+            import winreg
+
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as key:
+                value, _ = winreg.QueryValueEx(key, "SEC_USER_AGENT")
+            if value:
+                os.environ["SEC_USER_AGENT"] = str(value)
+        except OSError:
+            pass
 
 
 def git(*args: str, check: bool = True) -> str:

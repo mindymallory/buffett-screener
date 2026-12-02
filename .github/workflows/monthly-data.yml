@@ -1,0 +1,103 @@
+name: Monthly data run
+
+# Screens every exchange-listed US company on SEC data, shortlists 25, writes dossiers, and
+# pushes them. The Claude routine "Buffett Screener Monthly" judges the shortlist later that day.
+on:
+  schedule:
+    - cron: "17 11 1-7 * *"   # 11:17 UTC on days 1-7; stops early once the month's shortlist exists
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rerun even if this month's shortlist exists"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Run without committing or pushing"
+        type: boolean
+        default: false
+      limit:
+        description: "Screen only a random sample of this many tickers (blank for all)"
+        type: string
+        default: ""
+      probe:
+        description: "Only test whether Yahoo serves prices to GitHub's servers"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-data
+  cancel-in-progress: false
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide whether there is work
+        id: check
+        env:
+          FORCE: ${{ inputs.force }}
+          PROBE: ${{ inputs.probe }}
+        run: |
+          month=$(date -u +%Y-%m)
+          echo "month=$month" >> "$GITHUB_OUTPUT"
+          if [ -f "shortlists/$month/shortlist.json" ] && [ "$FORCE" != "true" ] && [ "$PROBE" != "true" ]; then
+            echo "Shortlist for $month already exists; nothing to do."
+            echo "work=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "work=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.work == 'true'
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install
+        if: steps.check.outputs.work == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Probe Yahoo prices
+        if: steps.check.outputs.work == 'true' && inputs.probe
+        run: python -m screener.probe
+
+      - name: Restore SEC download cache
+        if: steps.check.outputs.work == 'true' && !inputs.probe
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: sec-cache-${{ steps.check.outputs.month }}
+          restore-keys: sec-cache-
+
+      - name: Run the screen
+        if: steps.check.outputs.work == 'true' && !inputs.probe
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FORCE: ${{ inputs.force }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          args=()
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--no-git); fi
+          if [ -n "$LIMIT" ]; then args+=(--limit "$LIMIT"); fi
+          python -m screener.run_monthly "${args[@]}"
+
+      - name: Keep the log
+        if: always() && steps.check.outputs.work == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-log-${{ github.run_id }}
+          path: logs/
+          if-no-files-found: ignore
+          retention-days: 30
