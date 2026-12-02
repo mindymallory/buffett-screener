@@ -1,6 +1,8 @@
 # Buffett Screener
 
-Buffett said he read the Moody's manuals page by page, looking for good small businesses at silly prices, and that on small sums he could earn 50% a year. This repo is a shortcut to that habit. Every month a laptop job reads up to ten years of SEC financials for every exchange-listed US company and writes dossiers on the 25 that score best. A Claude routine then reads those dossiers the way an analyst would, throws out the ones that don't deserve your time, and picks five for you to research yourself.
+Buffett said he read the Moody's manuals page by page, looking for good small businesses at silly prices, and that on small sums he could earn 50% a year. This repo is a shortcut to that habit. Every month a GitHub Actions job reads up to ten years of SEC financials for every exchange-listed US company and writes dossiers on the 25 that score best. A Claude routine then reads those dossiers the way an analyst would, throws out the ones that don't deserve your time, and picks five for you to research yourself.
+
+**Latest picks on the web:** [mindymallory.com/buffett-screener](http://mindymallory.com/buffett-screener/). This repo and that page are public.
 
 These are research leads for your own due diligence, not investment advice.
 
@@ -14,7 +16,8 @@ No picks yet. The first monthly run will fill this in.
 
 | What | Where |
 |---|---|
-| The five picks, with the reasoning | `reports/YYYY-MM.md` (also on the web page, if enabled) |
+| The five picks, at a glance | [the web page](http://mindymallory.com/buffett-screener/) |
+| The five picks, with the reasoning | `reports/YYYY-MM.md` |
 | The 25 dossiers the judge read | `shortlists/YYYY-MM/` |
 | Every eligible company, all metrics and scores | `results/YYYY-MM/eligible.csv` |
 | Every company screened and why it was dropped | `results/YYYY-MM/screened.csv` |
@@ -71,24 +74,24 @@ There is no historical backtest, on purpose. Free price data leaves out companie
 
 ## How it runs
 
-Nothing runs on your laptop.
+Everything runs in the cloud, in three steps:
 
-- **GitHub Actions, days 1 through 7 at 11:17 UTC.** The [Monthly data run](.github/workflows/monthly-data.yml) workflow screens the market, writes the shortlist and dossiers, updates the track record, and commits. It takes about half an hour. Runs after the first successful one each month stop within a minute. SEC downloads are cached between months. Each run's log is kept as an artifact for 30 days.
-- **Claude routine, days 1 through 10 at 18:00 UTC** (1 PM Eastern in winter, 2 PM in summer). "Buffett Screener Monthly" judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+1. **GitHub Actions, days 1 through 7 at 11:17 UTC.** The [Monthly data run](.github/workflows/monthly-data.yml) workflow screens the market, writes the shortlist and dossiers, updates the track record, and commits. Once a month's run has succeeded, later runs that month stop within a minute. SEC downloads are cached between months. Each run's log is kept as an artifact for 30 days.
+2. **Claude routine, days 1 through 10 at 18:00 UTC** (1 PM Eastern in winter, 2 PM in summer). "Buffett Screener Monthly" judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+3. **GitHub Pages** rebuilds the web page from the `docs` folder whenever either step commits.
 
-To run it by hand, open the repo's **Actions** tab, choose **Monthly data run**, and click **Run workflow**. Tick "force" to redo a month, "dry run" to skip committing, or enter a "limit" to try a small sample. From a terminal:
+To run the data step by hand, open the repo's **Actions** tab, choose **Monthly data run**, and click **Run workflow**. Tick "force" to redo a month, or "dry run" to skip committing. Enter a "limit" to try a small sample. The same from a terminal:
 
 ```
-gh workflow run monthly-data.yml -f force=true          # redo this month on GitHub
-py -m screener.run_monthly --limit 300 --no-git          # local trial on a sample, no commit
-py -m pytest -q                                          # tests
+gh workflow run monthly-data.yml -f force=true
+gh workflow run monthly-data.yml -f dry_run=true -f limit=300
 ```
 
-Change thresholds and weights in `config.toml`. No code edits are needed.
+Change thresholds and weights in `config.toml`. No code edits are needed. Tests run locally with `py -m pytest -q`.
 
 ## Setup notes
 
-- The SEC requires a contact email on every request. On GitHub it comes from the repository secret `SEC_USER_AGENT`, set under Settings, then Secrets and variables, then Actions, in the form `Your Name you@example.com`. For local runs, set the same thing as a Windows user variable with `setx`, or in a git-ignored `.env` file.
+- The SEC requires a contact email on every request. It comes from the repository secret `SEC_USER_AGENT`, in the form `Your Name you@example.com`, set under Settings, then Secrets and variables, then Actions. To run the screener on your own computer, set the same value as an environment variable.
 - Data sources are SEC EDGAR for financials and filings, Nasdaq Trader for listings, and Yahoo Finance for prices.
 
 ## Known limits

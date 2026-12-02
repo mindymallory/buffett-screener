@@ -1,12 +1,13 @@
 """The monthly data run: screen, score, shortlist, write dossiers, update the track record, push.
 
-Task Scheduler starts this every morning. It does real work only until the month's
-shortlist exists, so a laptop that was asleep or on battery on the 1st simply catches up
-the next time it's on. The Claude routine then judges the shortlist in the cloud.
+GitHub Actions (.github/workflows/monthly-data.yml) runs this on days 1-7 of each month.
+It does real work only until the month's shortlist exists, so a failed run is simply
+retried the next day. The Claude routine then judges the shortlist in the cloud.
+It also runs anywhere else with SEC_USER_AGENT set:
 
-    py -m screener.run_monthly            # normal scheduled run
-    py -m screener.run_monthly --force    # rerun this month even if a shortlist exists
-    py -m screener.run_monthly --limit 300 --no-git   # quick test on a sample, no commit
+    python -m screener.run_monthly            # normal run
+    python -m screener.run_monthly --force    # rerun this month even if a shortlist exists
+    python -m screener.run_monthly --limit 300 --no-git   # quick test on a sample, no commit
 """
 from __future__ import annotations
 
