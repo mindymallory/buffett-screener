@@ -43,7 +43,7 @@ These are research leads for your own due diligence, not investment advice.
 - Positive owner cash flow over five years: operating cash flow less capital spending and stock-based pay.
 - Revenue of at least $25M.
 - Diluted share count up no more than 30% over five years.
-- Market cap between $50M and $100B, price at least $2, and at least $200k of stock traded a day.
+- Market cap between $50M and $100B, price at least $2, at least $25k of stock traded a day, and trades on at least 80% of days so the price is current.
 
 **3. Exclusions.**
 
