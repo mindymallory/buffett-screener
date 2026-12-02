@@ -199,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
     lock.write_text(str(os.getpid()), encoding="utf-8")
     try:
         if not args.no_git:
-            git("pull", "--rebase", "--quiet")
+            git("pull", "--rebase", "--autostash", "--quiet")
         if (ROOT / "shortlists" / month / "shortlist.json").exists() and not args.force:
             log.info("Shortlist for %s already exists; nothing to do.", month)
             return 0
@@ -229,7 +229,7 @@ def main(argv: list[str] | None = None) -> int:
             git("add", "results", "shortlists", "status/last_run.json", "picks", "docs")
             git("commit", "-q", "-m", f"Data run for {month}: {summary}")
             if subprocess.run(["git", "push", "-q"], cwd=ROOT, creationflags=NO_WINDOW).returncode != 0:
-                git("pull", "--rebase", "--quiet")
+                git("pull", "--rebase", "--autostash", "--quiet")
                 git("push", "-q")
             log.info("Pushed to GitHub.")
         return 0
