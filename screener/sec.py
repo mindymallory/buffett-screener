@@ -74,11 +74,14 @@ INSTANT = {
     "line_of_credit": ["LineOfCredit", "LongTermLineOfCredit"],
     "notes_payable": ["NotesPayable"],
     "convertible_debt": ["ConvertibleNotesPayable", "ConvertibleDebtNoncurrent"],
+    # Single-line totals some companies use instead (Trinity, LKQ).
+    "debt_total": ["DebtLongtermAndShorttermCombinedAmount", "DebtAndCapitalLeaseObligations",
+                   "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"],
 }
 UNITS = {"eps_diluted": "USD-per-shares", "shares_diluted": "shares"}
 TAKE_MAX = {"revenue"}  # totals and contract revenue can both be tagged; the larger is the total
 DEBT_FIELDS = ["lt_debt", "lt_debt_noncurrent", "debt_current", "lt_debt_current", "st_borrowings",
-               "commercial_paper", "line_of_credit", "notes_payable", "convertible_debt"]
+               "commercial_paper", "line_of_credit", "notes_payable", "convertible_debt", "debt_total"]
 
 
 # ---------------------------------------------------------------- frames ----
@@ -168,6 +171,7 @@ def total_debt(row: pd.Series | dict) -> float:
         g("lt_debt") + g("st_borrowings") + g("commercial_paper"),
         g("lt_debt_noncurrent") + current,
         g("line_of_credit") + g("notes_payable") + g("convertible_debt"),
+        g("debt_total"),
     ]
     return max(candidates)
 

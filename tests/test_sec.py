@@ -156,6 +156,13 @@ def test_repair_uses_eps_times_shares_and_blanks_tiny_values():
     assert any("replaced by EPS" in n for n in out.loc[(1434588, 2025), "data_fixes"])
 
 
+def test_total_debt_reads_single_line_totals():
+    # Trinity tags only a combined total; LKQ tags debt including finance leases.
+    assert sec.total_debt({"debt_total": 5_442_500_000.0}) == 5_442_500_000.0
+    assert sec.total_debt({"lt_debt": 100.0, "debt_total": 80.0}) == 100.0   # never double counts
+    assert sec.total_debt({}) == 0.0
+
+
 def test_business_section_reads_20f_item_4():
     body = "InMode designs radio-frequency aesthetic platforms sold to physicians. " * 40
     text = ("Item 4. Information on the Company 25\nItem 4A. Unresolved Staff Comments 40\n"
