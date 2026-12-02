@@ -1,11 +1,96 @@
 # Buffett Screener
 
-A monthly, Buffett-style screen of US small caps. A laptop job reads up to ten years of SEC financials for every exchange-listed company, scores them, and writes a shortlist of about 25 dossiers. A Claude routine then reads the dossiers like an analyst reading the Moody's manuals and picks the five most worth Mindy's time.
+Buffett said he read the Moody's manuals page by page, looking for good small businesses at silly prices, and that on small sums he could earn 50% a year. This repo is a shortcut to that habit. Every month a laptop job reads up to ten years of SEC financials for every exchange-listed US company and writes dossiers on the 25 that score best. A Claude routine then reads those dossiers the way an analyst would, throws out the ones that don't deserve your time, and picks five for you to research yourself.
 
-Full documentation is coming with the first complete run.
+These are research leads for your own due diligence, not investment advice.
 
 ## Latest picks
 
 <!-- LATEST_PICKS_START -->
 No picks yet. The first monthly run will fill this in.
 <!-- LATEST_PICKS_END -->
+
+## Where to look each month
+
+| What | Where |
+|---|---|
+| The five picks, with the reasoning | `reports/YYYY-MM.md` (also on the web page, if enabled) |
+| The 25 dossiers the judge read | `shortlists/YYYY-MM/` |
+| Every eligible company, all metrics and scores | `results/YYYY-MM/eligible.csv` |
+| Every company screened and why it was dropped | `results/YYYY-MM/screened.csv` |
+| Every pick ever made | `picks/ledger.csv` |
+| How the picks have done | `picks/performance.md` |
+
+## How it decides
+
+**1. Who gets screened.** Common stocks listed on Nasdaq, NYSE, or NYSE American that file financial statements with the SEC. No OTC stocks, ETFs, funds, warrants, units, preferreds, or foreign ADRs.
+
+**2. Minimum standards.** A company must pass every one of these:
+
+- At least five fiscal years of SEC data, and a recent annual report.
+- Profitable in the latest year and in at least four of the last five.
+- Positive free cash flow over five years.
+- Revenue of at least $25M.
+- Diluted share count up no more than 30% over five years.
+- Market cap between $50M and $5B, price at least $2, and at least $200k of stock traded a day.
+
+**3. Exclusions.**
+
+- **Biotech.** Biological products, research labs, and drug makers that spend more than 15% of revenue on R&D are out. They're lottery tickets on trial results.
+- **SPACs and de-SPACs.** That means the blank-check industry code, or a former name that looks like a SPAC in the last six years.
+- **Banks, insurers, REITs, and lenders.** Their accounts don't fit these metrics. The old screener was overrun by them.
+- **Bankruptcy filings** in the last three years.
+
+Other warnings are kept and shown in the dossier for the judge to weigh: late filings, auditor changes, restatements, and headquarters outside the US.
+
+**4. Five pillars.** Each metric becomes a percentile among this month's eligible companies. A pillar averages its metrics. Missing data counts against a company instead of being skipped.
+
+| Pillar | Weight | Metrics |
+|---|---|---|
+| Moat | 25% | Return on invested capital (5-yr median and worst year), gross margin, steadiness of operating margin over 10 years, margin trend |
+| Earnings power | 15% | Loss years in the last 10, free cash flow vs net income, capital spending vs operating cash flow |
+| Growth | 20% | Revenue growth, smoothed EPS growth, book value per share growth, return on retained earnings |
+| Balance sheet | 15% | Net debt vs owner earnings, debt vs equity, interest coverage, current ratio, change in share count |
+| Price | 25% | Owner earnings yield on enterprise value, operating income yield, upside if things go right |
+
+**5. Upside if things go right.** This is a three-year scenario, not a forecast:
+
+- **Owner earnings** blend recent free cash flow with "earning power": today's revenue at the company's typical ten-year cash margin. Blending keeps a cyclical peak from passing as a new normal.
+- **Growth** comes from the company's own recent pace, capped at 25% a year.
+- **The ending value** is 15 times owner earnings, plus the cash generated along the way, less today's net debt. The result is annualized.
+
+Only a cheap price combined with real growth produces numbers near 50%. That's the point.
+
+**6. Shortlist and judgment.** The 25 best total scores with at least 15% a year of upside get dossiers. Each dossier has scores, the ten-year record, trailing-twelve-month figures, red flags, and the business section of the latest 10-K. The Claude routine follows [prompts/judge.md](prompts/judge.md). It rejects anything that fails Buffett's standard, checks recent news on its finalists, and writes the report with five picks.
+
+## The 50% test
+
+`picks/performance.md` follows every pick from the day it was picked, with dividends, against small caps (IWM) and the S&P 500 (SPY). After a year of picks you'll have an honest answer.
+
+There is no historical backtest, on purpose. Free price data leaves out companies that went bankrupt or were bought, so a backtest of small caps would flatter itself.
+
+## How it runs
+
+- **Laptop, every morning.** Task Scheduler runs `py -m screener.run_monthly`. It does real work only until the month's shortlist exists. If the laptop was asleep or on battery on the 1st, the run happens the next time the laptop is on. Logs are in `logs/`.
+- **Cloud, days 1 through 10 at 1 PM Eastern.** The "Buffett Screener Monthly" Claude routine judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+
+Manual commands, run from this folder:
+
+```
+py -m screener.run_monthly --force                 # rerun this month
+py -m screener.run_monthly --limit 300 --no-git    # quick trial on a sample, no commit
+py -m pytest -q                                    # tests
+```
+
+Change thresholds and weights in `config.toml`. No code edits are needed.
+
+## Setup notes
+
+- The SEC requires a contact email on every request. Put one line in a file named `.env` in this folder, which git ignores: `SEC_USER_AGENT=Your Name you@example.com`.
+- Data sources are SEC EDGAR for financials and filings, Nasdaq Trader for listings, and Yahoo Finance for prices.
+
+## Known limits
+
+- XBRL tags vary between companies. Debt in particular can be understated when a company uses unusual tags, so always check the balance sheet in the 10-K.
+- Fiscal years are aligned to calendar years by the SEC's frames, so a June-year-end company's "year" can be off by one.
+- Multi-class companies use total diluted shares, which can misstate market cap when classes trade at different prices.

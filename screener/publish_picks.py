@@ -1,4 +1,4 @@
-"""Record a month's picks: validate them, add them to the ledger, refresh the README table.
+"""Record a month's picks: validate them, add them to the ledger, refresh the README and the web page.
 
 The monthly judgment routine runs this after writing reports/<month>.picks.json:
 
@@ -129,11 +129,55 @@ def update_readme(root: Path, month: str, rows: list[dict]) -> Path:
     return path
 
 
+def _front_matter(title: str) -> str:
+    return f'---\ntitle: "{title}"\n---\n\n'
+
+
+def build_site(root: Path) -> Path:
+    """Rebuild docs/ (the GitHub Pages site): latest picks, every monthly report, the track record."""
+    docs = root / "docs"
+    (docs / "reports").mkdir(parents=True, exist_ok=True)
+    (docs / "_config.yml").write_text(
+        "title: Buffett Screener\n"
+        "description: Five candidates a month for Mindy's own research. Not investment advice.\n",
+        encoding="utf-8")
+    for report in sorted((root / "reports").glob("*.md")):
+        month = report.stem
+        body = report.read_text(encoding="utf-8")
+        (docs / "reports" / report.name).write_text(
+            _front_matter(f"Buffett screener: {month_label(month)}") + "{% raw %}\n" + body + "\n{% endraw %}\n",
+            encoding="utf-8")
+
+    ledger_path = root / "picks" / "ledger.csv"
+    rows = []
+    if ledger_path.exists():
+        with ledger_path.open(newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+    lines = [_front_matter("Buffett Screener").rstrip(), ""]
+    if not rows:
+        lines += ["No picks yet. The first monthly report will appear here."]
+    else:
+        months = sorted({r["month"] for r in rows}, reverse=True)
+        latest = [r for r in rows if r["month"] == months[0]]
+        lines += ["## Latest five", "", "{% raw %}", picks_table(months[0], latest).replace(
+            f"(reports/{months[0]}.md)", f"(reports/{months[0]}.html)"), "{% endraw %}", ""]
+        perf = root / "picks" / "performance.md"
+        if perf.exists():
+            lines += ["## Track record", "", "{% raw %}", perf.read_text(encoding="utf-8").strip(), "{% endraw %}", ""]
+        lines += ["## Past months", ""]
+        lines += [f"- [{month_label(m)}](reports/{m}.html): " + ", ".join(r["ticker"] for r in rows if r["month"] == m)
+                  for m in months]
+    lines += ["", "_Research leads for Mindy's own due diligence, not investment advice._", ""]
+    (docs / "index.md").write_text("\n".join(lines), encoding="utf-8")
+    return docs
+
+
 def publish(root: Path, month: str) -> list[dict]:
     picks, shortlist = load_inputs(root, month)
     rows = validate(picks, shortlist)
     write_ledger(root, month, rows)
     update_readme(root, month, rows)
+    build_site(root)
     return rows
 
 

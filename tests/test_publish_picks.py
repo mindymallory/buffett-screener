@@ -66,3 +66,12 @@ def test_rejects_rank_gaps(tmp_path):
 def test_fewer_than_five_is_allowed(tmp_path):
     make_month(tmp_path, picks=[{"rank": 1, "ticker": "BBB", "one_liner": "only one worth it"}])
     assert len(publish(tmp_path, "2027-01")) == 1
+
+
+def test_site_shows_latest_picks_and_report(tmp_path):
+    make_month(tmp_path)
+    publish(tmp_path, "2027-01")
+    index = (tmp_path / "docs" / "index.md").read_text(encoding="utf-8")
+    assert "## Latest five" in index and "| 1 | CCC Inc. | CCC |" in index
+    assert "(reports/2027-01.html)" in index
+    assert (tmp_path / "docs" / "reports" / "2027-01.md").read_text(encoding="utf-8").startswith("---")
