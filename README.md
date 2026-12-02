@@ -2,7 +2,7 @@
 
 Buffett said he read the Moody's manuals page by page, looking for good small businesses at silly prices, and that on small sums he could earn 50% a year. This repo is a shortcut to that habit. Every month a GitHub Actions job reads up to ten years of SEC financials for every exchange-listed US company and writes dossiers on the 25 that score best. A Claude routine then reads those dossiers the way an analyst would, throws out the ones that don't deserve your time, and picks five for you to research yourself.
 
-**Latest picks on the web:** [mindymallory.com/buffett-screener](http://mindymallory.com/buffett-screener/). This repo and that page are public.
+**Latest picks on the web:** [mindymallory.com/buffett-screener](https://mindymallory.com/buffett-screener/). This repo and that page are public.
 
 These are research leads for your own due diligence, not investment advice.
 
@@ -16,7 +16,7 @@ No picks yet. The first monthly run will fill this in.
 
 | What | Where |
 |---|---|
-| The five picks, at a glance | [the web page](http://mindymallory.com/buffett-screener/) |
+| The five picks, at a glance | [the web page](https://mindymallory.com/buffett-screener/) |
 | The five picks, with the reasoning | `reports/YYYY-MM.md` |
 | The 25 dossiers the judge read | `shortlists/YYYY-MM/` |
 | Every eligible company, all metrics and scores | `results/YYYY-MM/eligible.csv` |
@@ -32,7 +32,7 @@ No picks yet. The first monthly run will fill this in.
 
 - At least five fiscal years of SEC data, and a recent annual report.
 - Profitable in the latest year and in at least four of the last five.
-- Positive free cash flow over five years.
+- Positive owner cash flow over five years: operating cash flow less capital spending and stock-based pay.
 - Revenue of at least $25M.
 - Diluted share count up no more than 30% over five years.
 - Market cap between $50M and $5B, price at least $2, and at least $200k of stock traded a day.
@@ -50,15 +50,15 @@ Other warnings are kept and shown in the dossier for the judge to weigh: late fi
 
 | Pillar | Weight | Metrics |
 |---|---|---|
-| Moat | 25% | Return on invested capital (5-yr median and worst year), gross margin, steadiness of operating margin over 10 years, margin trend |
-| Earnings power | 15% | Loss years in the last 10, free cash flow vs net income, capital spending vs operating cash flow |
+| Moat | 25% | Return on capital, meaning equity plus debt (5-yr median and worst year), gross margin, steadiness of operating margin over 10 years, margin trend |
+| Earnings power | 15% | Loss years in the last 10, owner cash flow vs net income, capital spending vs operating cash flow |
 | Growth | 20% | Revenue growth, smoothed EPS growth, book value per share growth, return on retained earnings |
 | Balance sheet | 15% | Net debt vs owner earnings, debt vs equity, interest coverage, current ratio, change in share count |
 | Price | 25% | Owner earnings yield on enterprise value, operating income yield, upside if things go right |
 
 **5. Upside if things go right.** This is a three-year scenario, not a forecast:
 
-- **Owner earnings** blend recent free cash flow with "earning power": today's revenue at the company's typical ten-year cash margin. Blending keeps a cyclical peak from passing as a new normal.
+- **Owner earnings** blend recent owner cash flow (after capital spending and stock-based pay) with "earning power": today's revenue at the company's typical ten-year cash margin. Blending keeps a cyclical peak from passing as a new normal.
 - **Growth** comes from the company's own recent pace, capped at 25% a year.
 - **The ending value** is 15 times owner earnings, plus the cash generated along the way, less today's net debt. The result is annualized.
 

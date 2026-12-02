@@ -40,7 +40,7 @@ Reject, with a one-line reason, any company that is:
 ## 4. Judge the rest
 
 1. **Moat.** Name it concretely: brand, switching costs, network effects, cost advantage, dominance of a niche, a license, a location. If you can't name it, it isn't there. Evidence: high, stable margins and returns on capital well above 12% through a full cycle.
-2. **Earnings power.** Consistent profits, free cash flow close to net income, modest capital needs.
+2. **Earnings power.** Consistent profits, owner cash flow (after stock-based pay) close to net income, modest capital needs.
 3. **Growth and reinvestment.** Revenue and per-share earnings growth, return on retained earnings, and room to keep reinvesting at high returns.
 4. **Balance sheet.** Net cash, or debt payable from two or three years of owner earnings. No dilution. Sensible buybacks and dividends.
 5. **Price.** Owner-earnings yield, EV/EBIT, P/E, and the dossier's "upside if things go right" figure. Sanity-check that figure: is the growth rate plausible, and is a 15x exit multiple reasonable for this business?

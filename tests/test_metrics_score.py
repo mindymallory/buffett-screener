@@ -83,6 +83,24 @@ def test_compounder_metrics_are_sensible():
     assert m["upside_3y"] > 0.40                      # cheap and growing: clears a 40%/yr scenario
 
 
+def test_stock_pay_counts_against_owner_earnings():
+    g = compounder()
+    base = run_one(g, 10.0)
+    paid_in_stock = g.copy()
+    paid_in_stock["sbc"] = paid_in_stock["revenue"] * 0.05   # stock pay of 5% of revenue
+    m = run_one(paid_in_stock, 10.0)
+    assert m["owner_earnings"] < 0.75 * base["owner_earnings"]
+    assert m["upside_3y"] < base["upside_3y"]
+
+
+def test_return_on_capital_does_not_subtract_cash():
+    g = compounder()
+    rich = g.copy()
+    rich["cash"] = rich["equity"] * 0.95                    # a cash pile nearly as big as equity
+    assert run_one(rich, 10.0)["roic_med5"] == pytest.approx(run_one(g, 10.0)["roic_med5"])
+    assert run_one(rich, 10.0)["roic_med5"] < 0.5
+
+
 def test_gates_catch_diluters_and_thin_data():
     rows = {}
     for cik, (g, price) in {1: (compounder(), 10.0), 2: (cyclical(), 20.0), 3: (diluter(), 5.0)}.items():

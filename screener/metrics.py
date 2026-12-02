@@ -96,12 +96,16 @@ def company_metrics(g: pd.DataFrame, latest: pd.Series | None, price: float, cfg
                                         h["pretax_income"] + h["interest_expense"].fillna(0))
     ocf = h["ocf"]
     capex = h["capex"].abs().fillna(0)
-    fcf = ocf - capex
+    # Owner cash flow: operating cash flow less capital spending and stock-based pay. Cash flow
+    # statements add stock pay back; Buffett counted it as the real expense it is.
+    sbc = h["sbc"].abs().fillna(0) if "sbc" in h.columns else 0.0
+    fcf = ocf - capex - sbc
     gp = h["gross_profit"].where(h["gross_profit"].notna(), rev - h["cost_of_revenue"])
     shares = h["shares_diluted"].where(h["shares_diluted"] > 0)
     eps = h["eps_diluted"].where(h["eps_diluted"].notna(), ni / shares)
-    cash_y = h["cash"].fillna(0) + h["short_term_investments"].fillna(0)
-    invested = h["equity"] + h["debt"].fillna(0) - cash_y
+    # Return on all the capital owners and lenders have put in. Cash is not subtracted: customer
+    # float and idle cash would otherwise shrink the base toward zero and cap returns at 100%.
+    invested = h["equity"] + h["debt"].fillna(0)
     roic = (opinc * (1 - tax)) / invested
     roic = roic.where(invested > 0, np.where(opinc > 0, 1.0, np.nan)).clip(-1, 1)
     opm = (opinc / rev).where(rev > 0)
@@ -215,9 +219,10 @@ def history_table(g: pd.DataFrame, tax: float) -> pd.DataFrame:
     full = g[g["revenue"].notna() & g["net_income"].notna()].tail(10)
     opinc = full["operating_income"].where(full["operating_income"].notna(),
                                            full["pretax_income"] + full["interest_expense"].fillna(0))
-    fcf = full["ocf"] - full["capex"].abs().fillna(0)
+    sbc = full["sbc"].abs().fillna(0) if "sbc" in full.columns else 0.0
+    fcf = full["ocf"] - full["capex"].abs().fillna(0) - sbc
     cash = full["cash"].fillna(0) + full["short_term_investments"].fillna(0)
-    invested = full["equity"] + full["debt"].fillna(0) - cash
+    invested = full["equity"] + full["debt"].fillna(0)
     roic = ((opinc * (1 - tax)) / invested).where(invested > 0)
     shares = full["shares_diluted"].where(full["shares_diluted"] > 0)
     eps = full["eps_diluted"].where(full["eps_diluted"].notna(), full["net_income"] / shares)
@@ -226,7 +231,7 @@ def history_table(g: pd.DataFrame, tax: float) -> pd.DataFrame:
         "Revenue": full["revenue"] / 1e6,
         "Operating income": opinc / 1e6,
         "Net income": full["net_income"] / 1e6,
-        "Free cash flow": fcf / 1e6,
+        "Owner cash flow": fcf / 1e6,
         "Op margin": opinc / full["revenue"],
         "ROIC": roic,
         "EPS (diluted)": eps,

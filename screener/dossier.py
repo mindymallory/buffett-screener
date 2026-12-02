@@ -43,15 +43,15 @@ def plain(x) -> str:
 
 # metric -> (label, formatter, what it tells you)
 METRICS = {
-    "roic_med5": ("Return on invested capital, 5-yr median", pct, "After-tax operating profit per dollar of capital"),
-    "roic_min5": ("Return on invested capital, worst of last 5 yrs", pct, "Durability through bad years"),
+    "roic_med5": ("Return on capital, 5-yr median", pct, "After-tax operating profit per dollar of equity and debt"),
+    "roic_min5": ("Return on capital, worst of last 5 yrs", pct, "Durability through bad years"),
     "gm_med5": ("Gross margin, 5-yr median", pct, "Pricing power"),
     "opm_cv10": ("Operating-margin variability, 10 yrs", lambda x: "n/a" if math.isnan(_num(x)) else f"{_num(x):.2f}",
                  "Standard deviation over mean; lower is steadier"),
     "margin_trend": ("Operating-margin change vs 5 yrs ago", lambda x: "n/a" if math.isnan(_num(x)) else f"{_num(x) * 100:+.1f} pts",
                      "Widening margins suggest pricing power"),
     "loss_years10": ("Loss years in the last 10", plain, "Buffett wanted none"),
-    "fcf_conversion5": ("Free cash flow / net income, 5 yrs", pct, "Are the earnings real cash?"),
+    "fcf_conversion5": ("Owner cash flow / net income, 5 yrs", pct, "Are the earnings real cash, after stock pay?"),
     "capex_intensity5": ("Capital spending / operating cash flow, 5 yrs", pct, "How much cash the business eats to grow"),
     "rev_cagr5": ("Revenue growth, 5-yr annual rate", pct, ""),
     "eps_cagr5": ("Earnings per share growth, 5-yr annual rate", pct, "Smoothed with three-year averages"),
@@ -81,7 +81,7 @@ def history_markdown(hist: pd.DataFrame) -> str:
     if hist is None or hist.empty:
         return "_No annual history available._"
     t = hist.copy()
-    for c in ["Revenue", "Operating income", "Net income", "Free cash flow", "Debt", "Cash", "Equity"]:
+    for c in ["Revenue", "Operating income", "Net income", "Owner cash flow", "Debt", "Cash", "Equity"]:
         t[c] = t[c].map(lambda x: "n/a" if pd.isna(x) else f"{x:,.1f}")
     for c in ["Op margin", "ROIC"]:
         t[c] = t[c].map(lambda x: "n/a" if pd.isna(x) else f"{x:.0%}")
@@ -167,8 +167,9 @@ def dossier_markdown(r: pd.Series, hist: pd.DataFrame, ttm: dict, excerpt: str, 
         "",
         "## How the upside figure is built",
         "",
-        f"Owner earnings of {money_m(r['owner_earnings'])} blend recent free cash flow "
-        f"({money_m(r['owner_earnings_recent'])}) with earning power at the ten-year typical cash margin "
+        f"Owner earnings of {money_m(r['owner_earnings'])} blend recent owner cash flow, meaning operating cash flow "
+        f"less capital spending and stock-based pay ({money_m(r['owner_earnings_recent'])}), with earning power at the "
+        f"ten-year typical cash margin "
         f"({money_m(r['owner_earnings_normal'])}). They grow {pct(r['growth_assumed'])} a year for "
         f"{v['horizon_years']} years (the company's own recent pace, capped at {pct(v['max_growth_assumed'])}). "
         f"The business is then valued at {v['fair_multiple']:.0f}x owner earnings, plus the cash generated along the way, "
