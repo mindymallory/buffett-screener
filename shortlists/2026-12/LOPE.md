@@ -2,38 +2,38 @@
 
 Nasdaq · Services-Educational Services (SIC 8200) · HQ PHOENIX, AZ · Large accelerated filer
 
-**Rank 10 of 372 eligible companies in 2026-12.** Total score 68/100. Market cap $2,816.9M at $110.42 (close 2026-12-02). Average daily trading $50.2M. P/E 13.0x. Upside if things go right: **20% a year**.
+**Rank 16 of 784 eligible companies in 2026-12.** Total score 70/100. Market cap $2,823.8M at $110.69 (close 2026-12-02). Average daily trading $50.3M. P/E 13.1x. Upside if things go right: **20% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 85 | 66 | 36 | 80 | 72 | 68 |
+| 83 | 66 | 31 | 84 | 83 | 70 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 28% | 95 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 21% | 95 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 28% | 93 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 21% | 94 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.12 | 95 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -8.1 pts | 7 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 100% | 56 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 68 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 6% | 41 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 7% | 42 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | -4% | 8 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 7% | 38 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.6x | 69 |  |
+| Moat | Operating-margin variability, 10 yrs | 0.12 | 90 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | -8.1 pts | 4 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 70 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 100% | 58 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 69 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 6% | 35 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 7% | 36 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | -4% | 7 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 7% | 33 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 2.6x | 78 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -41% | 99 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 8% | 73 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 10% | 72 |  |
-| Price | Upside if things go right, per year | 20% | 72 | See the note at the end |
+| Price | Owner earnings / enterprise value | 8% | 84 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 10% | 83 |  |
+| Price | Upside if things go right, per year | 20% | 82 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -66,7 +66,7 @@ Nasdaq · Services-Educational Services (SIC 8200) · HQ PHOENIX, AZ · Large ac
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-02-18: https://www.sec.gov/Archives/edgar/data/1434588/000110465926017047/lope-20251231x10k.htm
+Source: Annual report filed 2026-02-18: https://www.sec.gov/Archives/edgar/data/1434588/000110465926017047/lope-20251231x10k.htm
 
 > Item 1. 
 > Business

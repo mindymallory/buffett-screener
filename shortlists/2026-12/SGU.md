@@ -2,13 +2,13 @@
 
 NYSE · Retail-Retail Stores, NEC (SIC 5990) · HQ STAMFORD, CT · Accelerated filer
 
-**Rank 9 of 372 eligible companies in 2026-12.** Total score 69/100. Market cap $426.6M at $13.00 (close 2026-12-02). Average daily trading $0.3M. P/E 5.8x. Upside if things go right: **48% a year**.
+**Rank 15 of 784 eligible companies in 2026-12.** Total score 70/100. Market cap $422.3M at $12.87 (close 2026-12-02). Average daily trading $0.3M. P/E 5.7x. Upside if things go right: **48% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 73 | 71 | 47 | 57 | 88 | 69 |
+| 71 | 71 | 45 | 62 | 94 | 70 |
 
 ## Key metrics
 
@@ -17,23 +17,23 @@ NYSE · Retail-Retail Stores, NEC (SIC 5990) · HQ STAMFORD, CT · Accelerated f
 | Moat | Return on capital, 5-yr median | 100% | 100 | After-tax operating profit per dollar of equity and debt |
 | Moat | Return on capital, worst of last 5 yrs | 100% | 100 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 28% | 30 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.45 | 50 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +0.7 pts | 40 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 129% | 77 | Are the earnings real cash, after stock pay? |
+| Moat | Operating-margin variability, 10 yrs | 0.45 | 41 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +0.7 pts | 38 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 70 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 129% | 80 | Are the earnings real cash, after stock pay? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 17% | 62 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 4% | 29 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 9% | 45 | Smoothed with three-year averages |
+| Growth | Revenue growth, 5-yr annual rate | 4% | 23 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 9% | 42 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | n/a | n/a | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 24% | 68 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | 2.0x | 42 | Years of owner earnings to repay debt |
+| Growth | Return on retained earnings, 5 yrs | 24% | 71 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | 2.0x | 52 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | n/a | n/a |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 0.9x | 8 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -25% | 94 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 13% | 85 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 20% | 90 |  |
-| Price | Upside if things go right, per year | 48% | 89 | See the note at the end |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 0.9x | 12 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -25% | 93 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 13% | 92 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 20% | 96 |  |
+| Price | Upside if things go right, per year | 48% | 94 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -66,7 +66,7 @@ NYSE · Retail-Retail Stores, NEC (SIC 5990) · HQ STAMFORD, CT · Accelerated f
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2025-12-09: https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/sgu-20250930.htm
+Source: Annual report filed 2025-12-09: https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/sgu-20250930.htm
 
 > Item 1.
 >

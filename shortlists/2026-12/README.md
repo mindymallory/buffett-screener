@@ -1,33 +1,33 @@
 # Shortlist for 2026-12
 
-Screened 4,366 exchange-listed companies with SEC financials. 478 passed the quality and size gates, 372 remained after industry and red-flag exclusions, and these 25 scored highest with at least 15% a year of upside if things go right. Prices as of 2026-12-02.
+Screened 4,366 exchange-listed companies with SEC financials. 1,009 passed the quality and size gates, 784 remained after industry and red-flag exclusions, and these 25 scored highest with at least 15% a year of upside if things go right. Prices as of 2026-12-02.
 
 | Rank | Company | Ticker | Industry | Market cap | Total | Moat | Earnings | Growth | Balance | Price | Upside/yr | P/E | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [InMode Ltd.](INMD.md) | INMD | Electromedical & Electrotherapeutic Apparatus | $807.2M | 77 | 74 | 68 | 64 | 82 | 93 | 61% | 8.6x | 1 |
-| 2 | [Trinity Industries, Inc.](TRN.md) | TRN | Railroad Equipment | $2,439.4M | 74 | 69 | 67 | 64 | 81 | 86 | 34% | 8.8x | 0 |
-| 3 | [Danaos Corporation](DAC.md) | DAC | Deep Sea Foreign Transportation of  Freight | $2,667.0M | 72 | 49 | 57 | 79 | 76 | 95 | 92% | 5.4x | 1 |
-| 4 | [Stride, Inc.](LRN.md) | LRN | Services-Educational Services | $3,326.7M | 70 | 56 | 81 | 72 | 56 | 85 | 45% | 9.8x | 0 |
-| 5 | [Buckle, Inc. (The)](BKE.md) | BKE | Retail-Family Clothing Stores | $2,147.0M | 70 | 87 | 66 | 46 | 61 | 80 | 29% | 10.2x | 0 |
-| 6 | [Cal-Maine Foods, Inc.](CALM.md) | CALM | Agricultural Prod-Livestock & Animal Specialties | $3,082.4M | 70 | 56 | 47 | 81 | 71 | 87 | 47% | 9.7x | 0 |
-| 7 | [Euroseas Ltd.](ESEA.md) | ESEA | Deep Sea Foreign Transportation of  Freight | $431.8M | 69 | 70 | 54 | 70 | 39 | 96 | 99% | 3.2x | 2 |
-| 8 | [International Money Express, Inc.](IMXI.md) | IMXI | Services-Business Services, NEC | $154.9M | 69 | 71 | 34 | 63 | 71 | 93 | 57% | 4.7x | 0 |
-| 9 | [Star Group L.P.](SGU.md) | SGU | Retail-Retail Stores, NEC | $426.6M | 69 | 73 | 71 | 47 | 57 | 88 | 48% | 5.8x | 0 |
-| 10 | [Grand Canyon Education, Inc.](LOPE.md) | LOPE | Services-Educational Services | $2,816.9M | 68 | 85 | 66 | 36 | 80 | 72 | 20% | 13.0x | 0 |
-| 11 | [Perdoceo Education Corporation](PRDO.md) | PRDO | Services-Educational Services | $1,723.7M | 68 | 68 | 62 | 46 | 75 | 87 | 35% | 10.8x | 0 |
-| 12 | [Sprouts Farmers Market, Inc.](SFM.md) | SFM | Retail-Grocery Stores | $4,681.7M | 68 | 78 | 50 | 59 | 70 | 75 | 20% | 8.9x | 0 |
-| 13 | [LKQ Corporation](LKQ.md) | LKQ | Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies | $4,815.8M | 68 | 72 | 61 | 34 | 73 | 91 | 53% | 7.9x | 0 |
-| 14 | [Build-A-Bear Workshop, Inc.](BBW.md) | BBW | Retail-Hobby, Toy & Game Shops | $325.1M | 68 | 78 | 24 | 66 | 71 | 82 | 32% | 6.2x | 0 |
-| 15 | [Global Ship Lease Inc New](GSL.md) | GSL | Deep Sea Foreign Transportation of  Freight | $1,458.5M | 67 | 63 | 58 | 58 | 47 | 96 | 103% | 3.5x | 1 |
-| 16 | [PrimeEnergy Resources Corporation](PNRG.md) | PNRG | Crude Petroleum & Natural Gas | $403.7M | 67 | 65 | 40 | 81 | 54 | 81 | 48% | 15.3x | 2 |
-| 17 | [Innoviva, Inc.](INVA.md) | INVA | Pharmaceutical Preparations | $1,329.6M | 67 | 61 | 74 | 40 | 69 | 89 | 46% | 4.9x | 0 |
-| 18 | [Visteon Corporation](VC.md) | VC | Motor Vehicle Parts & Accessories | $2,211.1M | 67 | 54 | 60 | 74 | 52 | 86 | 42% | 10.4x | 0 |
-| 19 | [Ennis, Inc.](EBF.md) | EBF | Manifold Business Forms | $490.2M | 67 | 68 | 72 | 46 | 70 | 77 | 23% | 11.5x | 0 |
-| 20 | [Cass Information Systems, Inc](CASS.md) | CASS | Services-Business Services, NEC | $677.0M | 66 | 74 | 62 | 38 | 73 | 80 | 20% | 19.3x | 0 |
-| 21 | [Monarch Casino & Resort, Inc.](MCRI.md) | MCRI | Hotels & Motels | $1,850.2M | 66 | 67 | 61 | 76 | 62 | 61 | 17% | 18.2x | 0 |
-| 22 | [Korn Ferry](KFY.md) | KFY | Services-Employment Agencies | $3,915.1M | 66 | 65 | 66 | 62 | 64 | 70 | 18% | 13.9x | 0 |
-| 23 | [YETI Holdings, Inc.](YETI.md) | YETI | Sporting & Athletic Goods, NEC | $2,663.4M | 65 | 78 | 55 | 57 | 67 | 64 | 16% | 16.1x | 0 |
-| 24 | [Yelp Inc.](YELP.md) | YELP | Services-Personal Services | $1,064.8M | 65 | 47 | 47 | 70 | 68 | 87 | 51% | 7.3x | 0 |
-| 25 | [Excelerate Energy, Inc.](EE.md) | EE | Natural Gas Distribution | $1,198.7M | 64 | 39 | 88 | 60 | 41 | 94 | 104% | 7.2x | 0 |
+| 1 | [lululemon athletica inc.](LULU.md) | LULU | Apparel & Other Finishd Prods of  Fabrics & Similar Matl | $11,063.1M | 78 | 87 | 43 | 76 | 76 | 94 | 50% | 7.0x | 1 |
+| 2 | [InMode Ltd.](INMD.md) | INMD | Electromedical & Electrotherapeutic Apparatus | $813.5M | 77 | 70 | 67 | 63 | 85 | 96 | 60% | 8.7x | 1 |
+| 3 | [Adobe Inc.](ADBE.md) | ADBE | Services-Prepackaged Software | $87,163.3M | 76 | 91 | 76 | 50 | 67 | 86 | 31% | 12.2x | 0 |
+| 4 | [Gartner, Inc.](IT.md) | IT | Services-Management Services | $11,689.3M | 74 | 80 | 82 | 57 | 62 | 84 | 31% | 16.0x | 0 |
+| 5 | [Cirrus Logic, Inc.](CRUS.md) | CRUS | Semiconductors & Related Devices | $5,643.4M | 73 | 73 | 69 | 58 | 81 | 84 | 25% | 13.6x | 0 |
+| 6 | [CF Industries Holdings, Inc.](CF.md) | CF | Agricultural Chemicals | $17,810.2M | 72 | 70 | 52 | 75 | 63 | 90 | 42% | 9.9x | 0 |
+| 7 | [EOG Resources, Inc.](EOG.md) | EOG | Crude Petroleum & Natural Gas | $79,390.3M | 72 | 69 | 67 | 73 | 56 | 88 | 52% | 15.9x | 0 |
+| 8 | [Stride, Inc.](LRN.md) | LRN | Services-Educational Services | $3,346.2M | 72 | 51 | 82 | 75 | 60 | 92 | 45% | 9.9x | 0 |
+| 9 | [Danaos Corporation](DAC.md) | DAC | Deep Sea Foreign Transportation of  Freight | $2,664.8M | 72 | 44 | 57 | 80 | 80 | 97 | 92% | 5.4x | 1 |
+| 10 | [Lennar Corporation](LEN.md) | LEN | General Bldg Contractors - Residential Bldgs | $21,697.6M | 72 | 60 | 60 | 69 | 80 | 88 | 28% | 10.4x | 0 |
+| 11 | [Buckle, Inc. (The)](BKE.md) | BKE | Retail-Family Clothing Stores | $2,146.5M | 71 | 84 | 65 | 44 | 65 | 89 | 29% | 10.2x | 0 |
+| 12 | [Euroseas Ltd.](ESEA.md) | ESEA | Deep Sea Foreign Transportation of  Freight | $434.5M | 71 | 68 | 56 | 71 | 44 | 98 | 99% | 3.2x | 2 |
+| 13 | [Cal-Maine Foods, Inc.](CALM.md) | CALM | Agricultural Prod-Livestock & Animal Specialties | $3,070.1M | 71 | 53 | 45 | 83 | 73 | 93 | 47% | 9.7x | 0 |
+| 14 | [Sprouts Farmers Market, Inc.](SFM.md) | SFM | Retail-Grocery Stores | $4,698.8M | 70 | 75 | 50 | 58 | 74 | 85 | 20% | 9.0x | 0 |
+| 15 | [Star Group L.P.](SGU.md) | SGU | Retail-Retail Stores, NEC | $422.3M | 70 | 71 | 71 | 45 | 62 | 94 | 48% | 5.7x | 0 |
+| 16 | [Grand Canyon Education, Inc.](LOPE.md) | LOPE | Services-Educational Services | $2,823.8M | 70 | 83 | 66 | 31 | 84 | 83 | 20% | 13.1x | 0 |
+| 17 | [Build-A-Bear Workshop, Inc.](BBW.md) | BBW | Retail-Hobby, Toy & Game Shops | $331.8M | 70 | 77 | 23 | 68 | 75 | 90 | 31% | 6.4x | 0 |
+| 18 | [International Money Express, Inc.](IMXI.md) | IMXI | Services-Business Services, NEC | $158.0M | 69 | 68 | 32 | 63 | 75 | 96 | 56% | 4.8x | 0 |
+| 19 | [Magnolia Oil & Gas Corporation](MGY.md) | MGY | Crude Petroleum & Natural Gas | $6,279.9M | 69 | 71 | 73 | 70 | 39 | 82 | 57% | 19.3x | 0 |
+| 20 | [Cognizant Technology Solutions Corporation](CTSH.md) | CTSH | Services-Computer Programming Services | $28,645.7M | 69 | 80 | 63 | 39 | 75 | 83 | 18% | 12.8x | 0 |
+| 21 | [Chord Energy Corporation](CHRD.md) | CHRD | Crude Petroleum & Natural Gas | $6,984.0M | 69 | 62 | 66 | 68 | 70 | 77 | 113% | 157.1x | 0 |
+| 22 | [SM Energy Company](SM.md) | SM | Crude Petroleum & Natural Gas | $7,264.4M | 69 | 55 | 66 | 71 | 48 | 97 | 94% | 11.2x | 1 |
+| 23 | [PrimeEnergy Resources Corporation](PNRG.md) | PNRG | Crude Petroleum & Natural Gas | $399.1M | 69 | 63 | 39 | 82 | 58 | 89 | 48% | 15.2x | 2 |
+| 24 | [Toll Brothers, Inc.](TOL.md) | TOL | Operative Builders | $13,461.3M | 69 | 59 | 63 | 70 | 69 | 81 | 17% | 10.0x | 0 |
+| 25 | [Monarch Casino & Resort, Inc.](MCRI.md) | MCRI | Hotels & Motels | $1,851.6M | 69 | 63 | 62 | 78 | 65 | 74 | 17% | 18.3x | 0 |
 
 Full scored table: [results/2026-12/eligible.csv](../../results/2026-12/eligible.csv).

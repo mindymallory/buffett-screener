@@ -2,38 +2,38 @@
 
 Nasdaq · Hotels & Motels (SIC 7011) · HQ RENO, NV · Large accelerated filer
 
-**Rank 21 of 372 eligible companies in 2026-12.** Total score 66/100. Market cap $1,850.2M at $104.91 (close 2026-12-02). Average daily trading $18.4M. P/E 18.2x. Upside if things go right: **17% a year**.
+**Rank 25 of 784 eligible companies in 2026-12.** Total score 69/100. Market cap $1,851.6M at $104.99 (close 2026-12-02). Average daily trading $18.4M. P/E 18.3x. Upside if things go right: **17% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 67 | 61 | 76 | 62 | 61 | 66 |
+| 63 | 62 | 78 | 65 | 74 | 69 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 16% | 76 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 13% | 86 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 16% | 74 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 13% | 82 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 23% | 18 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.27 | 74 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +8.7 pts | 78 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 120% | 71 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 29% | 39 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 24% | 94 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 23% | 74 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 8% | 50 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 31% | 75 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 1.2x | 18 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -1% | 45 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 5% | 51 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 8% | 56 |  |
-| Price | Upside if things go right, per year | 17% | 68 | See the note at the end |
+| Moat | Operating-margin variability, 10 yrs | 0.27 | 60 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +8.7 pts | 79 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 70 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 120% | 75 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 29% | 41 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 24% | 95 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 23% | 77 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | 8% | 46 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 31% | 78 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 1.2x | 24 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -1% | 38 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 5% | 66 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 8% | 71 |  |
+| Price | Upside if things go right, per year | 17% | 80 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -53,7 +53,6 @@ Nasdaq · Hotels & Motels (SIC 7011) · HQ RENO, NV · Large accelerated filer
 ## Most recent figures
 
 - Revenue: $565.4M (twelve months to 2026-09-30)
-- Operating income: $40.7M (fiscal year to 2017-12-31)
 - Net income: $115.1M (twelve months to 2026-09-30)
 - Operating cash flow: $168.2M (twelve months to 2026-09-30)
 - Capital spending: $25.6M (twelve months to 2026-09-30)
@@ -66,7 +65,7 @@ Nasdaq · Hotels & Motels (SIC 7011) · HQ RENO, NV · Large accelerated filer
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-02-24: https://www.sec.gov/Archives/edgar/data/907242/000110465926018717/mcri-20251231x10k.htm
+Source: Annual report filed 2026-02-24: https://www.sec.gov/Archives/edgar/data/907242/000110465926018717/mcri-20251231x10k.htm
 
 > Item 1. Business
 > ​

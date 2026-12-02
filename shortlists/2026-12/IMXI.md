@@ -2,38 +2,38 @@
 
 Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ MIAMI, FL · Accelerated filer
 
-**Rank 8 of 372 eligible companies in 2026-12.** Total score 69/100. Market cap $154.9M at $5.12 (close 2026-12-02). Average daily trading $7.6M. P/E 4.7x. Upside if things go right: **57% a year**.
+**Rank 18 of 784 eligible companies in 2026-12.** Total score 69/100. Market cap $158.0M at $5.23 (close 2026-12-02). Average daily trading $7.7M. P/E 4.8x. Upside if things go right: **56% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 71 | 34 | 63 | 71 | 93 | 69 |
+| 68 | 32 | 63 | 75 | 96 | 69 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 22% | 89 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 12% | 84 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 22% | 88 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 12% | 80 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.51 | 45 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -1.3 pts | 23 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 2 | 21 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 80% | 35 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 27% | 45 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 11% | 69 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 32% | 84 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 17% | 78 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 3% | 30 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 1.0x | 20 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.5x | 65 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -21% | 92 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 18% | 90 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 48% | 96 |  |
-| Price | Upside if things go right, per year | 57% | 92 | See the note at the end |
+| Moat | Operating-margin variability, 10 yrs | 0.51 | 37 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | -1.3 pts | 22 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 2 | 16 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 80% | 34 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 27% | 46 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 11% | 68 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 32% | 87 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | 17% | 79 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 3% | 25 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 1.0x | 26 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 2.5x | 75 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -21% | 91 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 18% | 95 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 47% | 98 |  |
+| Price | Upside if things go right, per year | 56% | 95 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -65,7 +65,7 @@ Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ MIAMI, FL · Accelera
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-03-06: https://www.sec.gov/Archives/edgar/data/1683695/000162828026015647/imxi-20251231.htm
+Source: Annual report filed 2026-03-06: https://www.sec.gov/Archives/edgar/data/1683695/000162828026015647/imxi-20251231.htm
 
 > ITEM 1. BUSINESS
 > Overview

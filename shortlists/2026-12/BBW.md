@@ -2,38 +2,38 @@
 
 NYSE · Retail-Hobby, Toy & Game Shops (SIC 5945) · HQ ST LOUIS, MO · Accelerated filer
 
-**Rank 14 of 372 eligible companies in 2026-12.** Total score 68/100. Market cap $325.1M at $26.39 (close 2026-12-02). Average daily trading $12.0M. P/E 6.2x. Upside if things go right: **32% a year**.
+**Rank 17 of 784 eligible companies in 2026-12.** Total score 70/100. Market cap $331.8M at $26.93 (close 2026-12-02). Average daily trading $12.1M. P/E 6.4x. Upside if things go right: **31% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 78 | 24 | 66 | 71 | 82 | 68 |
+| 77 | 23 | 68 | 75 | 90 | 70 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 40% | 98 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 34% | 99 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 54% | 76 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 1.45 | 14 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +16.8 pts | 90 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 2 | 21 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 61% | 19 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 34% | 32 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 16% | 81 |  |
+| Moat | Return on capital, 5-yr median | 40% | 97 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 34% | 98 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 54% | 75 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 1.45 | 11 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +16.8 pts | 91 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 2 | 16 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 61% | 18 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 34% | 34 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 16% | 84 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | n/a | n/a | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 21% | 85 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 42% | 82 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 1.6x | 33 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -12% | 78 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 9% | 74 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 22% | 91 |  |
-| Price | Upside if things go right, per year | 32% | 82 | See the note at the end |
+| Growth | Book value per share growth, 5-yr annual rate | 21% | 87 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 42% | 85 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 1.6x | 45 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -12% | 77 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 9% | 85 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 21% | 96 |  |
+| Price | Upside if things go right, per year | 31% | 89 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -65,7 +65,7 @@ NYSE · Retail-Hobby, Toy & Game Shops (SIC 5945) · HQ ST LOUIS, MO · Accelera
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-04-16: https://www.sec.gov/Archives/edgar/data/1113809/000143774926012501/bbw20251218c_10k.htm
+Source: Annual report filed 2026-04-16: https://www.sec.gov/Archives/edgar/data/1113809/000143774926012501/bbw20251218c_10k.htm
 
 > ITEM 1. 
 >

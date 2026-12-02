@@ -2,38 +2,38 @@
 
 NYSE · Services-Educational Services (SIC 8200) · HQ RESTON, VA · Large accelerated filer
 
-**Rank 4 of 372 eligible companies in 2026-12.** Total score 70/100. Market cap $3,326.7M at $79.11 (close 2026-12-02). Average daily trading $65.5M. P/E 9.8x. Upside if things go right: **45% a year**.
+**Rank 8 of 784 eligible companies in 2026-12.** Total score 72/100. Market cap $3,346.2M at $79.58 (close 2026-12-02). Average daily trading $65.5M. P/E 9.9x. Upside if things go right: **45% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 56 | 81 | 72 | 56 | 85 | 70 |
+| 51 | 82 | 75 | 60 | 92 | 72 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 11% | 55 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 9% | 71 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 37% | 51 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.67 | 33 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +11.3 pts | 83 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 131% | 79 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 1% | 90 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 10% | 66 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 41% | 89 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 12% | 64 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 23% | 67 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.3x | 52 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.6x | 66 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | 13% | 9 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 11% | 78 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 15% | 85 |  |
-| Price | Upside if things go right, per year | 45% | 88 | See the note at the end |
+| Moat | Return on capital, 5-yr median | 11% | 51 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 9% | 64 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 37% | 49 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 0.67 | 26 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +11.3 pts | 84 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 70 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 131% | 82 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 1% | 93 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 10% | 65 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 41% | 92 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | 14% | 72 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 23% | 70 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.3x | 64 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 2.6x | 76 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | 13% | 7 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 10% | 89 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 15% | 92 |  |
+| Price | Upside if things go right, per year | 45% | 93 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -48,7 +48,7 @@ NYSE · Services-Educational Services (SIC 8200) · HQ RESTON, VA · Large accel
 | 2023-06-30 | 1,837.4 | 165.5 | 126.9 | 178.5 | 9% | 9% | 2.97 | 42.7 | 413.9 | 354.4 | 1,032.7 |
 | 2024-06-30 | 2,040.1 | 249.6 | 204.2 | 245.1 | 12% | 11% | 4.69 | 43.5 | 415.5 | 717.5 | 1,318.1 |
 | 2025-06-30 | 2,405.3 | 360.1 | 287.9 | 394.2 | 15% | 14% | 5.95 | 48.4 | 417.2 | 625.7 | 1,547.8 |
-| 2026-06-30 | 2,518.1 | 450.8 | 338.2 | 393.0 | 18% | n/a | 7.14 | 47.3 | 0.0 | 0.0 | n/a |
+| 2026-06-30 | 2,518.1 | 450.8 | 338.2 | 393.0 | 18% | 17% | 7.14 | 47.3 | 418.0 | 958.0 | 1,632.3 |
 
 ## Most recent figures
 
@@ -66,7 +66,7 @@ NYSE · Services-Educational Services (SIC 8200) · HQ RESTON, VA · Large accel
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-08-05: https://www.sec.gov/Archives/edgar/data/1157408/000110465926090515/lrn-20260630x10k.htm
+Source: Annual report filed 2026-08-05: https://www.sec.gov/Archives/edgar/data/1157408/000110465926090515/lrn-20260630x10k.htm
 
 > ITEM 1. 
 > BUSINESS

@@ -2,38 +2,38 @@
 
 Nasdaq · Crude Petroleum & Natural Gas (SIC 1311) · HQ HOUSTON, TX · Non-accelerated filer; Smaller reporting company
 
-**Rank 16 of 372 eligible companies in 2026-12.** Total score 67/100. Market cap $403.7M at $256.38 (close 2026-12-02). Average daily trading $14.1M. P/E 15.3x. Upside if things go right: **48% a year**.
+**Rank 23 of 784 eligible companies in 2026-12.** Total score 69/100. Market cap $399.1M at $253.46 (close 2026-12-02). Average daily trading $14.2M. P/E 15.2x. Upside if things go right: **48% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 65 | 40 | 81 | 54 | 81 | 67 |
+| 63 | 39 | 82 | 58 | 89 | 69 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 17% | 78 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 3% | 27 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 93% | 97 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.71 | 31 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +19.7 pts | 92 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 117% | 69 | Are the earnings real cash, after stock pay? |
+| Moat | Return on capital, 5-yr median | 17% | 77 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 3% | 23 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 93% | 98 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 0.71 | 24 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +19.7 pts | 93 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 1 | 31 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 117% | 73 | Are the earnings real cash, after stock pay? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 51% | 14 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 26% | 95 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 53% | 94 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 13% | 68 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 19% | 62 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 1.4x | 27 |  |
+| Growth | Revenue growth, 5-yr annual rate | 26% | 96 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 53% | 96 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | 13% | 66 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 19% | 64 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 1.4x | 38 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | 21% | 3 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 11% | 81 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 8% | 64 |  |
-| Price | Upside if things go right, per year | 48% | 90 | See the note at the end |
+| Price | Owner earnings / enterprise value | 12% | 91 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 9% | 77 |  |
+| Price | Upside if things go right, per year | 48% | 94 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -53,7 +53,6 @@ Nasdaq · Crude Petroleum & Natural Gas (SIC 1311) · HQ HOUSTON, TX · Non-acce
 ## Most recent figures
 
 - Revenue: $178.6M (twelve months to 2026-09-30)
-- Operating income: $40.6M (twelve months to 2023-09-30)
 - Net income: $21.5M (twelve months to 2026-09-30)
 - Operating cash flow: $74.1M (twelve months to 2026-09-30)
 - Capital spending: $26.0M (twelve months to 2026-09-30)
@@ -67,7 +66,7 @@ Nasdaq · Crude Petroleum & Natural Gas (SIC 1311) · HQ HOUSTON, TX · Non-acce
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-04-16: https://www.sec.gov/Archives/edgar/data/56868/000143774926012531/pnrg20251231_10k.htm
+Source: Annual report filed 2026-04-16: https://www.sec.gov/Archives/edgar/data/56868/000143774926012531/pnrg20251231_10k.htm
 
 > Item 1.
 >

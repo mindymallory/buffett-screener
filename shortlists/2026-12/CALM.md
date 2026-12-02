@@ -2,38 +2,38 @@
 
 Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGELAND, MS · Large accelerated filer
 
-**Rank 6 of 372 eligible companies in 2026-12.** Total score 70/100. Market cap $3,082.4M at $65.99 (close 2026-12-02). Average daily trading $76.7M. P/E 9.7x. Upside if things go right: **47% a year**.
+**Rank 13 of 784 eligible companies in 2026-12.** Total score 71/100. Market cap $3,070.1M at $65.72 (close 2026-12-02). Average daily trading $76.8M. P/E 9.7x. Upside if things go right: **47% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 56 | 47 | 81 | 71 | 87 | 70 |
+| 53 | 45 | 83 | 73 | 93 | 71 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 15% | 73 | After-tax operating profit per dollar of equity and debt |
-| Moat | Return on capital, worst of last 5 yrs | 10% | 79 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 15% | 70 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 10% | 71 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 23% | 20 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 1.52 | 13 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +25.0 pts | 94 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
+| Moat | Operating-margin variability, 10 yrs | 1.52 | 11 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +25.0 pts | 95 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 1 | 31 | Buffett wanted none |
 | Earnings power | Owner cash flow / net income, 5 yrs | 91% | 48 | Are the earnings real cash, after stock pay? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 21% | 55 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 17% | 84 |  |
+| Growth | Revenue growth, 5-yr annual rate | 17% | 87 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 89% | 98 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 22% | 86 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 18% | 58 | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 7.7x | 94 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -2% | 48 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 14% | 86 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 15% | 85 |  |
-| Price | Upside if things go right, per year | 47% | 89 | See the note at the end |
+| Growth | Book value per share growth, 5-yr annual rate | 22% | 89 | Buffett's own yardstick |
+| Growth | Return on retained earnings, 5 yrs | 18% | 59 | EPS gained per dollar kept rather than paid out |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 7.7x | 97 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -2% | 42 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 14% | 93 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 15% | 92 |  |
+| Price | Upside if things go right, per year | 47% | 93 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -66,7 +66,7 @@ Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGE
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-07-22: https://www.sec.gov/Archives/edgar/data/16160/000156276226000080/calm2026053010K.htm
+Source: Annual report filed 2026-07-22: https://www.sec.gov/Archives/edgar/data/16160/000156276226000080/calm2026053010K.htm
 
 > Item 1. Business
 >

@@ -2,38 +2,38 @@
 
 NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large accelerated filer
 
-**Rank 5 of 372 eligible companies in 2026-12.** Total score 70/100. Market cap $2,147.0M at $41.68 (close 2026-12-02). Average daily trading $20.3M. P/E 10.2x. Upside if things go right: **29% a year**.
+**Rank 11 of 784 eligible companies in 2026-12.** Total score 71/100. Market cap $2,146.5M at $41.67 (close 2026-12-02). Average daily trading $20.3M. P/E 10.2x. Upside if things go right: **29% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 87 | 66 | 46 | 61 | 80 | 70 |
+| 84 | 65 | 44 | 65 | 89 | 71 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on capital, 5-yr median | 52% | 99 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, 5-yr median | 52% | 98 | After-tax operating profit per dollar of equity and debt |
 | Moat | Return on capital, worst of last 5 yrs | 45% | 99 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 49% | 71 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.22 | 79 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 62 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
-| Earnings power | Owner cash flow / net income, 5 yrs | 99% | 55 | Are the earnings real cash, after stock pay? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 68 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 8% | 52 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 13% | 54 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 1% | 16 | Buffett's own yardstick |
+| Moat | Gross margin, 5-yr median | 49% | 70 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 0.22 | 67 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 60 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 70 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 99% | 57 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 69 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 8% | 49 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 13% | 53 | Smoothed with three-year averages |
+| Growth | Book value per share growth, 5-yr annual rate | 1% | 14 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | n/a | n/a | EPS gained per dollar kept rather than paid out |
-| Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 85 |  |
-| Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.1x | 53 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | 3% | 23 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 11% | 81 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 14% | 83 |  |
-| Price | Upside if things go right, per year | 29% | 78 | See the note at the end |
+| Balance sheet | Net debt / owner earnings | none (net cash) | 84 | Years of owner earnings to repay debt |
+| Balance sheet | Debt / equity | 0.0x | 90 |  |
+| Balance sheet | Operating income / interest | 100.0x | 68 | 100x means no meaningful interest |
+| Balance sheet | Current assets / current liabilities | 2.1x | 64 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | 3% | 19 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 11% | 90 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 14% | 91 |  |
+| Price | Upside if things go right, per year | 29% | 87 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -66,7 +66,7 @@ NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large acce
 
 ## Business, from the latest 10-K
 
-Source: 10-K filed 2026-04-01: https://www.sec.gov/Archives/edgar/data/885245/000088524526000012/bke-20260131.htm
+Source: Annual report filed 2026-04-01: https://www.sec.gov/Archives/edgar/data/885245/000088524526000012/bke-20260131.htm
 
 > ITEM 1 - BUSINESS
 > The Buckle, Inc. (the "Company") is a retailer of medium to better-priced casual apparel, footwear, and accessories for fashion-conscious men, women, and kids. As of January 31, 2026, the Company operated 440 retail stores in 42 states throughout the United States under the names "Buckle" and "Buckle Youth." The Company markets a wide selection of casual apparel including denims, other casual bottoms, tops, sportswear, outerwear, accessories, and footwear. The Company emphasizes personalized attention to its customers and provides customer services such as free hemming, free gift-packaging, the Buckle private label credit card, and a guest loyalty program. Most stores are located in regional shopping malls and lifestyle centers. In recent years, however, the Company has successfully relocated several of its stores in smaller and middle markets from enclosed malls into power center locations, with continued plans for pursuing more such relocation opportunities in the future. The majority of the Company's central office functions, including purchasing, pricing, accounting, marketing, and distribution, are controlled from its corporate offices and distribution center in Kearney, Nebraska. The Company’s men’s buying team is located in Overland Park, Kansas.
