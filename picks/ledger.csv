@@ -1,1 +1,6 @@
 month,rank,ticker,company,cik,price_date,price_at_pick,score,upside_3y,one_liner
+2026-12,1,LULU,lululemon athletica inc.,1397187,2026-12-02,104.77,78.3,0.5002,"35%+ ROIC brand, no debt, ~5x TTM EV/EBIT; Americas slump and new CEO are the risk"
+2026-12,2,LRN,"Stride, Inc.",1157408,2026-12-02,79.58,72.0,0.448,"Online K-12 operator, margins up 6 straight years, ~6.4x EV/EBIT with net cash; class action must be checked"
+2026-12,3,ADBE,Adobe Inc.,796343,2026-12-02,223.96,75.7,0.3098,"Wonderful company at a fair price: 88% gross margin, ROIC 24%+, net cash, ~9x EV/EBIT on AI fears"
+2026-12,4,IT,"Gartner, Inc.",749251,2026-12-02,185.3,73.9,0.3065,"Research subscription franchise at ~10x EV/EBIT, shrinking share count ~15%/yr; needs contract value to reaccelerate"
+2026-12,5,INMD,InMode Ltd.,1742692,2026-12-02,12.84,77.0,0.6026,"84% gross margin device maker at ~5x EBIT net of cash; founder bid of $16.20 vs $12.84, but revenue shrinking"
