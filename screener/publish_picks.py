@@ -17,8 +17,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER_FIELDS = [
     "month", "rank", "ticker", "company", "cik", "price_date",
-    "price_at_pick", "score", "upside_3y", "one_liner",
+    "price_at_pick", "verdict", "buy_below", "score", "upside_3y", "one_liner",
 ]
+VERDICTS = ("fat pitch", "worth a look", "pass for now")
 START = "<!-- LATEST_PICKS_START -->"
 END = "<!-- LATEST_PICKS_END -->"
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July",
@@ -67,6 +68,19 @@ def validate(picks: list[dict], shortlist: dict) -> list[dict]:
             raise PickError(f"{ticker} needs a one_liner.")
         if len(one_liner) > 200:
             raise PickError(f"{ticker}'s one_liner is {len(one_liner)} characters; keep it under 200.")
+        verdict = " ".join(str(p.get("verdict") or "").lower().split())
+        if verdict and verdict not in VERDICTS:
+            raise PickError(f"{ticker}'s verdict must be one of: {', '.join(VERDICTS)}.")
+        buy_below = p.get("buy_below")
+        if buy_below in (None, ""):
+            buy_below = ""
+        else:
+            try:
+                buy_below = round(float(buy_below), 2)
+            except (TypeError, ValueError):
+                raise PickError(f"{ticker}'s buy_below must be a price or null.") from None
+            if buy_below <= 0:
+                raise PickError(f"{ticker}'s buy_below must be positive.")
         c = by_ticker[ticker]
         rows.append({
             "month": shortlist["month"],
@@ -76,6 +90,8 @@ def validate(picks: list[dict], shortlist: dict) -> list[dict]:
             "cik": c["cik"],
             "price_date": shortlist["price_date"],
             "price_at_pick": c["price"],
+            "verdict": verdict,
+            "buy_below": buy_below,
             "score": c["score"],
             "upside_3y": c["upside_3y"],
             "one_liner": one_liner,
@@ -100,18 +116,27 @@ def write_ledger(root: Path, month: str, rows: list[dict]) -> Path:
 
 
 def picks_table(month: str, rows: list[dict]) -> str:
-    lines = [
-        f"**{month_label(month)}** ([full report](reports/{month}.md)), prices as of {rows[0]['price_date']}:",
-        "",
-        "| # | Company | Ticker | Price at pick | Score | Upside if things go right | Why |",
-        "|---|---|---|---|---|---|---|",
-    ]
+    labeled = any(r.get("verdict") for r in rows)
+    lines = [f"**{month_label(month)}** ([full report](reports/{month}.md)), prices as of {rows[0]['price_date']}:", ""]
+    if labeled:
+        n = sum(1 for r in rows if r.get("verdict") == "fat pitch")
+        lines += [f"**Fat pitches this month: {n}.** Buffett's base rate is three or four a year, "
+                  "so most months have none.", ""]
+        lines += ["| # | Company | Ticker | Verdict | Price at pick | Compelling below | Score | Why |",
+                  "|---|---|---|---|---|---|---|---|"]
+    else:
+        lines += ["| # | Company | Ticker | Price at pick | Score | Upside if things go right | Why |",
+                  "|---|---|---|---|---|---|---|"]
     for r in rows:
-        upside = f"{float(r['upside_3y']):.0%}/yr" if r["upside_3y"] not in (None, "") else "n/a"
-        lines.append(
-            f"| {r['rank']} | {r['company']} | {r['ticker']} | ${float(r['price_at_pick']):,.2f} "
-            f"| {float(r['score']):.0f} | {upside} | {r['one_liner']} |"
-        )
+        price = f"${float(r['price_at_pick']):,.2f}"
+        if labeled:
+            below = f"${float(r['buy_below']):,.2f}" if r.get("buy_below") not in (None, "") else "n/a"
+            lines.append(f"| {r['rank']} | {r['company']} | {r['ticker']} | {(r.get('verdict') or '').capitalize()} "
+                         f"| {price} | {below} | {float(r['score']):.0f} | {r['one_liner']} |")
+        else:
+            upside = f"{float(r['upside_3y']):.0%}/yr" if r["upside_3y"] not in (None, "") else "n/a"
+            lines.append(f"| {r['rank']} | {r['company']} | {r['ticker']} | {price} "
+                         f"| {float(r['score']):.0f} | {upside} | {r['one_liner']} |")
     return "\n".join(lines)
 
 

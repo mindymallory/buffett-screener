@@ -23,6 +23,8 @@ The monthly data job, which runs on GitHub Actions, has already screened every e
 
 - "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price." Quality first, but price decides the return.
 - Mindy's hurdle is the potential for **50%+ a year**. Buffett said he could do that on small sums by finding overlooked small companies. That takes a good business, a low price relative to what it earns, and growth, all at once. Most shortlisted names won't clear it. Say so plainly rather than stretching.
+- **Calibrate to Buffett's base rate.** Truly compelling opportunities, his "fat pitches," are rare. Expect about three or four a year across all months combined, so most months will have none. Mindy expects to pass on most of the five, and that's fine. Still return the five best each month, but label each one honestly (section 6). Never call something a fat pitch to fill a month.
+- **A fat pitch** passes every test in section 4 and has a margin of safety on price: it trades at or below your "compelling below" price on demonstrated, not hoped-for, numbers. If the case needs the current earnings slide to stop, or needs the market to rerate the stock, it is not a fat pitch.
 - Demonstrated, consistent earning power beats projections. No turnarounds.
 - Simple businesses she can understand.
 
@@ -43,7 +45,7 @@ Reject, with a one-line reason, any company that is:
 2. **Earnings power.** Consistent profits, owner cash flow (after stock-based pay) close to net income, modest capital needs.
 3. **Growth and reinvestment.** Revenue and per-share earnings growth, return on retained earnings, and room to keep reinvesting at high returns.
 4. **Balance sheet.** Net cash, or debt payable from two or three years of owner earnings. No dilution. Sensible buybacks and dividends.
-5. **Price.** Owner-earnings yield, EV/EBIT, P/E, and the dossier's "upside if things go right" figure. Sanity-check that figure: is the growth rate plausible, and is a 15x exit multiple reasonable for this business?
+5. **Price.** Owner-earnings yield, EV/EBIT, P/E, and the dossier's "upside if things go right" figure. Sanity-check that figure: is the growth rate plausible, and is a 15x exit multiple reasonable for this business? The dossier also gives the price at which that scenario returns 50% a year. Use it as the starting point for your "compelling below" price, and lower it if the growth assumption is contradicted by current guidance or flattered by a cyclical peak.
 6. **Management.** Judge capital allocation from the numbers. Note insider ownership or buying if you find it.
 
 ## 5. Web check
@@ -59,9 +61,15 @@ Use this structure:
 
 <One paragraph: how many companies were screened and shortlisted, what the shortlist looked like, anything that stood out, and any data problems.>
 
+**Fat pitches this month: <N>.** <One sentence. Usually N is 0; say so plainly.>
+
 ## The five
 
+Rank fat pitches first, then "worth a look," then "pass for now."
+
 ### 1. <Company> (<TICKER>): <one-line hook>
+- **Verdict:** Fat pitch, Worth a look, or Pass for now, with the reason in one sentence. "Worth a look" means a good business whose price isn't compelling yet. "Pass for now" means it made the five only as the best of what was left.
+- **Compelling below:** $X a share (today $Y). Say how you set it.
 - **Business:** what it does and how it makes money, in two or three sentences.
 - **Moat:** named concretely, with the evidence.
 - **Numbers:** a small table from the dossier: ROIC, operating margin, revenue growth, EPS growth, net debt to owner earnings, owner-earnings yield, P/E, upside if things go right.
@@ -85,13 +93,15 @@ These are research leads for Mindy's own due diligence, not investment advice.
 
 ## 7. Write `reports/M.picks.json`
 
-Five objects, best first (fewer only if fewer deserve her time):
+Five objects, in the same order as the report:
 
 ```json
-[{"rank": 1, "ticker": "ABC", "one_liner": "Why it made the cut, in under 150 characters"}]
+[{"rank": 1, "ticker": "ABC", "verdict": "worth a look", "buy_below": 41.50, "one_liner": "Why it made the cut, in under 150 characters"}]
 ```
 
-Every ticker must appear in `shortlists/M/shortlist.json`.
+- `verdict` is exactly one of `fat pitch`, `worth a look`, or `pass for now`.
+- `buy_below` is your "compelling below" price per share, or `null` if you can't set one honestly.
+- Every ticker must appear in `shortlists/M/shortlist.json`.
 
 ## 8. Record the picks
 
@@ -100,7 +110,7 @@ Run `python3 -m screener.publish_picks M`. It checks the picks, adds them to `pi
 ## 9. Commit and push
 
 ```
-git add reports picks README.md
+git add reports picks README.md docs
 git commit -m "Picks for M"
 git push
 ```
@@ -109,10 +119,10 @@ If the push is rejected because the branch moved, run `git pull --rebase` and pu
 
 ## 10. Notify
 
-Send one push notification: `Buffett screener M: TICK1, TICK2, TICK3, TICK4, TICK5. Details in reports/M.md.`
+Send one push notification, for example: `Buffett screener M: 0 fat pitches. Worth a look: TICK1, TICK2. Pass for now: TICK3, TICK4, TICK5. Details in reports/M.md.` If there is a fat pitch, lead with it: `Buffett screener M: fat pitch: TICK1 (compelling below $X, now $Y).`
 
 ## Rules
 
 - Use numbers only from the dossiers or from sources you cite. Never invent a figure. If a number looks wrong, say so instead of using it.
 - No buy or sell calls and no position sizes. These are research leads.
-- If fewer than five companies deserve her time, pick fewer and say why. Then write only those to the picks file.
+- Always list five, labeled honestly, unless fewer than five survive the hard nos in section 3. Then list only those and say why.

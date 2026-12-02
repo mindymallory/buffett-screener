@@ -83,6 +83,16 @@ def test_compounder_metrics_are_sensible():
     assert m["upside_3y"] > 0.40                      # cheap and growing: clears a 40%/yr scenario
 
 
+def test_price_for_50pct_is_where_the_scenario_returns_50pct():
+    m = run_one(compounder(), price=10.0)
+    p50 = m["price_for_50pct"]
+    assert 0 < p50
+    at_p50 = metrics.upside_if_things_go_right(m["owner_earnings"], m["growth_assumed"], p50 * m["shares_now"],
+                                               m["net_debt"], 15.0, 3)
+    assert at_p50 == pytest.approx(0.50, abs=1e-9)
+    assert (p50 > 10.0) == (m["upside_3y"] > 0.50)   # today's upside above 50% means today's price is below it
+
+
 def test_stock_pay_counts_against_owner_earnings():
     g = compounder()
     base = run_one(g, 10.0)

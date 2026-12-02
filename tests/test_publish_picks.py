@@ -75,3 +75,26 @@ def test_site_shows_latest_picks_and_report(tmp_path):
     assert "## Latest five" in index and "| 1 | CCC Inc. | CCC |" in index
     assert "(reports/2027-01.html)" in index
     assert (tmp_path / "docs" / "reports" / "2027-01.md").read_text(encoding="utf-8").startswith("---")
+
+
+def test_verdicts_and_compelling_below_prices_are_recorded(tmp_path):
+    picks = [
+        {"rank": 1, "ticker": "CCC", "verdict": "Fat Pitch", "buy_below": 14.5, "one_liner": "cheap moat"},
+        {"rank": 2, "ticker": "AAA", "verdict": "worth a look", "buy_below": 8.0, "one_liner": "good, pricey"},
+        {"rank": 3, "ticker": "EEE", "verdict": "pass for now", "buy_below": None, "one_liner": "best of the rest"},
+    ]
+    make_month(tmp_path, picks=picks)
+    publish(tmp_path, "2027-01")
+    ledger = read_ledger(tmp_path)
+    assert [r["verdict"] for r in ledger] == ["fat pitch", "worth a look", "pass for now"]
+    assert ledger[0]["buy_below"] == "14.5" and ledger[2]["buy_below"] == ""
+    readme = (tmp_path / "README.md").read_text(encoding="utf-8")
+    assert "**Fat pitches this month: 1.**" in readme
+    assert "| 1 | CCC Inc. | CCC | Fat pitch | $13.00 | $14.50 | 87 | cheap moat |" in readme
+    assert "| 3 | EEE Inc. | EEE | Pass for now | $15.00 | n/a |" in readme
+
+
+def test_rejects_unknown_verdict(tmp_path):
+    make_month(tmp_path, picks=[{"rank": 1, "ticker": "AAA", "verdict": "strong buy", "one_liner": "x"}])
+    with pytest.raises(PickError, match="verdict must be one of"):
+        publish(tmp_path, "2027-01")

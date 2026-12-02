@@ -60,19 +60,38 @@ def _smoothed_growth(s: pd.Series) -> float:
     return NAN
 
 
+def _future_equity(owner_earnings: float, growth: float, net_debt: float, fair_multiple: float, years: int) -> float:
+    """Equity value at the horizon: owner earnings grown at `growth`, valued at `fair_multiple`,
+    plus the cash generated along the way, less today's net debt."""
+    oe, g = _f(owner_earnings), _f(growth)
+    if not oe > 0 or math.isnan(g):
+        return NAN
+    future_oe = oe * (1 + g) ** years
+    cash_generated = sum(oe * (1 + g) ** t for t in range(1, years + 1))
+    return fair_multiple * future_oe + cash_generated - (_f(net_debt) if math.isfinite(_f(net_debt)) else 0.0)
+
+
 def upside_if_things_go_right(owner_earnings: float, growth: float, market_cap: float, net_debt: float,
                               fair_multiple: float, years: int) -> float:
     """Annualized return if owner earnings grow at `growth` for `years`, the business is then
     valued at `fair_multiple` times owner earnings, and the cash it generates along the way is kept."""
-    oe, g, mc = _f(owner_earnings), _f(growth), _f(market_cap)
-    if not (oe > 0 and mc > 0) or math.isnan(g):
+    mc = _f(market_cap)
+    future_equity = _future_equity(owner_earnings, growth, net_debt, fair_multiple, years)
+    if math.isnan(future_equity) or not mc > 0:
         return NAN
-    future_oe = oe * (1 + g) ** years
-    cash_generated = sum(oe * (1 + g) ** t for t in range(1, years + 1))
-    future_equity = fair_multiple * future_oe + cash_generated - (_f(net_debt) if math.isfinite(_f(net_debt)) else 0.0)
     if future_equity <= 0:
         return -1.0
     return min((future_equity / mc) ** (1.0 / years) - 1.0, 3.0)
+
+
+def price_for_annual_return(owner_earnings: float, growth: float, net_debt: float, fair_multiple: float,
+                            years: int, shares: float, target: float) -> float:
+    """Share price at which the same scenario returns `target` a year: the 'compelling below' price."""
+    future_equity = _future_equity(owner_earnings, growth, net_debt, fair_multiple, years)
+    sh = _f(shares)
+    if math.isnan(future_equity) or future_equity <= 0 or not sh > 0:
+        return NAN
+    return future_equity / (1 + target) ** years / sh
 
 
 def company_metrics(g: pd.DataFrame, latest: pd.Series | None, price: float, cfg: dict, today: dt.date) -> dict:
@@ -194,6 +213,7 @@ def company_metrics(g: pd.DataFrame, latest: pd.Series | None, price: float, cfg
                      if math.isfinite(x)]
     m["growth_assumed"] = float(np.clip(np.median(growth_inputs), 0, gcap)) if growth_inputs else 0.0
     m["upside_3y"] = upside_if_things_go_right(oe, m["growth_assumed"], mcap, net_debt, fair, horizon)
+    m["price_for_50pct"] = price_for_annual_return(oe, m["growth_assumed"], net_debt, fair, horizon, shares_now, 0.50)
 
     # Gate inputs.
     m["revenue_last"] = _f(rev[last_year])

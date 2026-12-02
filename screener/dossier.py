@@ -36,6 +36,11 @@ def times(x) -> str:
     return "n/a" if math.isnan(x) else f"{x:.1f}x"
 
 
+def dollars(x) -> str:
+    x = _num(x)
+    return "n/a" if math.isnan(x) else f"${x:,.2f}"
+
+
 def plain(x) -> str:
     x = _num(x)
     return "n/a" if math.isnan(x) else f"{x:,.0f}"
@@ -104,7 +109,8 @@ def dossier_markdown(r: pd.Series, hist: pd.DataFrame, ttm: dict, excerpt: str, 
         f"**Rank {int(r['rank'])} of {n_eligible} eligible companies in {month}.** Total score "
         f"{r['score_total']:.0f}/100. Market cap {money_m(r['market_cap'])} at ${r['price']:,.2f} "
         f"(close {r['price_date']}). Average daily trading {money_m(r['avg_dollar_volume_kusd'] * 1000)}. "
-        f"P/E {times(r['pe'])}. Upside if things go right: **{pct(r['upside_3y'])} a year**.",
+        f"P/E {times(r['pe'])}. Upside if things go right: **{pct(r['upside_3y'])} a year**. "
+        f"Price at which that scenario returns 50% a year: **{dollars(r.get('price_for_50pct'))}**.",
         "",
         "## Scores (percentiles among this month's eligible companies)",
         "",
@@ -173,7 +179,8 @@ def dossier_markdown(r: pd.Series, hist: pd.DataFrame, ttm: dict, excerpt: str, 
         f"({money_m(r['owner_earnings_normal'])}). They grow {pct(r['growth_assumed'])} a year for "
         f"{v['horizon_years']} years (the company's own recent pace, capped at {pct(v['max_growth_assumed'])}). "
         f"The business is then valued at {v['fair_multiple']:.0f}x owner earnings, plus the cash generated along the way, "
-        f"less today's net debt of {money_m(r['net_debt'])}. This is a scenario, not a forecast.",
+        f"less today's net debt of {money_m(r['net_debt'])}. This is a scenario, not a forecast. "
+        f"The same scenario returns 50% a year from a price of {dollars(r.get('price_for_50pct'))} a share.",
         "",
     ]
     return "\n".join(lines)
@@ -186,7 +193,8 @@ def shortlist_entry(r: pd.Series) -> dict:
         "price": round(float(r["price"]), 2), "market_cap_musd": round(float(r["market_cap"]) / 1e6, 1),
         "score": round(float(r["score_total"]), 1),
         **{f"score_{p}": round(float(r[f"score_{p}"]), 1) for p in PILLAR_LABELS},
-        "upside_3y": keep(r["upside_3y"]), "pe": keep(r["pe"]), "roic_med5": keep(r["roic_med5"]),
+        "upside_3y": keep(r["upside_3y"]), "price_for_50pct": keep(r.get("price_for_50pct")),
+        "pe": keep(r["pe"]), "roic_med5": keep(r["roic_med5"]),
         "rev_cagr5": keep(r["rev_cagr5"]), "eps_cagr5": keep(r["eps_cagr5"]),
         "net_debt_to_oe": keep(r["net_debt_to_oe"]), "oe_yield": keep(r["oe_yield"]),
         "sic": None if pd.isna(r.get("sic")) else int(r["sic"]), "industry": r.get("sic_description") or "",
@@ -224,15 +232,15 @@ def write_outputs(root: Path, month: str, screened: pd.DataFrame, scored: pd.Dat
         f"industry and red-flag exclusions, and these {len(short)} scored highest with at least "
         f"{pct(meta['min_upside_3y'])} a year of upside if things go right. Prices as of {meta['price_date']}.",
         "",
-        "| Rank | Company | Ticker | Industry | Market cap | Total | Moat | Earnings | Growth | Balance | Price | Upside/yr | P/E | Flags |",
-        "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
+        "| Rank | Company | Ticker | Industry | Market cap | Total | Moat | Earnings | Growth | Balance | Price | Upside/yr | 50%/yr below | P/E | Flags |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for _, r in short.iterrows():
         lines.append(
             f"| {int(r['rank'])} | [{r['company']}]({r['ticker']}.md) | {r['ticker']} | {r.get('sic_description') or ''} | "
             f"{money_m(r['market_cap'])} | {r['score_total']:.0f} | " +
             " | ".join(f"{r[f'score_{p}']:.0f}" for p in PILLAR_LABELS) +
-            f" | {pct(r['upside_3y'])} | {times(r['pe'])} | {len(r.get('flags') or [])} |")
+            f" | {pct(r['upside_3y'])} | {dollars(r.get('price_for_50pct'))} | {times(r['pe'])} | {len(r.get('flags') or [])} |")
     lines += ["", "Full scored table: [results/" + month + "/eligible.csv](../../results/" + month + "/eligible.csv)."]
     (sl_dir / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return sl_dir

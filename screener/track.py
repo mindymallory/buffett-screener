@@ -77,6 +77,12 @@ def to_markdown(perf: pd.DataFrame, today: dt.date) -> str:
         if len(held_year):
             lines.append(f"| Held a year or more | {len(held_year)} | {_p(held_year['return'].mean())} | "
                          f"{_p(held_year['iwm'].mean())} | {(held_year['return'] > held_year['iwm']).mean():.0%} |")
+        if "verdict" in priced.columns:
+            for label in ("fat pitch", "worth a look", "pass for now"):
+                sub = priced[priced["verdict"] == label]
+                if len(sub):
+                    lines.append(f"| Judged \"{label}\" | {len(sub)} | {_p(sub['return'].mean())} | "
+                                 f"{_p(sub['iwm'].mean())} | {(sub['return'] > sub['iwm']).mean():.0%} |")
         lines.append("")
         ann = priced["annualized"].dropna()
         lines.append(f"**The 50%-a-year test:** {len(ann)} picks have been held six months or more"

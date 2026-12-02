@@ -74,6 +74,14 @@ Only a cheap price combined with real growth produces numbers near 50%. That's t
 
 **6. Shortlist and judgment.** The 25 best total scores with at least 15% a year of upside get dossiers. Each dossier has scores, the ten-year record, trailing-twelve-month figures, red flags, and the business section of the latest 10-K. The Claude routine follows [prompts/judge.md](prompts/judge.md). It rejects anything that fails Buffett's standard, checks recent news on its finalists, and writes the report with five picks.
 
+**7. Verdicts.** Each of the five gets a label and a "compelling below" price:
+
+- **Fat pitch:** compelling now, with a margin of safety on demonstrated numbers.
+- **Worth a look:** a good business whose price isn't compelling yet.
+- **Pass for now:** the best of what was left.
+
+Buffett's base rate is three or four fat pitches a year, so most months have none. Expect to pass on most of the five; the "compelling below" prices are there for price alerts. The track record reports each label's returns separately, so you can see whether the labels earn their keep.
+
 ## The 50% test
 
 `picks/performance.md` follows every pick from the day it was picked, with dividends, against small caps (IWM) and the S&P 500 (SPY). After a year of picks you'll have an honest answer.
