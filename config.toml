@@ -1,0 +1,44 @@
+# Buffett Screener settings. Change a number here and the next run uses it; no code edits needed.
+
+[universe]
+# Exchange-listed only. Nothing from the OTC market.
+exchanges = ["Nasdaq", "NYSE", "NYSE American"]
+min_market_cap_musd = 50          # millions of dollars
+max_market_cap_musd = 5000
+min_price = 2.0                   # dollars per share
+min_avg_dollar_volume_kusd = 200  # 3-month average daily trading, thousands of dollars
+
+[exclusions]
+financials = true                 # banks, insurers, REITs, lenders (SIC 6000-6799): their accounts don't fit these metrics
+biotech = true                    # SIC 2836 biologicals and 8731 research labs
+pharma_max_rd_to_revenue = 0.15   # SIC 2834 drug makers stay only if R&D is below this share of revenue
+spac_lookback_years = 6           # drop companies whose former name looks like a SPAC within this many years
+
+[quality_gates]
+min_years_history = 5             # fiscal years of SEC data
+min_profitable_years_of_last5 = 4
+require_profitable_latest_year = true
+require_positive_fcf_5y = true    # cumulative free cash flow over five years
+min_revenue_musd = 25
+max_share_growth_5y = 0.30        # serial diluters are out
+max_data_age_months = 16          # latest annual report must be this recent
+
+[weights]
+# Five pillars. Each pillar is the average percentile of its metrics within this month's eligible companies.
+moat = 0.25
+earnings = 0.15
+growth = 0.20
+balance_sheet = 0.15
+price = 0.25
+
+[valuation]
+fair_multiple = 15.0              # exit value in years of owner earnings, for the "upside if things go right" figure
+max_growth_assumed = 0.25         # cap on the growth rate fed into that figure
+horizon_years = 3
+tax_rate = 0.21                   # used to turn operating income into after-tax returns on capital
+
+[shortlist]
+size = 25
+min_upside_3y = 0.15              # shortlisted names need at least this annualized upside if things go right
+min_metric_coverage = 0.70        # share of metrics a company must have data for to be shortlisted
+picks = 5
