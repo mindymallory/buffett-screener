@@ -114,6 +114,8 @@ def test_gates_catch_diluters_and_thin_data():
     gated = score.apply_basic_gates(df, CFG, TODAY)
     assert gated.loc[1, "fail_reason"] == ""
     assert gated.loc[3, "fail_reason"] == "share count grew too fast"
+    assert gated.loc[1, "all_fail_reasons"] == ""
+    assert "share count grew too fast" in gated.loc[3, "all_fail_reasons"]
     assert gated.loc[4, "fail_reason"] == "negative free cash flow over 5 years"
 
 

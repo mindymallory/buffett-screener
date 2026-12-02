@@ -35,11 +35,12 @@ PHARMA_SIC = 2834
 BLANK_CHECK_SIC = 6770
 
 
-def apply_basic_gates(df: pd.DataFrame, cfg: dict, today: dt.date) -> pd.DataFrame:
-    """Add a `fail_reason` column (empty when the company passes) for gates that need no SIC code."""
+def gate_checks(df: pd.DataFrame, cfg: dict, today: dt.date) -> list[tuple[str, pd.Series]]:
+    """(reason, fails) for every gate that needs no SIC code, in the order they're reported."""
     u, q = cfg["universe"], cfg["quality_gates"]
     fy_end = pd.to_datetime(df["fy_end"], errors="coerce")
     stale_cutoff = pd.Timestamp(today) - pd.DateOffset(months=int(q["max_data_age_months"]))
+    traded = df["share_of_days_traded"] if "share_of_days_traded" in df.columns else pd.Series(1.0, index=df.index)
     checks = [
         ("not listed in good standing", ~df["listing_ok"].astype(bool)),
         (f"fewer than {q['min_years_history']} years of SEC data", df["years_history"].fillna(0) < q["min_years_history"]),
@@ -49,6 +50,7 @@ def apply_basic_gates(df: pd.DataFrame, cfg: dict, today: dt.date) -> pd.DataFra
         ("market cap below range", df["market_cap"] < u["min_market_cap_musd"] * 1e6),
         ("market cap above range", df["market_cap"] > u["max_market_cap_musd"] * 1e6),
         ("too thinly traded", df["avg_dollar_volume_kusd"] < u["min_avg_dollar_volume_kusd"]),
+        ("trades too rarely for a reliable price", traded < u.get("min_share_of_days_traded", 0.0)),
         (f"revenue under ${q['min_revenue_musd']}M", df["revenue_last"] < q["min_revenue_musd"] * 1e6),
         ("lost money in the latest year", (df["net_income_last"] <= 0) if q["require_profitable_latest_year"] else False),
         (f"profitable in fewer than {q['min_profitable_years_of_last5']} of the last 5 years",
@@ -56,12 +58,20 @@ def apply_basic_gates(df: pd.DataFrame, cfg: dict, today: dt.date) -> pd.DataFra
         ("negative free cash flow over 5 years", (df["fcf_sum5"].fillna(-1) <= 0) if q["require_positive_fcf_5y"] else False),
         ("share count grew too fast", df["share_change5"] > q["max_share_growth_5y"]),
     ]
+    return [(label, pd.Series(mask, index=df.index).fillna(False).astype(bool)) for label, mask in checks]
+
+
+def apply_basic_gates(df: pd.DataFrame, cfg: dict, today: dt.date) -> pd.DataFrame:
+    """Add `fail_reason` (the first gate failed; empty when the company passes) and `all_fail_reasons`."""
+    checks = gate_checks(df, cfg, today)
     reason = pd.Series("", index=df.index, dtype=object)
+    every = pd.Series("", index=df.index, dtype=object)
     for label, mask in checks:
-        mask = pd.Series(mask, index=df.index).fillna(False).astype(bool)
         reason = reason.where((reason != "") | ~mask, label)
+        every = every.where(~mask, every.where(every == "", every + "; ") + label)
     out = df.copy()
     out["fail_reason"] = reason
+    out["all_fail_reasons"] = every
     return out
 
 

@@ -27,6 +27,10 @@ on:
         description: "Only print the raw SEC values behind these tickers (space-separated)"
         type: string
         default: ""
+      gate_report:
+        description: "Only report how many companies each gate removes (no commit)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,10 +54,11 @@ jobs:
           FORCE: ${{ inputs.force }}
           PROBE: ${{ inputs.probe }}
           INSPECT: ${{ inputs.inspect }}
+          GATE_REPORT: ${{ inputs.gate_report }}
         run: |
           month=$(date -u +%Y-%m)
           echo "month=$month" >> "$GITHUB_OUTPUT"
-          if [ -f "shortlists/$month/shortlist.json" ] && [ "$FORCE" != "true" ] && [ "$PROBE" != "true" ] && [ -z "$INSPECT" ]; then
+          if [ -f "shortlists/$month/shortlist.json" ] && [ "$FORCE" != "true" ] && [ "$PROBE" != "true" ] && [ -z "$INSPECT" ] && [ "$GATE_REPORT" != "true" ]; then
             echo "Shortlist for $month already exists; nothing to do."
             echo "work=false" >> "$GITHUB_OUTPUT"
           else
@@ -89,8 +94,14 @@ jobs:
           INSPECT: ${{ inputs.inspect }}
         run: python -m screener.inspect $INSPECT
 
+      - name: Gate report
+        if: steps.check.outputs.work == 'true' && inputs.gate_report
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python -m screener.gate_report
+
       - name: Run the screen
-        if: steps.check.outputs.work == 'true' && !inputs.probe && !inputs.inspect
+        if: steps.check.outputs.work == 'true' && !inputs.probe && !inputs.inspect && !inputs.gate_report
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           FORCE: ${{ inputs.force }}

@@ -30,6 +30,7 @@ def _summarize(data: pd.DataFrame, tickers: list[str]) -> list[dict]:
     if data.empty:
         return rows
     close, volume = data["Close"], data["Volume"]
+    recent_days = close.index[-63:]  # the market's trading days in the window, across all tickers
     for t in tickers:
         if t not in close.columns:
             continue
@@ -38,11 +39,13 @@ def _summarize(data: pd.DataFrame, tickers: list[str]) -> list[dict]:
             continue
         v = volume[t].reindex(c.index).fillna(0)
         dollar_volume = (c * v).tail(63)
+        traded = volume[t].reindex(recent_days).fillna(0) > 0
         rows.append({
             "ticker": t,
             "price": float(c.iloc[-1]),
             "price_date": c.index[-1].strftime("%Y-%m-%d"),
             "avg_dollar_volume_kusd": float(dollar_volume.mean()) / 1000.0,
+            "share_of_days_traded": float(traded.mean()) if len(traded) else float("nan"),
         })
     return rows
 
@@ -71,6 +74,6 @@ def fetch_prices(tickers: list[str], period: str = "3mo", chunk: int = 200, paus
             except Exception as e:  # noqa: BLE001
                 log.warning("Retry batch failed: %s", e)
             time.sleep(pause)
-    out = pd.DataFrame(rows, columns=["ticker", "price", "price_date", "avg_dollar_volume_kusd"])
+    out = pd.DataFrame(rows, columns=["ticker", "price", "price_date", "avg_dollar_volume_kusd", "share_of_days_traded"])
     log.info("Prices: %d of %d tickers", len(out), len(tickers))
     return out.drop_duplicates("ticker").reset_index(drop=True)

@@ -7,6 +7,7 @@ min_market_cap_musd = 50          # millions of dollars
 max_market_cap_musd = 5000
 min_price = 2.0                   # dollars per share
 min_avg_dollar_volume_kusd = 200  # 3-month average daily trading, thousands of dollars
+min_share_of_days_traded = 0.0    # share of the last ~63 trading days with any trade; 0 = no check
 min_price_coverage = 0.85         # stop and retry later if Yahoo prices fewer than this share of companies
 
 [exclusions]

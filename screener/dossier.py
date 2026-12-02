@@ -200,7 +200,9 @@ def write_outputs(root: Path, month: str, screened: pd.DataFrame, scored: pd.Dat
                   dossiers: dict[str, str], meta: dict) -> Path:
     res_dir = root / "results" / month
     res_dir.mkdir(parents=True, exist_ok=True)
-    cols = ["ticker", "company", "exchange", "market_cap", "price", "fail_reason"]
+    cols = ["ticker", "company", "exchange", "market_cap", "price", "avg_dollar_volume_kusd", "share_of_days_traded",
+            "years_history", "revenue_last", "net_income_last", "profitable_last5", "fcf_sum5", "share_change5",
+            "fail_reason", "all_fail_reasons"]
     screened[[c for c in cols if c in screened.columns]].sort_values("ticker").to_csv(res_dir / "screened.csv")
     scored.sort_values("score_total", ascending=False).drop(columns=["flags", "data_fixes"], errors="ignore").to_csv(
         res_dir / "eligible.csv", float_format="%.6g")
