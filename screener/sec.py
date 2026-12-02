@@ -95,20 +95,68 @@ def fetch_frame(tax: str, tag: str, unit: str, period: str, today: dt.date) -> l
     return obj.get("data", []) if obj else []
 
 
+# Fields whose alternative tags mean the same thing, so a 100x disagreement can only be a
+# filing that entered thousands or millions as dollars. (Cash and debt tags differ in scope,
+# so they're excluded.)
+SAME_MEANING = set(DURATION) | {"equity"}
+SCALE_GAP = 100.0
+
+
 def _collect(field: str, tags: list[str], unit: str, period: str, today: dt.date) -> dict[int, tuple]:
-    """cik -> (value, end date) for one field and period, applying tag preference or max."""
-    out: dict[int, tuple] = {}
-    for tag in tags:
+    """cik -> (value, end date) for one field and period, applying tag preference or max.
+
+    The SEC's frames keep each company's most recently filed value, so one later filing with a
+    scale error (thousands entered as dollars) can overwrite years of good numbers. When
+    same-meaning tags disagree by 100x or more, the larger one is taken.
+    """
+    seen: dict[int, list[tuple]] = defaultdict(list)
+    for tag in tags:  # in order of preference
         for d in fetch_frame("us-gaap", tag, unit, period, today):
-            cik, val = int(d["cik"]), d.get("val")
-            if val is None:
-                continue
-            if field in TAKE_MAX:
-                if cik not in out or val > out[cik][0]:
-                    out[cik] = (float(val), d.get("end"))
-            elif cik not in out:
-                out[cik] = (float(val), d.get("end"))
+            if d.get("val") is not None:
+                seen[int(d["cik"])].append((float(d["val"]), d.get("end")))
+    out: dict[int, tuple] = {}
+    for cik, vals in seen.items():
+        if field in TAKE_MAX:
+            out[cik] = max(vals, key=lambda v: v[0])
+            continue
+        chosen = vals[0]
+        if field in SAME_MEANING:
+            biggest = max(vals, key=lambda v: abs(v[0]))
+            if abs(chosen[0]) * SCALE_GAP <= abs(biggest[0]):
+                chosen = biggest
+        out[cik] = chosen
     return out
+
+
+SCALE_CHECK_FIELDS = ["revenue", "gross_profit", "operating_income", "ocf", "assets", "equity"]
+
+
+def repair_scale_errors(df: pd.DataFrame) -> pd.DataFrame:
+    """Fix or blank values that a mis-scaled filing shrank by a thousand or a million.
+
+    * Net income far from diluted EPS x diluted shares is replaced by that product.
+    * A value under 1/300 of the company's typical size for that line is treated as missing.
+    Each fix is recorded in a `data_fixes` column so the dossier can say what was changed.
+    """
+    df = df.copy()
+    notes = pd.Series([[] for _ in range(len(df))], index=df.index, dtype=object)
+    implied = df["eps_diluted"] * df["shares_diluted"]
+    ratio = (df["net_income"] / implied).abs()
+    bad_ni = (implied.abs() > 1e6) & df["net_income"].notna() & ((ratio < 1 / SCALE_GAP) | (ratio > SCALE_GAP))
+    for idx in df.index[bad_ni]:
+        notes[idx] = notes[idx] + [f"net income {df.at[idx, 'net_income']:,.0f} replaced by EPS x shares"]
+    df.loc[bad_ni, "net_income"] = implied[bad_ni]
+    for field in SCALE_CHECK_FIELDS:
+        typical = df[field].abs().where(df[field] != 0).groupby(level="cik").transform("median")
+        tiny = (typical > 5e6) & df[field].notna() & (df[field] != 0) & (df[field].abs() * 300 < typical)
+        for idx in df.index[tiny]:
+            notes[idx] = notes[idx] + [f"{field.replace('_', ' ')} {df.at[idx, field]:,.0f} looked mis-scaled; treated as missing"]
+        df.loc[tiny, field] = np.nan
+    df["data_fixes"] = notes
+    n = int((notes.map(len) > 0).sum())
+    if n:
+        log.info("Repaired or blanked suspected scale errors in %d company-years", n)
+    return df
 
 
 def total_debt(row: pd.Series | dict) -> float:
@@ -143,7 +191,7 @@ def annual_panel(first_year: int, last_year: int, today: dt.date) -> pd.DataFram
         if col not in df.columns:
             df[col] = np.nan
     df["debt"] = df.apply(total_debt, axis=1)
-    return df.sort_index()
+    return repair_scale_errors(df.sort_index())
 
 
 def _recent_quarter_ends(today: dt.date, count: int) -> list[str]:
@@ -284,6 +332,9 @@ def _days(a: str, b: str) -> int:
     return (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
 
 
+PERIODIC_FORMS = {"10-K", "10-K/A", "10-KT", "10-KT/A", "10-Q", "10-Q/A"}
+
+
 def _dedupe(items: list[dict]) -> list[dict]:
     """Keep the most recently filed value for each (start, end) period."""
     best: dict[tuple, dict] = {}
@@ -300,7 +351,10 @@ def ttm(facts: dict, tags: list[str], unit: str = "USD") -> dict | None:
     best = None
     for tag in tags:
         items = gaap.get(tag, {}).get("units", {}).get(unit, [])
-        items = _dedupe([x for x in items if x.get("start") and x.get("end") and x.get("val") is not None])
+        # Only the company's own annual and quarterly reports; registration statements and
+        # 8-Ks sometimes carry mis-scaled copies of the same figures.
+        items = _dedupe([x for x in items if x.get("start") and x.get("end") and x.get("val") is not None
+                         and x.get("form", "10-K") in PERIODIC_FORMS])
         annual = [x for x in items if 350 <= _days(x["start"], x["end"]) <= 380]
         if not annual:
             continue

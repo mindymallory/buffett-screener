@@ -87,6 +87,8 @@ def company_metrics(g: pd.DataFrame, latest: pd.Series | None, price: float, cfg
     last = h.loc[last_year]
     m["fy_end"] = last.get("fy_end")
     m["fiscal_year"] = last_year
+    fixes = h["data_fixes"] if "data_fixes" in h.columns else pd.Series(dtype=object)
+    m["data_fixes"] = [f"{y}: {note}" for y, notes in fixes.items() if isinstance(notes, list) for note in notes]
     tax, fair, horizon, gcap = cfg["tax_rate"], cfg["fair_multiple"], int(cfg["horizon_years"]), cfg["max_growth_assumed"]
 
     rev, ni = h["revenue"], h["net_income"]

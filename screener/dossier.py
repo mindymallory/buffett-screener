@@ -152,6 +152,12 @@ def dossier_markdown(r: pd.Series, hist: pd.DataFrame, ttm: dict, excerpt: str, 
     ]
     flags = r.get("flags") or []
     lines += [f"- {f}" for f in flags] if flags else ["- None found (former names, late filings, auditor changes, restatements, bankruptcy, headquarters)."]
+    fixes = r.get("data_fixes")
+    if isinstance(fixes, list) and fixes:
+        lines += ["", "## Data corrections", "",
+                  "Some SEC values looked mis-scaled (a filing entered thousands or millions as dollars). "
+                  "The screener corrected or ignored them; check these years against the 10-K:", ""]
+        lines += [f"- {f}" for f in fixes]
     lines += ["", "## Business, from the latest 10-K", "", f"Source: {excerpt_source}", ""]
     if excerpt:
         lines += ["> " + ln if ln.strip() else ">" for ln in excerpt.splitlines()]
@@ -183,7 +189,9 @@ def shortlist_entry(r: pd.Series) -> dict:
         "rev_cagr5": keep(r["rev_cagr5"]), "eps_cagr5": keep(r["eps_cagr5"]),
         "net_debt_to_oe": keep(r["net_debt_to_oe"]), "oe_yield": keep(r["oe_yield"]),
         "sic": None if pd.isna(r.get("sic")) else int(r["sic"]), "industry": r.get("sic_description") or "",
-        "hq": r.get("hq") or "", "flags": list(r.get("flags") or []), "dossier": f"{r['ticker']}.md",
+        "hq": r.get("hq") or "", "flags": list(r.get("flags") or []),
+        "data_fixes": list(r.get("data_fixes") or []) if isinstance(r.get("data_fixes"), list) else [],
+        "dossier": f"{r['ticker']}.md",
     }
 
 
@@ -193,7 +201,7 @@ def write_outputs(root: Path, month: str, screened: pd.DataFrame, scored: pd.Dat
     res_dir.mkdir(parents=True, exist_ok=True)
     cols = ["ticker", "company", "exchange", "market_cap", "price", "fail_reason"]
     screened[[c for c in cols if c in screened.columns]].sort_values("ticker").to_csv(res_dir / "screened.csv")
-    scored.sort_values("score_total", ascending=False).drop(columns=["flags"], errors="ignore").to_csv(
+    scored.sort_values("score_total", ascending=False).drop(columns=["flags", "data_fixes"], errors="ignore").to_csv(
         res_dir / "eligible.csv", float_format="%.6g")
 
     sl_dir = root / "shortlists" / month

@@ -1,6 +1,8 @@
 """SEC layer tests against realistic copies of the SEC's JSON shapes (no network)."""
 import datetime as dt
 
+import numpy as np
+import pandas as pd
 import pytest
 
 from screener import sec
@@ -122,3 +124,41 @@ def test_red_flags_from_filing_history():
     assert "4.02" not in flags  # older than three years
     url, filed = sec.latest_10k_url(sub, 1234)
     assert url == "https://www.sec.gov/Archives/edgar/data/1234/c/acme-10k.htm" and filed == "2026-03-15"
+
+
+def test_later_mis_scaled_filing_loses_to_same_meaning_tag(frames):
+    # Visteon 2025: a later filing tagged NetIncomeLoss in millions (213) while ProfitLoss says 213,000,000.
+    g = "us-gaap"
+    frames[(g, "NetIncomeLoss", "CY2025")] = [row(1111335, 213.0, "2025-12-31", "2025-01-01")]
+    frames[(g, "ProfitLoss", "CY2025")] = [row(1111335, 213_000_000.0, "2025-12-31", "2025-01-01")]
+    frames[(g, "Revenues", "CY2025")] = [row(1111335, 3_768_000_000.0, "2025-12-31", "2025-01-01")]
+    p = sec.annual_panel(2025, 2025, TODAY)
+    assert p.loc[(1111335, 2025), "net_income"] == 213_000_000.0
+
+
+def test_repair_uses_eps_times_shares_and_blanks_tiny_values():
+    # Grand Canyon Education 2021-2025: net income entered in thousands; one revenue year likewise.
+    idx = pd.MultiIndex.from_tuples([(1434588, y) for y in range(2021, 2026)], names=["cik", "year"])
+    df = pd.DataFrame({
+        "net_income": [260_344.0, 184_675.0, 204_985.0, 226_234.0, 216_170.0],
+        "eps_diluted": [5.92, 5.73, 6.80, 7.73, 7.71],
+        "shares_diluted": [44.0e6, 32.2e6, 30.1e6, 29.3e6, 28.0e6],
+        "revenue": [896.6e6, 911.3e6, 960.9e3, 1033.0e6, 1106.1e6],
+        "gross_profit": np.nan,
+        "operating_income": [282e6, 237e6, 249e6, 275e6, 266e6],
+        "ocf": np.nan, "assets": np.nan, "equity": np.nan,
+    }, index=idx)
+    out = sec.repair_scale_errors(df)
+    assert out.loc[(1434588, 2025), "net_income"] == pytest.approx(7.71 * 28.0e6)
+    assert np.isnan(out.loc[(1434588, 2023), "revenue"])
+    assert out.loc[(1434588, 2024), "revenue"] == 1033.0e6
+    assert out.loc[(1434588, 2024), "operating_income"] == 275e6
+    assert any("replaced by EPS" in n for n in out.loc[(1434588, 2025), "data_fixes"])
+
+
+def test_ttm_ignores_values_from_non_periodic_filings():
+    facts = {"facts": {"us-gaap": {"NetIncomeLoss": {"units": {"USD": [
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 201_000_000, "form": "10-K", "filed": "2026-02-19"},
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 201, "form": "S-8", "filed": "2026-05-01"},
+    ]}}}}}
+    assert sec.ttm(facts, ["NetIncomeLoss"])["value"] == 201_000_000.0
