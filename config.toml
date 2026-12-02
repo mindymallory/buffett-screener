@@ -4,7 +4,7 @@
 # Exchange-listed only. Nothing from the OTC market.
 exchanges = ["Nasdaq", "NYSE", "NYSE American"]
 min_market_cap_musd = 50          # millions of dollars
-max_market_cap_musd = 5000
+max_market_cap_musd = 100000   # $100B; raised from $5B on 2026-12-02
 min_price = 2.0                   # dollars per share
 min_avg_dollar_volume_kusd = 200  # 3-month average daily trading, thousands of dollars
 min_share_of_days_traded = 0.0    # share of the last ~63 trading days with any trade; 0 = no check

@@ -59,18 +59,27 @@ def main() -> None:
                        f"{r['after_industry_checks']} |")
 
     eligible0 = res["scored"]
-    base = None
+    base, current = None, None
     out += ["", "## Effect of a lower bar on the shortlist", "",
             "| Volume bar | Eligible | New names in the top 25 (daily trading, days traded) |", "|---|---|---|"]
-    for b in BARS_KUSD:
+    for b in sorted(set(BARS_KUSD) | {bar}, reverse=True):
         el = eligible0[eligible0["avg_dollar_volume_kusd"] >= b]
         sl = _rescore(el, cfg)
+        if b == bar:
+            current = sl
         names = list(sl["ticker"])
         base = set(names) if base is None else base
         new = sl[~sl["ticker"].isin(base)]
         desc = ", ".join(f"{r['ticker']} (${r['avg_dollar_volume_kusd']:,.0f}k, {r.get('share_of_days_traded', float('nan')):.0%})"
                          for _, r in new.iterrows()) or "none"
         out.append(f"| ${b}k | {len(el)} | {desc} |")
+    if current is not None:
+        cap = cfg["universe"]["max_market_cap_musd"]
+        out += ["", f"## Top 25 at current settings (market cap up to ${cap / 1000:,.0f}B, volume bar ${bar}k)", "",
+                "| Rank | Ticker | Company | Market cap | Total score | Upside/yr | P/E |", "|---|---|---|---|---|---|---|"]
+        for _, r in current.iterrows():
+            out.append(f"| {int(r['rank'])} | {r['ticker']} | {r['company']} | ${r['market_cap'] / 1e9:,.1f}B | "
+                       f"{r['score_total']:.0f} | {r['upside_3y']:.0%} | {r['pe']:.1f} |")
     print("\n".join(out))
 
 
