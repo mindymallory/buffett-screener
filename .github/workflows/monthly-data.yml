@@ -23,6 +23,10 @@ on:
         description: "Only test whether Yahoo serves prices to GitHub's servers"
         type: boolean
         default: false
+      inspect:
+        description: "Only print the raw SEC values behind these tickers (space-separated)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -45,10 +49,11 @@ jobs:
         env:
           FORCE: ${{ inputs.force }}
           PROBE: ${{ inputs.probe }}
+          INSPECT: ${{ inputs.inspect }}
         run: |
           month=$(date -u +%Y-%m)
           echo "month=$month" >> "$GITHUB_OUTPUT"
-          if [ -f "shortlists/$month/shortlist.json" ] && [ "$FORCE" != "true" ] && [ "$PROBE" != "true" ]; then
+          if [ -f "shortlists/$month/shortlist.json" ] && [ "$FORCE" != "true" ] && [ "$PROBE" != "true" ] && [ -z "$INSPECT" ]; then
             echo "Shortlist for $month already exists; nothing to do."
             echo "work=false" >> "$GITHUB_OUTPUT"
           else
@@ -77,8 +82,15 @@ jobs:
           key: sec-cache-${{ steps.check.outputs.month }}
           restore-keys: sec-cache-
 
+      - name: Inspect raw SEC values
+        if: steps.check.outputs.work == 'true' && inputs.inspect
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          INSPECT: ${{ inputs.inspect }}
+        run: python -m screener.inspect $INSPECT
+
       - name: Run the screen
-        if: steps.check.outputs.work == 'true' && !inputs.probe
+        if: steps.check.outputs.work == 'true' && !inputs.probe && !inputs.inspect
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           FORCE: ${{ inputs.force }}
