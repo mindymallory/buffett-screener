@@ -1,6 +1,7 @@
 {
  "month": "2026-12",
- "ok": false,
- "message": "RuntimeError: git add results shortlists status/last_run.json picks docs failed: fatal: pathspec 'picks' did not match any files",
- "finished_at": "2026-12-02T18:20:47"
+ "ok": true,
+ "message": "4366 screened, 380 eligible, 25 shortlisted",
+ "finished_at": "2026-12-02T18:33:08",
+ "shortlisted": 25
 }
