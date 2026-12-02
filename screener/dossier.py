@@ -97,7 +97,8 @@ def dossier_markdown(r: pd.Series, hist: pd.DataFrame, ttm: dict, excerpt: str, 
     lines = [
         f"# {r['company']} ({r['ticker']})",
         "",
-        f"{r['exchange']} · {r.get('sic_description') or 'industry n/a'} (SIC {r.get('sic', 'n/a')}) · "
+        f"{r['exchange']} · {r.get('sic_description') or 'industry n/a'} "
+        f"(SIC {'n/a' if pd.isna(r.get('sic')) else int(r['sic'])}) · "
         f"HQ {r.get('hq') or 'n/a'} · {r.get('category') or ''}",
         "",
         f"**Rank {int(r['rank'])} of {n_eligible} eligible companies in {month}.** Total score "
