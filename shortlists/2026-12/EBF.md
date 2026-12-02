@@ -2,7 +2,7 @@
 
 NYSE · Manifold Business Forms (SIC 2761) · HQ MIDLOTHIAN, TX · Accelerated filer
 
-**Rank 25 of 380 eligible companies in 2026-12.** Total score 65/100. Market cap $488.1M at $19.28 (close 2026-12-02). Average daily trading $3.6M. P/E 11.5x. Upside if things go right: **24% a year**.
+**Rank 25 of 383 eligible companies in 2026-12.** Total score 65/100. Market cap $491.2M at $19.40 (close 2026-12-02). Average daily trading $3.6M. P/E 11.5x. Upside if things go right: **24% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -16,18 +16,18 @@ NYSE · Manifold Business Forms (SIC 2761) · HQ MIDLOTHIAN, TX · Accelerated f
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 18% | 65 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 15% | 80 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 30% | 37 | Pricing power |
+| Moat | Gross margin, 5-yr median | 30% | 36 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.12 | 94 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +2.5 pts | 55 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 124% | 59 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 124% | 60 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 12% | 73 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 2% | 19 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 5% | 33 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 1% | 17 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 200% | 98 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 3.8x | 85 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -1% | 46 | Negative means buybacks |

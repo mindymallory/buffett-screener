@@ -2,7 +2,7 @@
 
 Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ MIAMI, FL · Accelerated filer
 
-**Rank 6 of 380 eligible companies in 2026-12.** Total score 70/100. Market cap $155.9M at $5.16 (close 2026-12-02). Average daily trading $7.6M. P/E 4.8x. Upside if things go right: **73% a year**.
+**Rank 6 of 383 eligible companies in 2026-12.** Total score 70/100. Market cap $155.3M at $5.14 (close 2026-12-02). Average daily trading $7.6M. P/E 4.8x. Upside if things go right: **73% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -18,9 +18,9 @@ Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ MIAMI, FL · Accelera
 | Moat | Return on invested capital, worst of last 5 yrs | 23% | 88 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.51 | 46 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -1.3 pts | 23 | Widening margins suggest pricing power |
+| Moat | Operating-margin change vs 5 yrs ago | -1.3 pts | 24 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 94% | 37 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 94% | 38 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 27% | 46 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 11% | 68 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 32% | 84 | Smoothed with three-year averages |
@@ -29,7 +29,7 @@ Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ MIAMI, FL · Accelera
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 1.0x | 20 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.5x | 64 |  |
+| Balance sheet | Current assets / current liabilities | 2.5x | 65 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -21% | 92 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 25% | 93 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 48% | 96 |  |

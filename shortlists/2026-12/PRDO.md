@@ -2,13 +2,13 @@
 
 Nasdaq · Services-Educational Services (SIC 8200) · HQ SCHAUMBURG, IL · Large accelerated filer
 
-**Rank 5 of 380 eligible companies in 2026-12.** Total score 70/100. Market cap $1,725.2M at $27.83 (close 2026-12-02). Average daily trading $20.6M. P/E 10.8x. Upside if things go right: **37% a year**.
+**Rank 5 of 383 eligible companies in 2026-12.** Total score 71/100. Market cap $1,724.3M at $27.82 (close 2026-12-02). Average daily trading $20.6M. P/E 10.8x. Upside if things go right: **37% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 79 | 60 | 46 | 75 | 85 | 70 |
+| 79 | 61 | 46 | 75 | 85 | 71 |
 
 ## Key metrics
 
@@ -20,14 +20,14 @@ Nasdaq · Services-Educational Services (SIC 8200) · HQ SCHAUMBURG, IL · Large
 | Moat | Operating-margin variability, 10 yrs | 0.59 | 39 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +7.1 pts | 74 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 127% | 62 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 127% | 63 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 0% | 96 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 4% | 31 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 14% | 57 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 14% | 70 | Buffett's own yardstick |
+| Growth | Book value per share growth, 5-yr annual rate | 14% | 69 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 7% | 39 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 4.5x | 90 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -7% | 66 | Negative means buybacks |
@@ -54,7 +54,7 @@ Nasdaq · Services-Educational Services (SIC 8200) · HQ SCHAUMBURG, IL · Large
 
 - Revenue: $862.6M (twelve months to 2026-09-30)
 - Operating income: $215.0M (twelve months to 2026-09-30)
-- Net income: $181.6M (twelve months to 2026-09-30)
+- Net income: $181.7M (twelve months to 2026-09-30)
 - Operating cash flow: $263.9M (twelve months to 2026-09-30)
 - Capital spending: $4.2M (twelve months to 2017-09-30)
 - Balance sheet as of 2026-09-30: cash and short-term investments $776.6M, debt $0.0M, equity $1,046.4M.

@@ -2,13 +2,13 @@
 
 Nasdaq · Pharmaceutical Preparations (SIC 2834) · HQ BURLINGAME, CA · Large accelerated filer
 
-**Rank 20 of 380 eligible companies in 2026-12.** Total score 66/100. Market cap $1,333.5M at $18.76 (close 2026-12-02). Average daily trading $17.9M. P/E 4.9x. Upside if things go right: **48% a year**.
+**Rank 20 of 383 eligible companies in 2026-12.** Total score 66/100. Market cap $1,330.6M at $18.72 (close 2026-12-02). Average daily trading $17.9M. P/E 4.9x. Upside if things go right: **49% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 62 | 71 | 40 | 68 | 88 | 66 |
+| 62 | 71 | 39 | 68 | 88 | 66 |
 
 ## Key metrics
 
@@ -16,7 +16,7 @@ Nasdaq · Pharmaceutical Preparations (SIC 2834) · HQ BURLINGAME, CA · Large a
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 16% | 60 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 10% | 63 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 79% | 93 | Pricing power |
+| Moat | Gross margin, 5-yr median | 79% | 92 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.32 | 66 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | -51.7 pts | 0 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
@@ -33,7 +33,7 @@ Nasdaq · Pharmaceutical Preparations (SIC 2834) · HQ BURLINGAME, CA · Large a
 | Balance sheet | Change in diluted shares, 5 yrs | -25% | 94 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 22% | 91 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 16% | 87 |  |
-| Price | Upside if things go right, per year | 48% | 87 | See the note at the end |
+| Price | Upside if things go right, per year | 49% | 87 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 

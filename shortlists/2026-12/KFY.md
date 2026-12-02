@@ -2,13 +2,13 @@
 
 NYSE · Services-Employment Agencies (SIC 7361) · HQ LOS ANGELES, CA · Large accelerated filer
 
-**Rank 15 of 380 eligible companies in 2026-12.** Total score 67/100. Market cap $3,909.7M at $71.66 (close 2026-12-02). Average daily trading $38.8M. P/E 13.9x. Upside if things go right: **24% a year**.
+**Rank 14 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $3,913.8M at $71.74 (close 2026-12-02). Average daily trading $38.8M. P/E 13.9x. Upside if things go right: **24% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 71 | 66 | 62 | 64 | 71 | 67 |
+| 71 | 67 | 61 | 64 | 71 | 68 |
 
 ## Key metrics
 
@@ -20,10 +20,10 @@ NYSE · Services-Employment Agencies (SIC 7361) · HQ LOS ANGELES, CA · Large a
 | Moat | Operating-margin variability, 10 yrs | 0.32 | 68 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +3.9 pts | 64 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 127% | 62 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 127% | 63 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 17% | 62 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 10% | 64 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 18% | 65 | Smoothed with three-year averages |
+| Growth | Revenue growth, 5-yr annual rate | 10% | 63 |  |
+| Growth | Earnings per share growth, 5-yr annual rate | 18% | 64 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 10% | 57 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 18% | 59 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
@@ -31,9 +31,9 @@ NYSE · Services-Employment Agencies (SIC 7361) · HQ LOS ANGELES, CA · Large a
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 2.4x | 61 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -2% | 48 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 9% | 68 | Cash yield on the whole business |
+| Price | Owner earnings / enterprise value | 9% | 69 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 11% | 75 |  |
-| Price | Upside if things go right, per year | 24% | 71 | See the note at the end |
+| Price | Upside if things go right, per year | 24% | 70 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -54,7 +54,7 @@ NYSE · Services-Employment Agencies (SIC 7361) · HQ LOS ANGELES, CA · Large a
 
 - Revenue: $2,987.7M (twelve months to 2026-07-31)
 - Operating income: $384.7M (twelve months to 2026-07-31)
-- Net income: $283.2M (twelve months to 2026-07-31)
+- Net income: $279.8M (twelve months to 2026-07-31)
 - Operating cash flow: $403.9M (twelve months to 2026-07-31)
 - Capital spending: $85.2M (twelve months to 2026-07-31)
 - Balance sheet as of 2026-07-31: cash and short-term investments $816.3M, debt $398.8M, equity $1,994.4M.

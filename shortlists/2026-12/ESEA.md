@@ -2,7 +2,7 @@
 
 Nasdaq · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ 151 25 MAROUSSI, Greece · Accelerated filer
 
-**Rank 13 of 380 eligible companies in 2026-12.** Total score 68/100. Market cap $431.8M at $61.20 (close 2026-12-02). Average daily trading $2.3M. P/E 3.2x. Upside if things go right: **100% a year**.
+**Rank 11 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $431.8M at $61.20 (close 2026-12-02). Average daily trading $2.3M. P/E 3.2x. Upside if things go right: **100% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -20,7 +20,7 @@ Nasdaq · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ 151 25 MA
 | Moat | Operating-margin variability, 10 yrs | 1.53 | 14 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +49.8 pts | 98 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 4 | 6 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 110% | 51 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 110% | 52 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 0% | 96 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 34% | 98 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | n/a | n/a | Smoothed with three-year averages |
@@ -41,7 +41,7 @@ Nasdaq · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ 151 25 MA
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2016-12-31 | 28.4 | -12.7 | -34.1 | -3.9 | -45% | -10% | -5.63 | 8.2 | 52.4 | 2.6 | 54.1 |
 | 2017-12-31 | 23.8 | -5.4 | -6.9 | -22.1 | -23% | -4% | -5.72 | 1.4 | 74.4 | 2.9 | 46.7 |
-| 2018-12-31 | 34.4 | 2.3 | -0.7 | -1.5 | 7% | 5% | -1.02 | n/a | 37.5 | 7.0 | 3.8 |
+| 2018-12-31 | 34.4 | 2.3 | -0.7 | -1.5 | 7% | 5% | -1.02 | 1.4 | 37.5 | 7.0 | 3.8 |
 | 2019-12-31 | 40.0 | 2.0 | -1.7 | -52.5 | 5% | 1% | -1.21 | 2.9 | 90.2 | 1.0 | 20.5 |
 | 2020-12-31 | 53.3 | 9.3 | 4.0 | 1.8 | 17% | 8% | 0.58 | 5.8 | 66.9 | 3.6 | 27.3 |
 | 2021-12-31 | 93.9 | 45.7 | 43.0 | 52.6 | 49% | 21% | 6.06 | 7.0 | 118.0 | 26.5 | 76.9 |
@@ -52,11 +52,7 @@ Nasdaq · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ 151 25 MA
 
 ## Most recent figures
 
-- Revenue: $226.6M (twelve months to 2026-06-30)
-- Operating income: $143.3M (twelve months to 2026-06-30)
-- Net income: $135.9M (twelve months to 2026-06-30)
-- Operating cash flow: $147.9M (twelve months to 2026-06-30)
-- Capital spending: $3.2M (twelve months to 2021-09-30)
+- Trailing-twelve-month figures unavailable.
 - Balance sheet as of 2026-06-30: cash and short-term investments $176.3M, debt $206.5M, equity $518.9M.
 - Shares outstanding used for market cap: 7M.
 

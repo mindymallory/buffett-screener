@@ -2,7 +2,7 @@
 
 Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGELAND, MS · Large accelerated filer
 
-**Rank 11 of 380 eligible companies in 2026-12.** Total score 69/100. Market cap $3,073.6M at $65.80 (close 2026-12-02). Average daily trading $76.7M. P/E 9.7x. Upside if things go right: **48% a year**.
+**Rank 9 of 383 eligible companies in 2026-12.** Total score 69/100. Market cap $3,077.8M at $65.89 (close 2026-12-02). Average daily trading $76.7M. P/E 9.7x. Upside if things go right: **48% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -19,21 +19,21 @@ Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGE
 | Moat | Gross margin, 5-yr median | 23% | 21 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.52 | 14 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +25.0 pts | 94 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 92% | 35 | Are the earnings real cash? |
+| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
+| Earnings power | Free cash flow / net income, 5 yrs | 92% | 36 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 21% | 56 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 17% | 84 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 89% | 98 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 22% | 86 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 18% | 58 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 7.7x | 95 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -2% | 49 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 14% | 83 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 15% | 85 |  |
-| Price | Upside if things go right, per year | 48% | 87 | See the note at the end |
+| Price | Upside if things go right, per year | 48% | 86 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 

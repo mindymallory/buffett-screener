@@ -2,7 +2,7 @@
 
 Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ ST. LOUIS, MO · Accelerated filer
 
-**Rank 9 of 380 eligible companies in 2026-12.** Total score 70/100. Market cap $678.4M at $53.02 (close 2026-12-02). Average daily trading $3.9M. P/E 19.3x. Upside if things go right: **22% a year**.
+**Rank 8 of 383 eligible companies in 2026-12.** Total score 70/100. Market cap $678.2M at $53.00 (close 2026-12-02). Average daily trading $3.9M. P/E 19.3x. Upside if things go right: **23% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -18,22 +18,22 @@ Nasdaq · Services-Business Services, NEC (SIC 7389) · HQ ST. LOUIS, MO · Acce
 | Moat | Return on invested capital, worst of last 5 yrs | 100% | 99 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.11 | 97 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -2.6 pts | 18 | Widening margins suggest pricing power |
+| Moat | Operating-margin change vs 5 yrs ago | -2.6 pts | 19 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 110% | 51 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 110% | 52 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 18% | 59 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 6% | 41 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 1% | 27 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 0% | 15 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 18% | 57 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | n/a | n/a |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -8% | 68 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 20% | 90 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 20% | 91 |  |
-| Price | Upside if things go right, per year | 22% | 67 | See the note at the end |
+| Price | Upside if things go right, per year | 23% | 67 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 

@@ -2,13 +2,13 @@
 
 Nasdaq · Motor Vehicle Parts & Accessories (SIC 3714) · HQ VAN BUREN TOWNSHIP, MI · Large accelerated filer
 
-**Rank 8 of 380 eligible companies in 2026-12.** Total score 70/100. Market cap $2,224.0M at $90.01 (close 2026-12-02). Average daily trading $47.5M. P/E 10441133.2x. Upside if things go right: **48% a year**.
+**Rank 12 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $2,197.8M at $88.95 (close 2026-12-02). Average daily trading $47.6M. P/E 10.3x. Upside if things go right: **49% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 60 | 76 | 74 | 52 | 86 | 70 |
+| 60 | 60 | 74 | 52 | 86 | 68 |
 
 ## Key metrics
 
@@ -18,9 +18,9 @@ Nasdaq · Motor Vehicle Parts & Accessories (SIC 3714) · HQ VAN BUREN TOWNSHIP,
 | Moat | Return on invested capital, worst of last 5 yrs | 17% | 84 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 12% | 4 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.49 | 47 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +6.8 pts | 72 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 200% | 92 | Are the earnings real cash? |
+| Moat | Operating-margin change vs 5 yrs ago | +6.8 pts | 73 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
+| Earnings power | Free cash flow / net income, 5 yrs | 103% | 46 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 0% | 96 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 8% | 56 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 45% | 91 | Smoothed with three-year averages |
@@ -33,7 +33,7 @@ Nasdaq · Motor Vehicle Parts & Accessories (SIC 3714) · HQ VAN BUREN TOWNSHIP,
 | Balance sheet | Change in diluted shares, 5 yrs | -1% | 45 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 13% | 82 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 17% | 88 |  |
-| Price | Upside if things go right, per year | 48% | 87 | See the note at the end |
+| Price | Upside if things go right, per year | 49% | 87 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -44,16 +44,16 @@ Nasdaq · Motor Vehicle Parts & Accessories (SIC 3714) · HQ VAN BUREN TOWNSHIP,
 | 2018-12-31 | 2,984.0 | 230.0 | 164.0 | 77.0 | 8% | 45% | 5.52 | 29.7 | 405.0 | 463.0 | 465.0 |
 | 2019-12-31 | 2,945.0 | 119.0 | 70.0 | 41.0 | 4% | 24% | 2.48 | 28.2 | 385.0 | 466.0 | 480.0 |
 | 2020-12-31 | 2,548.0 | -4.0 | -56.0 | 168.0 | -0% | -1% | -2.01 | 27.9 | 349.0 | 496.0 | 387.0 |
-| 2021-12-31 | 2,773.0 | 91.0 | 0.0 | 58.0 | 3% | 17% | 1.44 | 28.4 | 353.0 | 452.0 | 516.0 |
-| 2022-12-31 | 3,756.0 | 189.0 | 0.0 | 167.0 | 5% | 30% | 4.35 | 28.5 | 349.0 | 520.0 | 675.0 |
-| 2023-12-31 | 3,954.0 | 274.0 | 0.0 | 267.0 | 7% | 25% | 19.93 | 28.5 | 336.0 | 515.0 | 1,038.0 |
-| 2024-12-31 | 3,866.0 | 313.0 | 0.0 | 427.0 | 8% | 24% | 10.61 | 27.9 | 319.0 | 623.0 | 1,333.0 |
-| 2025-12-31 | 3,768.0 | 351.0 | 0.0 | 410.0 | 9% | 25% | 7.28 | 27.6 | 301.0 | 771.0 | 1,568.0 |
+| 2021-12-31 | 2,773.0 | 91.0 | 50.0 | 58.0 | 3% | 17% | 1.44 | 28.4 | 353.0 | 452.0 | 516.0 |
+| 2022-12-31 | 3,756.0 | 189.0 | 130.0 | 167.0 | 5% | 30% | 4.35 | 28.5 | 349.0 | 520.0 | 675.0 |
+| 2023-12-31 | 3,954.0 | 274.0 | 587.0 | 267.0 | 7% | 25% | 19.93 | 28.5 | 336.0 | 515.0 | 1,038.0 |
+| 2024-12-31 | 3,866.0 | 313.0 | 306.0 | 427.0 | 8% | 24% | 10.61 | 27.9 | 319.0 | 623.0 | 1,333.0 |
+| 2025-12-31 | 3,768.0 | 351.0 | 213.0 | 410.0 | 9% | 25% | 7.28 | 27.6 | 301.0 | 771.0 | 1,568.0 |
 
 ## Most recent figures
 
 - Revenue: $3,768.0M (fiscal year to 2025-12-31)
-- Net income: $-42.0M (twelve months to 2026-09-30)
+- Net income: $159.0M (twelve months to 2026-09-30)
 - Operating cash flow: $199.0M (twelve months to 2026-09-30)
 - Capital spending: $142.0M (fiscal year to 2019-12-31)
 - Balance sheet as of 2026-09-30: cash and short-term investments $464.0M, debt $330.0M, equity $1,413.0M.

@@ -2,13 +2,13 @@
 
 Nasdaq · Electromedical & Electrotherapeutic Apparatus (SIC 3845) · HQ YOKNEAM, Israel · Large accelerated filer
 
-**Rank 1 of 380 eligible companies in 2026-12.** Total score 78/100. Market cap $808.5M at $12.76 (close 2026-12-02). Average daily trading $7.3M. P/E 8.6x. Upside if things go right: **67% a year**.
+**Rank 1 of 383 eligible companies in 2026-12.** Total score 78/100. Market cap $807.8M at $12.75 (close 2026-12-02). Average daily trading $7.3M. P/E 8.6x. Upside if things go right: **67% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 80 | 67 | 64 | 82 | 93 | 78 |
+| 80 | 68 | 64 | 82 | 93 | 78 |
 
 ## Key metrics
 
@@ -20,17 +20,17 @@ Nasdaq · Electromedical & Electrotherapeutic Apparatus (SIC 3845) · HQ YOKNEAM
 | Moat | Operating-margin variability, 10 yrs | 0.31 | 68 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | -11.0 pts | 5 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 93% | 36 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 93% | 37 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 1% | 91 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 12% | 73 |  |
+| Growth | Revenue growth, 5-yr annual rate | 12% | 72 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 21% | 70 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 28% | 92 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 6% | 35 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 9.9x | 98 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -22% | 93 | Negative means buybacks |
+| Balance sheet | Change in diluted shares, 5 yrs | -22% | 92 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 29% | 95 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 20% | 90 |  |
 | Price | Upside if things go right, per year | 67% | 93 | See the note at the end |
@@ -51,11 +51,7 @@ Nasdaq · Electromedical & Electrotherapeutic Apparatus (SIC 3845) · HQ YOKNEAM
 
 ## Most recent figures
 
-- Revenue: $370.5M (fiscal year to 2025-12-31)
-- Operating income: $85.4M (fiscal year to 2025-12-31)
-- Net income: $93.8M (fiscal year to 2025-12-31)
-- Operating cash flow: $85.3M (fiscal year to 2025-12-31)
-- Capital spending: $1.0M (fiscal year to 2025-12-31)
+- Trailing-twelve-month figures unavailable.
 - Balance sheet as of 2025-12-31: cash and short-term investments $386.2M, debt $0.0M, equity $683.2M.
 - Shares outstanding used for market cap: 63M.
 

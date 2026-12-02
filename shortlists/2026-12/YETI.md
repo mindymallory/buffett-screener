@@ -2,13 +2,13 @@
 
 NYSE · Sporting & Athletic Goods, NEC (SIC 3949) · HQ AUSTIN, TX · Large accelerated filer
 
-**Rank 22 of 380 eligible companies in 2026-12.** Total score 66/100. Market cap $2,668.5M at $36.69 (close 2026-12-02). Average daily trading $73.0M. P/E 16.1x. Upside if things go right: **25% a year**.
+**Rank 21 of 383 eligible companies in 2026-12.** Total score 66/100. Market cap $2,670.7M at $36.72 (close 2026-12-02). Average daily trading $73.1M. P/E 16.1x. Upside if things go right: **25% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 78 | 57 | 57 | 67 | 67 | 66 |
+| 78 | 57 | 57 | 67 | 68 | 66 |
 
 ## Key metrics
 
@@ -16,15 +16,15 @@ NYSE · Sporting & Athletic Goods, NEC (SIC 3949) · HQ AUSTIN, TX · Large acce
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 42% | 90 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 26% | 90 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 57% | 80 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.30 | 70 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -2.3 pts | 19 | Widening margins suggest pricing power |
+| Moat | Gross margin, 5-yr median | 57% | 79 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 0.30 | 69 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | -2.3 pts | 20 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 100% | 42 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 23% | 54 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 11% | 69 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 15% | 58 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 19% | 82 | Buffett's own yardstick |
+| Growth | Book value per share growth, 5-yr annual rate | 19% | 83 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 3% | 30 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.1x | 61 |  |

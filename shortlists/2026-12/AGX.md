@@ -2,13 +2,13 @@
 
 NYSE · Construction - Special Trade Contractors (SIC 1700) · HQ ARLINGTON, VA · Large accelerated filer
 
-**Rank 14 of 380 eligible companies in 2026-12.** Total score 68/100. Market cap $4,474.7M at $318.95 (close 2026-12-02). Average daily trading $122.1M. P/E 32.5x. Upside if things go right: **22% a year**.
+**Rank 13 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $4,482.3M at $319.48 (close 2026-12-02). Average daily trading $122.1M. P/E 32.5x. Upside if things go right: **22% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 67 | 73 | 84 | 70 | 51 | 68 |
+| 67 | 74 | 84 | 70 | 51 | 68 |
 
 ## Key metrics
 
@@ -18,21 +18,21 @@ NYSE · Construction - Special Trade Contractors (SIC 1700) · HQ ARLINGTON, VA 
 | Moat | Return on invested capital, worst of last 5 yrs | 100% | 99 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 19% | 13 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.63 | 12 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +20.9 pts | 92 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 200% | 92 | Are the earnings real cash? |
+| Moat | Operating-margin change vs 5 yrs ago | +20.9 pts | 93 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
+| Earnings power | Free cash flow / net income, 5 yrs | 200% | 93 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 3% | 89 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 19% | 88 |  |
+| Growth | Revenue growth, 5-yr annual rate | 19% | 87 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 54% | 95 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 10% | 59 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 49% | 83 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 1.5x | 29 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -11% | 74 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 6% | 56 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 3% | 15 |  |
+| Price | Operating income / enterprise value | 3% | 16 |  |
 | Price | Upside if things go right, per year | 22% | 66 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)

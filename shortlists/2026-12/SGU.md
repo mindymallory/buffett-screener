@@ -2,13 +2,13 @@
 
 NYSE · Retail-Retail Stores, NEC (SIC 5990) · HQ STAMFORD, CT · Accelerated filer
 
-**Rank 16 of 380 eligible companies in 2026-12.** Total score 67/100. Market cap $425.2M at $12.96 (close 2026-12-02). Average daily trading $0.3M. P/E 5.8x. Upside if things go right: **48% a year**.
+**Rank 15 of 383 eligible companies in 2026-12.** Total score 67/100. Market cap $426.6M at $13.00 (close 2026-12-02). Average daily trading $0.3M. P/E 5.8x. Upside if things go right: **48% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 72 | 67 | 47 | 56 | 86 | 67 |
+| 72 | 68 | 47 | 56 | 86 | 67 |
 
 ## Key metrics
 
@@ -20,9 +20,9 @@ NYSE · Retail-Retail Stores, NEC (SIC 5990) · HQ STAMFORD, CT · Accelerated f
 | Moat | Operating-margin variability, 10 yrs | 0.45 | 51 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +0.7 pts | 40 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 129% | 64 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 129% | 66 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 17% | 63 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 4% | 29 |  |
+| Growth | Revenue growth, 5-yr annual rate | 4% | 28 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 9% | 45 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | n/a | n/a | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 24% | 67 | EPS gained per dollar kept rather than paid out |

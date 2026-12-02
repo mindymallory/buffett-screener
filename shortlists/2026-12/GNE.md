@@ -2,13 +2,13 @@
 
 NYSE · Electric & Other Services Combined (SIC 4931) · HQ NEWARK, NJ · Accelerated filer
 
-**Rank 17 of 380 eligible companies in 2026-12.** Total score 67/100. Market cap $503.1M at $18.96 (close 2026-12-02). Average daily trading $1.4M. P/E 21.2x. Upside if things go right: **40% a year**.
+**Rank 16 of 383 eligible companies in 2026-12.** Total score 67/100. Market cap $503.4M at $18.97 (close 2026-12-02). Average daily trading $1.4M. P/E 21.2x. Upside if things go right: **40% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 67 | 64 | 59 | 58 | 79 | 67 |
+| 67 | 65 | 59 | 58 | 79 | 67 |
 
 ## Key metrics
 
@@ -16,15 +16,15 @@ NYSE · Electric & Other Services Combined (SIC 4931) · HQ NEWARK, NJ · Accele
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 67% | 95 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 46% | 96 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 33% | 43 | Pricing power |
+| Moat | Gross margin, 5-yr median | 33% | 42 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.74 | 11 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 62 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 145% | 75 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 145% | 76 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 0% | 96 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 7% | 49 |  |
+| Growth | Revenue growth, 5-yr annual rate | 7% | 48 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 25% | 77 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 21% | 84 | Buffett's own yardstick |
+| Growth | Book value per share growth, 5-yr annual rate | 21% | 85 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 6% | 37 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.0x | 67 |  |
@@ -32,7 +32,7 @@ NYSE · Electric & Other Services Combined (SIC 4931) · HQ NEWARK, NJ · Accele
 | Balance sheet | Current assets / current liabilities | 2.8x | 73 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -1% | 44 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 15% | 85 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 9% | 66 |  |
+| Price | Operating income / enterprise value | 9% | 65 |  |
 | Price | Upside if things go right, per year | 40% | 83 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)

@@ -2,7 +2,7 @@
 
 NYSE · Services-Personal Services (SIC 7200) · HQ SAN FRANCISCO, CA · Large accelerated filer
 
-**Rank 2 of 380 eligible companies in 2026-12.** Total score 73/100. Market cap $1,060.4M at $19.46 (close 2026-12-02). Average daily trading $26.2M. P/E 7.3x. Upside if things go right: **92% a year**.
+**Rank 2 of 383 eligible companies in 2026-12.** Total score 73/100. Market cap $1,066.6M at $19.57 (close 2026-12-02). Average daily trading $26.2M. P/E 7.3x. Upside if things go right: **91% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -15,12 +15,12 @@ NYSE · Services-Personal Services (SIC 7200) · HQ SAN FRANCISCO, CA · Large a
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 20% | 71 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 9% | 61 | Durability through bad years |
+| Moat | Return on invested capital, worst of last 5 yrs | 9% | 62 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 92% | 97 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 1.21 | 19 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin variability, 10 yrs | 1.21 | 18 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +12.1 pts | 85 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 200% | 92 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 200% | 93 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 72 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 11% | 68 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 44% | 91 | Smoothed with three-year averages |
@@ -33,7 +33,7 @@ NYSE · Services-Personal Services (SIC 7200) · HQ SAN FRANCISCO, CA · Large a
 | Balance sheet | Change in diluted shares, 5 yrs | -11% | 74 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 27% | 94 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 18% | 89 |  |
-| Price | Upside if things go right, per year | 92% | 97 | See the note at the end |
+| Price | Upside if things go right, per year | 91% | 97 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 

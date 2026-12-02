@@ -2,7 +2,7 @@
 
 NYSE · Retail-Hobby, Toy & Game Shops (SIC 5945) · HQ ST LOUIS, MO · Accelerated filer
 
-**Rank 19 of 380 eligible companies in 2026-12.** Total score 67/100. Market cap $325.5M at $26.42 (close 2026-12-02). Average daily trading $12.0M. P/E 6.2x. Upside if things go right: **37% a year**.
+**Rank 19 of 383 eligible companies in 2026-12.** Total score 67/100. Market cap $325.7M at $26.43 (close 2026-12-02). Average daily trading $12.0M. P/E 6.2x. Upside if things go right: **37% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -14,20 +14,20 @@ NYSE · Retail-Hobby, Toy & Game Shops (SIC 5945) · HQ ST LOUIS, MO · Accelera
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 61% | 94 | After-tax operating profit per dollar of capital |
+| Moat | Return on invested capital, 5-yr median | 61% | 95 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 41% | 95 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 54% | 76 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.45 | 15 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +16.8 pts | 89 | Widening margins suggest pricing power |
+| Moat | Operating-margin change vs 5 yrs ago | +16.8 pts | 90 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 66% | 14 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 34% | 33 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 16% | 81 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | n/a | n/a | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 21% | 85 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 42% | 82 | EPS gained per dollar kept rather than paid out |
+| Growth | Return on retained earnings, 5 yrs | 42% | 81 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 1.6x | 33 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -12% | 78 | Negative means buybacks |

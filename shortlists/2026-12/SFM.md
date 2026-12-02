@@ -2,7 +2,7 @@
 
 Nasdaq · Retail-Grocery Stores (SIC 5411) · HQ PHOENIX, AZ · Large accelerated filer
 
-**Rank 21 of 380 eligible companies in 2026-12.** Total score 66/100. Market cap $4,691.9M at $50.87 (close 2026-12-02). Average daily trading $177.6M. P/E 9.0x. Upside if things go right: **23% a year**.
+**Rank 22 of 383 eligible companies in 2026-12.** Total score 66/100. Market cap $4,689.6M at $50.85 (close 2026-12-02). Average daily trading $177.7M. P/E 9.0x. Upside if things go right: **23% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -15,19 +15,19 @@ Nasdaq · Retail-Grocery Stores (SIC 5411) · HQ PHOENIX, AZ · Large accelerate
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 28% | 82 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 26% | 89 | Durability through bad years |
+| Moat | Return on invested capital, worst of last 5 yrs | 26% | 90 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 37% | 50 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.21 | 82 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin variability, 10 yrs | 0.21 | 81 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +2.2 pts | 52 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 98% | 40 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 36% | 30 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 6% | 45 |  |
+| Growth | Revenue growth, 5-yr annual rate | 6% | 44 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 19% | 66 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 14% | 71 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 18% | 58 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 1.0x | 11 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -17% | 85 | Negative means buybacks |

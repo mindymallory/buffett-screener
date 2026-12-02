@@ -2,13 +2,13 @@
 
 Nasdaq · Services-Prepackaged Software (SIC 7372) · HQ SUNNYVALE, CA · Non-accelerated filer; Smaller reporting company
 
-**Rank 23 of 380 eligible companies in 2026-12.** Total score 66/100. Market cap $158.9M at $6.07 (close 2026-12-02). Average daily trading $1.5M. P/E 17.9x. Upside if things go right: **32% a year**.
+**Rank 23 of 383 eligible companies in 2026-12.** Total score 66/100. Market cap $158.9M at $6.07 (close 2026-12-02). Average daily trading $1.5M. P/E 17.9x. Upside if things go right: **32% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 74 | 48 | 51 | 73 | 76 | 66 |
+| 74 | 48 | 51 | 73 | 75 | 66 |
 
 ## Key metrics
 
@@ -16,10 +16,10 @@ Nasdaq · Services-Prepackaged Software (SIC 7372) · HQ SUNNYVALE, CA · Non-ac
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 100% | 98 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 61% | 97 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 72% | 90 | Pricing power |
+| Moat | Gross margin, 5-yr median | 72% | 89 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.48 | 14 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | -2.9 pts | 17 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 3 | 12 | Buffett wanted none |
+| Moat | Operating-margin change vs 5 yrs ago | -2.9 pts | 18 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 3 | 13 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 102% | 44 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 4% | 87 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 3% | 24 |  |
@@ -27,7 +27,7 @@ Nasdaq · Services-Prepackaged Software (SIC 7372) · HQ SUNNYVALE, CA · Non-ac
 | Growth | Book value per share growth, 5-yr annual rate | 19% | 82 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 7% | 38 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 1.8x | 41 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -15% | 82 | Negative means buybacks |

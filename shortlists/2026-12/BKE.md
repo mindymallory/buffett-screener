@@ -2,7 +2,7 @@
 
 NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large accelerated filer
 
-**Rank 12 of 380 eligible companies in 2026-12.** Total score 68/100. Market cap $2,155.0M at $41.83 (close 2026-12-02). Average daily trading $20.3M. P/E 10.3x. Upside if things go right: **29% a year**.
+**Rank 10 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $2,151.7M at $41.77 (close 2026-12-02). Average daily trading $20.3M. P/E 10.3x. Upside if things go right: **29% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -17,7 +17,7 @@ NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large acce
 | Moat | Return on invested capital, 5-yr median | 100% | 98 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 100% | 99 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 49% | 70 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.22 | 80 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin variability, 10 yrs | 0.22 | 79 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 61 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 99% | 41 | Are the earnings real cash? |
@@ -27,7 +27,7 @@ NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large acce
 | Growth | Book value per share growth, 5-yr annual rate | 1% | 16 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | n/a | n/a | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 2.1x | 52 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | 3% | 23 | Negative means buybacks |

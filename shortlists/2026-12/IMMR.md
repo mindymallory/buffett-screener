@@ -2,7 +2,7 @@
 
 Nasdaq · Computer Peripheral Equipment, NEC (SIC 3577) · HQ AVENTURA, FL · Non-accelerated filer; Smaller reporting company
 
-**Rank 18 of 380 eligible companies in 2026-12.** Total score 67/100. Market cap $229.1M at $6.90 (close 2026-12-02). Average daily trading $2.8M. P/E 50.6x. Upside if things go right: **205% a year**.
+**Rank 18 of 383 eligible companies in 2026-12.** Total score 67/100. Market cap $228.8M at $6.89 (close 2026-12-02). Average daily trading $2.8M. P/E 50.6x. Upside if things go right: **272% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -15,25 +15,25 @@ Nasdaq · Computer Peripheral Equipment, NEC (SIC 3577) · HQ AVENTURA, FL · No
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
 | Moat | Return on invested capital, 5-yr median | 62% | 95 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 17% | 84 | Durability through bad years |
+| Moat | Return on invested capital, worst of last 5 yrs | 17% | 85 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 100% | 99 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 40.05 | 1 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +30.7 pts | 95 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 3 | 12 | Buffett wanted none |
+| Earnings power | Loss years in the last 10 | 3 | 13 | Buffett wanted none |
 | Earnings power | Free cash flow / net income, 5 yrs | 36% | 7 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 35% | 31 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 124% | 100 |  |
-| Growth | Earnings per share growth, 5-yr annual rate | 19% | 68 | Smoothed with three-year averages |
+| Growth | Earnings per share growth, 5-yr annual rate | 19% | 67 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 32% | 94 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | -1% | 24 | EPS gained per dollar kept rather than paid out |
+| Growth | Return on retained earnings, 5 yrs | -1% | 23 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
-| Balance sheet | Operating income / interest | 2.1x | 5 | 100x means no meaningful interest |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
+| Balance sheet | Operating income / interest | 2.1x | 6 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 2.1x | 54 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | 16% | 8 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 100% | 98 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 100% | 98 |  |
-| Price | Upside if things go right, per year | 205% | 100 | See the note at the end |
+| Price | Upside if things go right, per year | 272% | 100 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -43,7 +43,7 @@ Nasdaq · Computer Peripheral Equipment, NEC (SIC 3577) · HQ AVENTURA, FL · No
 | 2017-12-31 | 35.0 | -45.4 | -45.3 | -44.0 | -130% | n/a | -1.55 | 29.2 | 0.0 | 46.5 | 9.7 |
 | 2018-12-31 | 111.0 | 53.1 | 54.3 | 69.8 | 48% | n/a | 1.73 | 31.4 | 0.0 | 124.9 | 99.7 |
 | 2019-12-31 | 36.0 | -21.5 | -20.0 | -34.2 | -60% | n/a | -0.64 | 31.5 | 0.0 | 89.5 | 83.8 |
-| 2020-12-31 | 30.5 | 2.2 | 5.4 | -0.0 | 7% | 39% | 0.19 | 28.5 | 0.0 | 59.5 | 64.0 |
+| 2020-12-31 | 30.5 | 2.2 | 5.4 | n/a | 7% | 39% | 0.19 | 28.5 | 0.0 | 59.5 | 64.0 |
 | 2021-12-31 | 35.1 | 17.8 | 12.5 | 17.1 | 51% | 416% | 0.39 | 31.8 | 0.0 | 137.9 | 141.3 |
 | 2022-12-31 | 38.5 | 24.4 | 30.7 | 40.1 | 63% | 242% | 0.92 | 33.5 | 0.0 | 149.7 | 157.7 |
 | 2023-12-31 | 33.9 | 17.9 | 34.0 | 20.6 | 53% | 62% | 1.04 | 32.5 | 0.0 | 160.4 | 183.1 |
@@ -64,6 +64,12 @@ Nasdaq · Computer Peripheral Equipment, NEC (SIC 3577) · HQ AVENTURA, FL · No
 
 - Late filing notices in the last two years: NT 10-K, NT 10-Q
 - Said past financials can't be relied on in the last three years (8-K item 4.02)
+
+## Data corrections
+
+Some SEC values looked mis-scaled (a filing entered thousands or millions as dollars). The screener corrected or ignored them; check these years against the 10-K:
+
+- 2020: ocf 22,000 looked mis-scaled; treated as missing
 
 ## Business, from the latest 10-K
 
@@ -295,4 +301,4 @@ Source: 10-K filed 2026-07-24: https://www.sec.gov/Archives/edgar/data/1058811/0
 
 ## How the upside figure is built
 
-Owner earnings of $185.5M blend recent free cash flow ($20.5M) with earning power at the ten-year typical cash margin ($350.4M). They grow 25% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-209.5M. This is a scenario, not a forecast.
+Owner earnings of $339.2M blend recent free cash flow ($20.5M) with earning power at the ten-year typical cash margin ($657.9M). They grow 25% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-209.5M. This is a scenario, not a forecast.

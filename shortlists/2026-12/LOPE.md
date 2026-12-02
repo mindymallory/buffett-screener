@@ -2,13 +2,13 @@
 
 Nasdaq · Services-Educational Services (SIC 8200) · HQ PHOENIX, AZ · Large accelerated filer
 
-**Rank 10 of 380 eligible companies in 2026-12.** Total score 69/100. Market cap $2,819.7M at $110.53 (close 2026-12-02). Average daily trading $50.2M. P/E 13043.8x. Upside if things go right: **23% a year**.
+**Rank 17 of 383 eligible companies in 2026-12.** Total score 67/100. Market cap $2,820.1M at $110.54 (close 2026-12-02). Average daily trading $50.2M. P/E 13.0x. Upside if things go right: **23% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 84 | 79 | 36 | 80 | 69 | 69 |
+| 84 | 64 | 36 | 80 | 69 | 67 |
 
 ## Key metrics
 
@@ -20,16 +20,16 @@ Nasdaq · Services-Educational Services (SIC 8200) · HQ PHOENIX, AZ · Large ac
 | Moat | Operating-margin variability, 10 yrs | 0.12 | 95 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | -8.1 pts | 7 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 200% | 92 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 106% | 48 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 69 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 6% | 40 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 7% | 42 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | -4% | 8 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 7% | 38 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.6x | 68 |  |
+| Balance sheet | Current assets / current liabilities | 2.6x | 69 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -41% | 99 | Negative means buybacks |
 | Price | Owner earnings / enterprise value | 9% | 69 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 10% | 72 |  |
@@ -44,17 +44,17 @@ Nasdaq · Services-Educational Services (SIC 8200) · HQ PHOENIX, AZ · Large ac
 | 2018-12-31 | 845.5 | 258.1 | 229.0 | 104.6 | 31% | 18% | 4.73 | 48.4 | 59.9 | 120.3 | 1,213.6 |
 | 2019-12-31 | 778.6 | 265.1 | 259.2 | 284.0 | 34% | 14% | 5.37 | 48.3 | 140.9 | 122.3 | 1,443.4 |
 | 2020-12-31 | 844.1 | 277.4 | 257.2 | 279.4 | 33% | 15% | 5.45 | 47.2 | 107.8 | 245.8 | 1,574.3 |
-| 2021-12-31 | 896.6 | 282.2 | 0.3 | 284.2 | 31% | 50% | 5.92 | 44.0 | 0.0 | 600.9 | 1,045.0 |
-| 2022-12-31 | 911.3 | 237.5 | 0.2 | 185.6 | 26% | 41% | 5.73 | 32.2 | 0.0 | 181.7 | 637.6 |
-| 2023-12-31 | 960.9 | 249.3 | 0.2 | 199.1 | 26% | 42% | 6.80 | 30.1 | 0.0 | 244.5 | 718.0 |
-| 2024-12-31 | 1,033.0 | 275.4 | 0.2 | 252.7 | 27% | 47% | 7.73 | 29.3 | 0.0 | 324.6 | 783.9 |
-| 2025-12-31 | 1,106.1 | 265.9 | 0.2 | 238.6 | 24% | 47% | 7.71 | 28.0 | 0.0 | 300.1 | 746.9 |
+| 2021-12-31 | 896.6 | 282.2 | 260.3 | 284.2 | 31% | 50% | 5.92 | 44.0 | 0.0 | 600.9 | 1,045.0 |
+| 2022-12-31 | 911.3 | 237.5 | 184.7 | 185.6 | 26% | 41% | 5.73 | 32.2 | 0.0 | 181.7 | 637.6 |
+| 2023-12-31 | 960.9 | 249.3 | 205.0 | 199.1 | 26% | 42% | 6.80 | 30.1 | 0.0 | 244.5 | 718.0 |
+| 2024-12-31 | 1,033.0 | 275.4 | 226.2 | 252.7 | 27% | 47% | 7.73 | 29.3 | 0.0 | 324.6 | 783.9 |
+| 2025-12-31 | 1,106.1 | 265.9 | 216.2 | 238.6 | 24% | 47% | 7.71 | 28.0 | 0.0 | 300.1 | 746.9 |
 
 ## Most recent figures
 
 - Revenue: $1,148.3M (twelve months to 2026-09-30)
 - Operating income: $313.2M (twelve months to 2026-09-30)
-- Net income: $35.0M (twelve months to 2026-09-30)
+- Net income: $250.9M (twelve months to 2026-09-30)
 - Operating cash flow: $302.1M (twelve months to 2026-09-30)
 - Capital spending: $37.2M (twelve months to 2026-09-30)
 - Balance sheet as of 2026-09-30: cash and short-term investments $162.1M, debt $0.0M, equity $639.4M.

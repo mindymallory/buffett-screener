@@ -2,7 +2,7 @@
 
 NYSE · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ ATHENS · Large accelerated filer
 
-**Rank 7 of 380 eligible companies in 2026-12.** Total score 70/100. Market cap $2,657.5M at $145.50 (close 2026-12-02). Average daily trading $24.9M. P/E 5.4x. Upside if things go right: **94% a year**.
+**Rank 7 of 383 eligible companies in 2026-12.** Total score 70/100. Market cap $2,666.9M at $146.01 (close 2026-12-02). Average daily trading $24.9M. P/E 5.4x. Upside if things go right: **94% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
@@ -17,15 +17,15 @@ NYSE · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ ATHENS · L
 | Moat | Return on invested capital, 5-yr median | 12% | 42 | After-tax operating profit per dollar of capital |
 | Moat | Return on invested capital, worst of last 5 yrs | 9% | 62 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.92 | 25 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin variability, 10 yrs | 0.92 | 24 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +6.5 pts | 72 | Widening margins suggest pricing power |
 | Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 101% | 43 | Are the earnings real cash? |
+| Earnings power | Free cash flow / net income, 5 yrs | 101% | 44 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 0% | 96 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 18% | 86 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 48% | 93 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 36% | 95 | Buffett's own yardstick |
-| Growth | Return on retained earnings, 5 yrs | 14% | 51 | EPS gained per dollar kept rather than paid out |
+| Growth | Return on retained earnings, 5 yrs | 14% | 50 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.3x | 49 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
@@ -52,10 +52,7 @@ NYSE · Deep Sea Foreign Transportation of  Freight (SIC 4412) · HQ ATHENS · L
 
 ## Most recent figures
 
-- Revenue: $1,042.5M (fiscal year to 2025-12-31)
-- Operating income: $498.8M (fiscal year to 2025-12-31)
-- Net income: $494.6M (fiscal year to 2025-12-31)
-- Operating cash flow: $644.8M (fiscal year to 2025-12-31)
+- Trailing-twelve-month figures unavailable.
 - Balance sheet as of 2025-12-31: cash and short-term investments $1,157.5M, debt $1,155.1M, equity $3,795.6M.
 - Shares outstanding used for market cap: 18M.
 

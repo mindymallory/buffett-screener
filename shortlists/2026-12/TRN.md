@@ -2,13 +2,13 @@
 
 NYSE · Railroad Equipment (SIC 3743) · HQ DALLAS, TX · Large accelerated filer
 
-**Rank 3 of 380 eligible companies in 2026-12.** Total score 72/100. Market cap $2,462.5M at $31.50 (close 2026-12-02). Average daily trading $21.6M. P/E 8.9x. Upside if things go right: **36% a year**.
+**Rank 3 of 383 eligible companies in 2026-12.** Total score 72/100. Market cap $2,442.5M at $31.24 (close 2026-12-02). Average daily trading $21.6M. P/E 8.8x. Upside if things go right: **37% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 65 | 66 | 64 | 80 | 84 | 72 |
+| 65 | 67 | 64 | 80 | 85 | 72 |
 
 ## Key metrics
 
@@ -19,21 +19,21 @@ NYSE · Railroad Equipment (SIC 3743) · HQ DALLAS, TX · Large accelerated file
 | Moat | Gross margin, 5-yr median | 22% | 17 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.72 | 31 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +20.2 pts | 92 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 199% | 84 | Are the earnings real cash? |
+| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
+| Earnings power | Free cash flow / net income, 5 yrs | 199% | 85 | Are the earnings real cash? |
 | Earnings power | Capital spending / operating cash flow, 5 yrs | 11% | 77 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 4% | 32 |  |
+| Growth | Revenue growth, 5-yr annual rate | 4% | 31 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 47% | 92 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | -3% | 11 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 130% | 94 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
-| Balance sheet | Debt / equity | 0.0x | 84 |  |
+| Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | n/a | n/a |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -28% | 96 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 15% | 84 | Cash yield on the whole business |
+| Price | Owner earnings / enterprise value | 15% | 85 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 28% | 93 |  |
-| Price | Upside if things go right, per year | 36% | 80 | See the note at the end |
+| Price | Upside if things go right, per year | 37% | 80 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
@@ -54,7 +54,7 @@ NYSE · Railroad Equipment (SIC 3743) · HQ DALLAS, TX · Large accelerated file
 
 - Revenue: $2,123.4M (twelve months to 2026-09-30)
 - Operating income: $731.9M (twelve months to 2026-09-30)
-- Net income: $350.9M (twelve months to 2026-09-30)
+- Net income: $326.7M (twelve months to 2026-09-30)
 - Operating cash flow: $410.4M (twelve months to 2026-09-30)
 - Capital spending: $53.5M (twelve months to 2026-09-30)
 - Balance sheet as of 2026-09-30: cash and short-term investments $158.3M, debt $0.0M, equity $1,128.3M.
