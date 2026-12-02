@@ -2,27 +2,27 @@
 
 NYSE · Services-Personal Services (SIC 7200) · HQ SAN FRANCISCO, CA · Large accelerated filer
 
-**Rank 2 of 383 eligible companies in 2026-12.** Total score 73/100. Market cap $1,066.6M at $19.57 (close 2026-12-02). Average daily trading $26.2M. P/E 7.3x. Upside if things go right: **91% a year**.
+**Rank 24 of 372 eligible companies in 2026-12.** Total score 65/100. Market cap $1,064.8M at $19.54 (close 2026-12-02). Average daily trading $26.2M. P/E 7.3x. Upside if things go right: **51% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 66 | 62 | 70 | 68 | 94 | 73 |
+| 47 | 47 | 70 | 68 | 87 | 65 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 20% | 71 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 9% | 62 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 8% | 34 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 3% | 30 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | 92% | 97 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 1.21 | 18 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +12.1 pts | 85 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 2 | 22 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 200% | 93 | Are the earnings real cash? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 72 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 11% | 68 |  |
+| Moat | Operating-margin change vs 5 yrs ago | +12.1 pts | 86 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 2 | 21 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 93% | 50 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 71 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 11% | 69 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 44% | 91 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | -1% | 13 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 39% | 79 | EPS gained per dollar kept rather than paid out |
@@ -30,25 +30,25 @@ NYSE · Services-Personal Services (SIC 7200) · HQ SAN FRANCISCO, CA · Large a
 | Balance sheet | Debt / equity | 0.1x | 61 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 1.8x | 39 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -11% | 74 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 27% | 94 | Cash yield on the whole business |
+| Balance sheet | Change in diluted shares, 5 yrs | -11% | 73 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 11% | 78 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 18% | 89 |  |
-| Price | Upside if things go right, per year | 91% | 97 | See the note at the end |
+| Price | Upside if things go right, per year | 51% | 91 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
-| Fiscal year end | Revenue | Operating income | Net income | Free cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
+| Fiscal year end | Revenue | Operating income | Net income | Owner cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2016-12-31 | 716.1 | -2.0 | -1.7 | 103.9 | -0% | -0% | -0.02 | 77.2 | 17.6 | 479.5 | 816.1 |
-| 2017-12-31 | 850.8 | 179.6 | 153.0 | 137.4 | 21% | 49% | 1.76 | 87.2 | 0.0 | 821.2 | 1,108.7 |
-| 2018-12-31 | 942.8 | 25.9 | 55.4 | 115.2 | 3% | 6% | 0.62 | 88.7 | 0.0 | 755.9 | 1,075.5 |
-| 2019-12-31 | 1,014.2 | 35.5 | 40.9 | 167.3 | 4% | 8% | 0.52 | 78.0 | 0.0 | 412.3 | 755.0 |
-| 2020-12-31 | 872.9 | -38.8 | -19.4 | 144.7 | -4% | -12% | -0.27 | 73.0 | 0.0 | 595.9 | 854.5 |
-| 2021-12-31 | 1,031.8 | 31.5 | 39.7 | 184.4 | 3% | 9% | 0.50 | 78.6 | 0.0 | 479.8 | 751.3 |
-| 2022-12-31 | 1,193.5 | 58.4 | 36.3 | 160.3 | 5% | 15% | 0.50 | 73.4 | 0.0 | 400.6 | 710.3 |
-| 2023-12-31 | 1,337.1 | 79.0 | 99.2 | 279.4 | 6% | 20% | 1.35 | 73.6 | 0.0 | 441.4 | 749.5 |
-| 2024-12-31 | 1,412.1 | 151.0 | 132.8 | 248.5 | 11% | 28% | 1.88 | 70.6 | 0.0 | 317.9 | 744.0 |
-| 2025-12-31 | 1,465.0 | 184.5 | 145.6 | 323.7 | 13% | 37% | 2.24 | 65.1 | 0.0 | 319.4 | 710.9 |
+| 2016-12-31 | 716.1 | -2.0 | -1.7 | 17.6 | -0% | -0% | -0.02 | 77.2 | 17.6 | 479.5 | 816.1 |
+| 2017-12-31 | 850.8 | 179.6 | 153.0 | 37.0 | 21% | 13% | 1.76 | 87.2 | 0.0 | 821.2 | 1,108.7 |
+| 2018-12-31 | 942.8 | 25.9 | 55.4 | 0.8 | 3% | 2% | 0.62 | 88.7 | 0.0 | 755.9 | 1,075.5 |
+| 2019-12-31 | 1,014.2 | 35.5 | 40.9 | 45.7 | 4% | 4% | 0.52 | 78.0 | 0.0 | 412.3 | 755.0 |
+| 2020-12-31 | 872.9 | -38.8 | -19.4 | 20.1 | -4% | -4% | -0.27 | 73.0 | 0.0 | 595.9 | 854.5 |
+| 2021-12-31 | 1,031.8 | 31.5 | 39.7 | 32.7 | 3% | 3% | 0.50 | 78.6 | 0.0 | 479.8 | 751.3 |
+| 2022-12-31 | 1,193.5 | 58.4 | 36.3 | 4.2 | 5% | 6% | 0.50 | 73.4 | 0.0 | 400.6 | 710.3 |
+| 2023-12-31 | 1,337.1 | 79.0 | 99.2 | 106.0 | 6% | 8% | 1.35 | 73.6 | 0.0 | 441.4 | 749.5 |
+| 2024-12-31 | 1,412.1 | 151.0 | 132.8 | 90.3 | 11% | 16% | 1.88 | 70.6 | 0.0 | 317.9 | 744.0 |
+| 2025-12-31 | 1,465.0 | 184.5 | 145.6 | 189.7 | 13% | 21% | 2.24 | 65.1 | 0.0 | 319.4 | 710.9 |
 
 ## Most recent figures
 
@@ -130,4 +130,4 @@ Source: 10-K filed 2026-02-27: https://www.sec.gov/Archives/edgar/data/1345016/0
 
 ## How the upside figure is built
 
-Owner earnings of $273.0M blend recent free cash flow ($303.8M) with earning power at the ten-year typical cash margin ($242.2M). They grow 16% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-44.8M. This is a scenario, not a forecast.
+Owner earnings of $107.1M blend recent owner cash flow, meaning operating cash flow less capital spending and stock-based pay ($159.2M), with earning power at the ten-year typical cash margin ($55.1M). They grow 25% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-44.8M. This is a scenario, not a forecast.

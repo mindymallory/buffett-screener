@@ -2,27 +2,27 @@
 
 NYSE · Railroad Equipment (SIC 3743) · HQ DALLAS, TX · Large accelerated filer
 
-**Rank 3 of 383 eligible companies in 2026-12.** Total score 72/100. Market cap $2,442.5M at $31.24 (close 2026-12-02). Average daily trading $21.6M. P/E 8.8x. Upside if things go right: **37% a year**.
+**Rank 2 of 372 eligible companies in 2026-12.** Total score 74/100. Market cap $2,439.4M at $31.20 (close 2026-12-02). Average daily trading $21.6M. P/E 8.8x. Upside if things go right: **34% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 65 | 67 | 64 | 80 | 85 | 72 |
+| 69 | 67 | 64 | 81 | 86 | 74 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 35% | 88 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 24% | 89 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 22% | 17 | Pricing power |
+| Moat | Return on capital, 5-yr median | 32% | 97 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 20% | 94 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 22% | 16 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.72 | 31 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +20.2 pts | 92 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 199% | 85 | Are the earnings real cash? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 11% | 77 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 4% | 31 |  |
+| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 186% | 86 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 11% | 76 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 4% | 32 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 47% | 92 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | -3% | 11 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 130% | 94 | EPS gained per dollar kept rather than paid out |
@@ -31,24 +31,24 @@ NYSE · Railroad Equipment (SIC 3743) · HQ DALLAS, TX · Large accelerated file
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | n/a | n/a |  |
 | Balance sheet | Change in diluted shares, 5 yrs | -28% | 96 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 15% | 85 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 28% | 93 |  |
-| Price | Upside if things go right, per year | 37% | 80 | See the note at the end |
+| Price | Owner earnings / enterprise value | 14% | 86 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 28% | 94 |  |
+| Price | Upside if things go right, per year | 34% | 82 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
-| Fiscal year end | Revenue | Operating income | Net income | Free cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
+| Fiscal year end | Revenue | Operating income | Net income | Owner cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2016-12-31 | 4,588.3 | 478.9 | 343.6 | 1,040.7 | 10% | 12% | 2.25 | 148.6 | 0.0 | 741.6 | 3,918.5 |
-| 2017-12-31 | 3,662.8 | 368.3 | 702.5 | 739.6 | 10% | 8% | 4.52 | 152.0 | 0.0 | 778.6 | 4,501.1 |
-| 2018-12-31 | 2,509.1 | 315.1 | 159.3 | 341.8 | 13% | 12% | 1.07 | 146.4 | 0.0 | 179.2 | 2,210.8 |
-| 2019-12-31 | 2,752.4 | 396.8 | 137.6 | 305.6 | 14% | 17% | 1.07 | 127.3 | 0.0 | 166.2 | 2,030.1 |
-| 2020-12-31 | 1,749.7 | -154.6 | -147.3 | 555.8 | -9% | -8% | -1.27 | 115.9 | 0.0 | 132.0 | 1,738.8 |
-| 2021-12-31 | 1,516.0 | 256.8 | 181.8 | 588.2 | 17% | 24% | 1.75 | 103.8 | 0.0 | 167.3 | 1,029.8 |
-| 2022-12-31 | 1,977.3 | 334.0 | 72.9 | -50.8 | 17% | 28% | 0.71 | 84.2 | 0.0 | 79.6 | 1,012.4 |
-| 2023-12-31 | 2,983.3 | 417.0 | 126.6 | 254.3 | 14% | 35% | 1.27 | 83.4 | 0.0 | 105.7 | 1,037.1 |
-| 2024-12-31 | 3,079.2 | 491.5 | 157.1 | 520.0 | 16% | 47% | 1.64 | 84.2 | 0.0 | 228.2 | 1,058.9 |
-| 2025-12-31 | 2,156.9 | 649.2 | 277.3 | 314.1 | 30% | 59% | 3.05 | 82.9 | 0.0 | 201.3 | 1,077.2 |
+| 2016-12-31 | 4,588.3 | 478.9 | 343.6 | 1,009.8 | 10% | 10% | 2.25 | 148.6 | 0.0 | 741.6 | 3,918.5 |
+| 2017-12-31 | 3,662.8 | 368.3 | 702.5 | 717.5 | 10% | 6% | 4.52 | 152.0 | 0.0 | 778.6 | 4,501.1 |
+| 2018-12-31 | 2,509.1 | 315.1 | 159.3 | 312.6 | 13% | 11% | 1.07 | 146.4 | 0.0 | 179.2 | 2,210.8 |
+| 2019-12-31 | 2,752.4 | 396.8 | 137.6 | 277.8 | 14% | 15% | 1.07 | 127.3 | 0.0 | 166.2 | 2,030.1 |
+| 2020-12-31 | 1,749.7 | -154.6 | -147.3 | 530.4 | -9% | -7% | -1.27 | 115.9 | 0.0 | 132.0 | 1,738.8 |
+| 2021-12-31 | 1,516.0 | 256.8 | 181.8 | 567.5 | 17% | 20% | 1.75 | 103.8 | 0.0 | 167.3 | 1,029.8 |
+| 2022-12-31 | 1,977.3 | 334.0 | 72.9 | -73.3 | 17% | 26% | 0.71 | 84.2 | 0.0 | 79.6 | 1,012.4 |
+| 2023-12-31 | 2,983.3 | 417.0 | 126.6 | 231.6 | 14% | 32% | 1.27 | 83.4 | 0.0 | 105.7 | 1,037.1 |
+| 2024-12-31 | 3,079.2 | 491.5 | 157.1 | 496.4 | 16% | 37% | 1.64 | 84.2 | 0.0 | 228.2 | 1,058.9 |
+| 2025-12-31 | 2,156.9 | 649.2 | 277.3 | 291.2 | 30% | 48% | 3.05 | 82.9 | 0.0 | 201.3 | 1,077.2 |
 
 ## Most recent figures
 
@@ -179,4 +179,4 @@ Source: 10-K filed 2026-02-19: https://www.sec.gov/Archives/edgar/data/99780/000
 
 ## How the upside figure is built
 
-Owner earnings of $338.8M blend recent free cash flow ($338.4M) with earning power at the ten-year typical cash margin ($339.2M). They grow 0% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-158.3M. This is a scenario, not a forecast.
+Owner earnings of $317.5M blend recent owner cash flow, meaning operating cash flow less capital spending and stock-based pay ($315.5M), with earning power at the ten-year typical cash margin ($319.5M). They grow 0% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-158.3M. This is a scenario, not a forecast.

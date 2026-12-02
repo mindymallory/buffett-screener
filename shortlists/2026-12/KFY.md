@@ -2,53 +2,53 @@
 
 NYSE · Services-Employment Agencies (SIC 7361) · HQ LOS ANGELES, CA · Large accelerated filer
 
-**Rank 14 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $3,913.8M at $71.74 (close 2026-12-02). Average daily trading $38.8M. P/E 13.9x. Upside if things go right: **24% a year**.
+**Rank 22 of 372 eligible companies in 2026-12.** Total score 66/100. Market cap $3,915.1M at $71.76 (close 2026-12-02). Average daily trading $38.8M. P/E 13.9x. Upside if things go right: **18% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 71 | 67 | 61 | 64 | 71 | 68 |
+| 65 | 66 | 62 | 64 | 70 | 66 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 21% | 73 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 13% | 75 | Durability through bad years |
+| Moat | Return on capital, 5-yr median | 12% | 64 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 8% | 64 | Durability through bad years |
 | Moat | Gross margin, 5-yr median | n/a | n/a | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 0.32 | 68 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +3.9 pts | 64 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 127% | 63 | Are the earnings real cash? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 17% | 62 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 10% | 63 |  |
+| Moat | Operating-margin variability, 10 yrs | 0.32 | 67 | Standard deviation over mean; lower is steadier |
+| Moat | Operating-margin change vs 5 yrs ago | +3.9 pts | 65 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 111% | 62 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 17% | 61 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 10% | 64 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 18% | 64 | Smoothed with three-year averages |
-| Growth | Book value per share growth, 5-yr annual rate | 10% | 57 | Buffett's own yardstick |
+| Growth | Book value per share growth, 5-yr annual rate | 10% | 58 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | 18% | 59 | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.2x | 56 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
 | Balance sheet | Current assets / current liabilities | 2.4x | 61 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -2% | 48 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 9% | 69 | Cash yield on the whole business |
-| Price | Operating income / enterprise value | 11% | 75 |  |
-| Price | Upside if things go right, per year | 24% | 70 | See the note at the end |
+| Balance sheet | Change in diluted shares, 5 yrs | -2% | 47 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 7% | 68 | Cash yield on the whole business |
+| Price | Operating income / enterprise value | 11% | 76 |  |
+| Price | Upside if things go right, per year | 18% | 69 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
-| Fiscal year end | Revenue | Operating income | Net income | Free cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
+| Fiscal year end | Revenue | Operating income | Net income | Owner cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2017-04-30 | 1,621.7 | 120.3 | 84.2 | 56.1 | 7% | 10% | 1.47 | 56.9 | 260.9 | 355.4 | 1,065.4 |
-| 2018-04-30 | 1,819.5 | 208.4 | 133.8 | 177.1 | 11% | 16% | 2.35 | 56.3 | 241.2 | 404.8 | 1,178.0 |
-| 2019-04-30 | 1,973.9 | 140.8 | 102.7 | 212.1 | 7% | 12% | 1.81 | 56.1 | 222.7 | 495.9 | 1,204.7 |
-| 2020-04-30 | 1,977.3 | 176.0 | 104.9 | 194.9 | 9% | 13% | 1.90 | 54.8 | 394.0 | 604.7 | 1,275.1 |
-| 2021-04-30 | 1,819.9 | 155.8 | 114.5 | 220.3 | 9% | 13% | 2.09 | 53.4 | 394.6 | 740.1 | 1,293.2 |
-| 2022-04-30 | 2,643.5 | 470.1 | 330.8 | 452.3 | 18% | 37% | 5.98 | 53.4 | 395.3 | 919.6 | 1,531.3 |
-| 2023-04-30 | 2,863.8 | 316.3 | 213.1 | 273.5 | 11% | 21% | 3.95 | 51.9 | 396.0 | 820.2 | 1,609.0 |
-| 2024-04-30 | 2,795.5 | 212.9 | 172.6 | 228.8 | 8% | 13% | 3.23 | 51.4 | 396.8 | 782.5 | 1,703.6 |
-| 2025-04-30 | 2,761.1 | 346.3 | 251.1 | 301.9 | 13% | 20% | 4.60 | 52.8 | 397.5 | 820.0 | 1,792.7 |
-| 2026-04-30 | 2,938.6 | 374.7 | 280.8 | 324.3 | 13% | 21% | 5.22 | 52.5 | 398.4 | 976.7 | 2,002.4 |
+| 2017-04-30 | 1,621.7 | 120.3 | 84.2 | 37.1 | 7% | 7% | 1.47 | 56.9 | 260.9 | 355.4 | 1,065.4 |
+| 2018-04-30 | 1,819.5 | 208.4 | 133.8 | 155.7 | 11% | 12% | 2.35 | 56.3 | 241.2 | 404.8 | 1,178.0 |
+| 2019-04-30 | 1,973.9 | 140.8 | 102.7 | 188.7 | 7% | 8% | 1.81 | 56.1 | 222.7 | 495.9 | 1,204.7 |
+| 2020-04-30 | 1,977.3 | 176.0 | 104.9 | 172.1 | 9% | 8% | 1.90 | 54.8 | 394.0 | 604.7 | 1,275.1 |
+| 2021-04-30 | 1,819.9 | 155.8 | 114.5 | 193.2 | 9% | 7% | 2.09 | 53.4 | 394.6 | 740.1 | 1,293.2 |
+| 2022-04-30 | 2,643.5 | 470.1 | 330.8 | 423.0 | 18% | 19% | 5.98 | 53.4 | 395.3 | 919.6 | 1,531.3 |
+| 2023-04-30 | 2,863.8 | 316.3 | 213.1 | 237.2 | 11% | 12% | 3.95 | 51.9 | 396.0 | 820.2 | 1,609.0 |
+| 2024-04-30 | 2,795.5 | 212.9 | 172.6 | 188.8 | 8% | 8% | 3.23 | 51.4 | 396.8 | 782.5 | 1,703.6 |
+| 2025-04-30 | 2,761.1 | 346.3 | 251.1 | 253.9 | 13% | 12% | 4.60 | 52.8 | 397.5 | 820.0 | 1,792.7 |
+| 2026-04-30 | 2,938.6 | 374.7 | 280.8 | 276.6 | 13% | 12% | 5.22 | 52.5 | 398.4 | 976.7 | 2,002.4 |
 
 ## Most recent figures
 
@@ -187,4 +187,4 @@ Source: 10-K filed 2026-06-26: https://www.sec.gov/Archives/edgar/data/56679/000
 
 ## How the upside figure is built
 
-Owner earnings of $303.7M blend recent free cash flow ($304.6M) with earning power at the ten-year typical cash margin ($302.7M). They grow 9% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-417.5M. This is a scenario, not a forecast.
+Owner earnings of $260.6M blend recent owner cash flow, meaning operating cash flow less capital spending and stock-based pay ($258.2M), with earning power at the ten-year typical cash margin ($263.0M). They grow 9% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-417.5M. This is a scenario, not a forecast.

@@ -2,53 +2,53 @@
 
 NYSE · Retail-Family Clothing Stores (SIC 5651) · HQ KEARNEY, NE · Large accelerated filer
 
-**Rank 10 of 383 eligible companies in 2026-12.** Total score 68/100. Market cap $2,151.7M at $41.77 (close 2026-12-02). Average daily trading $20.3M. P/E 10.3x. Upside if things go right: **29% a year**.
+**Rank 5 of 372 eligible companies in 2026-12.** Total score 70/100. Market cap $2,147.0M at $41.68 (close 2026-12-02). Average daily trading $20.3M. P/E 10.2x. Upside if things go right: **29% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 87 | 62 | 45 | 61 | 77 | 68 |
+| 87 | 66 | 46 | 61 | 80 | 70 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 100% | 98 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 100% | 99 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 49% | 70 | Pricing power |
+| Moat | Return on capital, 5-yr median | 52% | 99 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 45% | 99 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 49% | 71 | Pricing power |
 | Moat | Operating-margin variability, 10 yrs | 0.22 | 79 | Standard deviation over mean; lower is steadier |
-| Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 61 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 0 | 75 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 99% | 41 | Are the earnings real cash? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 69 | How much cash the business eats to grow |
-| Growth | Revenue growth, 5-yr annual rate | 8% | 51 |  |
+| Moat | Operating-margin change vs 5 yrs ago | +3.4 pts | 62 | Widening margins suggest pricing power |
+| Earnings power | Loss years in the last 10 | 0 | 74 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 99% | 55 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 13% | 68 | How much cash the business eats to grow |
+| Growth | Revenue growth, 5-yr annual rate | 8% | 52 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 13% | 54 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 1% | 16 | Buffett's own yardstick |
 | Growth | Return on retained earnings, 5 yrs | n/a | n/a | EPS gained per dollar kept rather than paid out |
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 2.1x | 52 |  |
+| Balance sheet | Current assets / current liabilities | 2.1x | 53 |  |
 | Balance sheet | Change in diluted shares, 5 yrs | 3% | 23 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 11% | 77 | Cash yield on the whole business |
+| Price | Owner earnings / enterprise value | 11% | 81 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 14% | 83 |  |
-| Price | Upside if things go right, per year | 29% | 74 | See the note at the end |
+| Price | Upside if things go right, per year | 29% | 78 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
-| Fiscal year end | Revenue | Operating income | Net income | Free cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
+| Fiscal year end | Revenue | Operating income | Net income | Owner cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2017-01-28 | 974.9 | 152.8 | 98.0 | 117.2 | 16% | 66% | 2.03 | 48.3 | 0.0 | 246.5 | 430.5 |
-| 2018-02-03 | 913.4 | 134.1 | 89.7 | 106.3 | 15% | 60% | 1.85 | 48.4 | 0.0 | 215.9 | 391.2 |
-| 2019-02-02 | 885.5 | 120.9 | 95.6 | 98.7 | 14% | 55% | 1.97 | 48.6 | 0.0 | 220.0 | 393.9 |
-| 2020-02-01 | 900.3 | 131.5 | 104.4 | 123.3 | 15% | 67% | 2.14 | 48.8 | 0.0 | 233.5 | 389.1 |
-| 2021-01-30 | 901.3 | 168.0 | 130.1 | 219.8 | 19% | 178% | 2.66 | 49.0 | 0.0 | 322.1 | 396.6 |
-| 2022-01-29 | 1,294.6 | 335.5 | 254.8 | 292.7 | 26% | 576% | 5.16 | 49.4 | 0.0 | 266.9 | 312.9 |
-| 2023-01-28 | 1,345.2 | 328.1 | 254.6 | 212.0 | 24% | 251% | 5.13 | 49.6 | 0.0 | 273.1 | 376.3 |
-| 2024-02-03 | 1,261.1 | 271.1 | 219.9 | 217.4 | 21% | 174% | 4.40 | 50.0 | 0.0 | 290.4 | 413.2 |
-| 2025-02-01 | 1,217.7 | 241.4 | 195.5 | 199.7 | 20% | 143% | 3.89 | 50.3 | 0.0 | 290.7 | 423.8 |
-| 2026-01-31 | 1,297.8 | 261.4 | 209.7 | 205.8 | 20% | 137% | 4.14 | 50.7 | 0.0 | 274.2 | 424.6 |
+| 2017-01-28 | 974.9 | 152.8 | 98.0 | 117.2 | 16% | 28% | 2.03 | 48.3 | 0.0 | 246.5 | 430.5 |
+| 2018-02-03 | 913.4 | 134.1 | 89.7 | 106.3 | 15% | 27% | 1.85 | 48.4 | 0.0 | 215.9 | 391.2 |
+| 2019-02-02 | 885.5 | 120.9 | 95.6 | 98.7 | 14% | 24% | 1.97 | 48.6 | 0.0 | 220.0 | 393.9 |
+| 2020-02-01 | 900.3 | 131.5 | 104.4 | 123.3 | 15% | 27% | 2.14 | 48.8 | 0.0 | 233.5 | 389.1 |
+| 2021-01-30 | 901.3 | 168.0 | 130.1 | 219.8 | 19% | 33% | 2.66 | 49.0 | 0.0 | 322.1 | 396.6 |
+| 2022-01-29 | 1,294.6 | 335.5 | 254.8 | 292.7 | 26% | 85% | 5.16 | 49.4 | 0.0 | 266.9 | 312.9 |
+| 2023-01-28 | 1,345.2 | 328.1 | 254.6 | 212.0 | 24% | 69% | 5.13 | 49.6 | 0.0 | 273.1 | 376.3 |
+| 2024-02-03 | 1,261.1 | 271.1 | 219.9 | 217.4 | 21% | 52% | 4.40 | 50.0 | 0.0 | 290.4 | 413.2 |
+| 2025-02-01 | 1,217.7 | 241.4 | 195.5 | 199.7 | 20% | 45% | 3.89 | 50.3 | 0.0 | 290.7 | 423.8 |
+| 2026-01-31 | 1,297.8 | 261.4 | 209.7 | 205.8 | 20% | 49% | 4.14 | 50.7 | 0.0 | 274.2 | 424.6 |
 
 ## Most recent figures
 
@@ -148,4 +148,4 @@ Source: 10-K filed 2026-04-01: https://www.sec.gov/Archives/edgar/data/885245/00
 
 ## How the upside figure is built
 
-Owner earnings of $205.9M blend recent free cash flow ($206.7M) with earning power at the ten-year typical cash margin ($205.2M). They grow 5% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-287.2M. This is a scenario, not a forecast.
+Owner earnings of $205.9M blend recent owner cash flow, meaning operating cash flow less capital spending and stock-based pay ($206.7M), with earning power at the ten-year typical cash margin ($205.2M). They grow 5% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-287.2M. This is a scenario, not a forecast.

@@ -2,26 +2,26 @@
 
 Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGELAND, MS · Large accelerated filer
 
-**Rank 9 of 383 eligible companies in 2026-12.** Total score 69/100. Market cap $3,077.8M at $65.89 (close 2026-12-02). Average daily trading $76.7M. P/E 9.7x. Upside if things go right: **48% a year**.
+**Rank 6 of 372 eligible companies in 2026-12.** Total score 70/100. Market cap $3,082.4M at $65.99 (close 2026-12-02). Average daily trading $76.7M. P/E 9.7x. Upside if things go right: **47% a year**.
 
 ## Scores (percentiles among this month's eligible companies)
 
 | Moat | Earnings power | Growth | Balance sheet | Price | Total |
 |---|---|---|---|---|---|
-| 56 | 43 | 81 | 72 | 85 | 69 |
+| 56 | 47 | 81 | 71 | 87 | 70 |
 
 ## Key metrics
 
 | Pillar | Metric | Value | Percentile | Meaning |
 |---|---|---|---|---|
-| Moat | Return on invested capital, 5-yr median | 23% | 76 | After-tax operating profit per dollar of capital |
-| Moat | Return on invested capital, worst of last 5 yrs | 12% | 73 | Durability through bad years |
-| Moat | Gross margin, 5-yr median | 23% | 21 | Pricing power |
-| Moat | Operating-margin variability, 10 yrs | 1.52 | 14 | Standard deviation over mean; lower is steadier |
+| Moat | Return on capital, 5-yr median | 15% | 73 | After-tax operating profit per dollar of equity and debt |
+| Moat | Return on capital, worst of last 5 yrs | 10% | 79 | Durability through bad years |
+| Moat | Gross margin, 5-yr median | 23% | 20 | Pricing power |
+| Moat | Operating-margin variability, 10 yrs | 1.52 | 13 | Standard deviation over mean; lower is steadier |
 | Moat | Operating-margin change vs 5 yrs ago | +25.0 pts | 94 | Widening margins suggest pricing power |
-| Earnings power | Loss years in the last 10 | 1 | 39 | Buffett wanted none |
-| Earnings power | Free cash flow / net income, 5 yrs | 92% | 36 | Are the earnings real cash? |
-| Earnings power | Capital spending / operating cash flow, 5 yrs | 21% | 56 | How much cash the business eats to grow |
+| Earnings power | Loss years in the last 10 | 1 | 38 | Buffett wanted none |
+| Earnings power | Owner cash flow / net income, 5 yrs | 91% | 48 | Are the earnings real cash, after stock pay? |
+| Earnings power | Capital spending / operating cash flow, 5 yrs | 21% | 55 | How much cash the business eats to grow |
 | Growth | Revenue growth, 5-yr annual rate | 17% | 84 |  |
 | Growth | Earnings per share growth, 5-yr annual rate | 89% | 98 | Smoothed with three-year averages |
 | Growth | Book value per share growth, 5-yr annual rate | 22% | 86 | Buffett's own yardstick |
@@ -29,26 +29,26 @@ Nasdaq · Agricultural Prod-Livestock & Animal Specialties (SIC 200) · HQ RIDGE
 | Balance sheet | Net debt / owner earnings | none (net cash) | 78 | Years of owner earnings to repay debt |
 | Balance sheet | Debt / equity | 0.0x | 85 |  |
 | Balance sheet | Operating income / interest | 100.0x | 66 | 100x means no meaningful interest |
-| Balance sheet | Current assets / current liabilities | 7.7x | 95 |  |
-| Balance sheet | Change in diluted shares, 5 yrs | -2% | 49 | Negative means buybacks |
-| Price | Owner earnings / enterprise value | 14% | 83 | Cash yield on the whole business |
+| Balance sheet | Current assets / current liabilities | 7.7x | 94 |  |
+| Balance sheet | Change in diluted shares, 5 yrs | -2% | 48 | Negative means buybacks |
+| Price | Owner earnings / enterprise value | 14% | 86 | Cash yield on the whole business |
 | Price | Operating income / enterprise value | 15% | 85 |  |
-| Price | Upside if things go right, per year | 48% | 86 | See the note at the end |
+| Price | Upside if things go right, per year | 47% | 89 | See the note at the end |
 
 ## Ten-year record (fiscal years from SEC filings; $ millions except per share)
 
-| Fiscal year end | Revenue | Operating income | Net income | Free cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
+| Fiscal year end | Revenue | Operating income | Net income | Owner cash flow | Op margin | ROIC | EPS (diluted) | Diluted shares (M) | Debt | Cash | Equity |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2017-06-03 | 1,074.5 | -134.1 | -74.3 | -112.6 | -12% | -12% | -1.54 | 48.4 | 22.5 | 31.9 | 863.0 |
-| 2018-06-02 | 1,502.9 | 100.5 | 125.9 | 180.7 | 7% | 11% | 2.60 | 48.5 | 8.5 | 106.2 | 802.0 |
-| 2019-06-01 | 1,361.2 | 45.8 | 54.2 | 47.1 | 3% | 4% | 1.12 | 48.6 | 3.9 | 46.2 | 977.7 |
-| 2020-05-30 | 1,351.6 | 1.3 | 18.4 | -50.6 | 0% | 0% | 0.38 | 48.6 | 0.0 | 11.2 | 933.7 |
-| 2021-05-29 | 1,349.0 | -26.3 | 2.1 | -68.9 | -2% | -2% | 0.04 | 48.7 | 0.0 | 47.3 | 1,004.7 |
-| 2022-05-28 | 1,777.2 | 143.5 | 132.7 | 53.8 | 8% | 12% | 2.72 | 48.7 | 0.0 | 85.2 | 997.4 |
-| 2023-06-03 | 3,146.2 | 967.7 | 758.0 | 726.4 | 31% | 81% | 15.52 | 48.8 | 0.0 | 379.3 | 1,321.0 |
-| 2024-06-01 | 2,326.4 | 312.5 | 277.9 | 304.3 | 13% | 23% | 5.69 | 48.9 | 0.0 | 567.8 | 1,626.4 |
-| 2025-05-31 | 4,261.9 | 1,536.5 | 1,220.0 | 1,063.5 | 36% | 97% | 24.95 | 48.9 | 0.0 | 797.2 | 2,045.4 |
-| 2026-05-30 | 2,911.6 | 350.2 | 316.7 | 328.5 | 12% | 18% | 6.63 | 47.8 | 0.0 | 1,139.0 | 2,691.5 |
+| 2017-06-03 | 1,074.5 | -134.1 | -74.3 | -116.0 | -12% | -12% | -1.54 | 48.4 | 22.5 | 31.9 | 863.0 |
+| 2018-06-02 | 1,502.9 | 100.5 | 125.9 | 177.2 | 7% | 10% | 2.60 | 48.5 | 8.5 | 106.2 | 802.0 |
+| 2019-06-01 | 1,361.2 | 45.8 | 54.2 | 43.5 | 3% | 4% | 1.12 | 48.6 | 3.9 | 46.2 | 977.7 |
+| 2020-05-30 | 1,351.6 | 1.3 | 18.4 | -54.2 | 0% | 0% | 0.38 | 48.6 | 0.0 | 11.2 | 933.7 |
+| 2021-05-29 | 1,349.0 | -26.3 | 2.1 | -72.7 | -2% | -2% | 0.04 | 48.7 | 0.0 | 47.3 | 1,004.7 |
+| 2022-05-28 | 1,777.2 | 143.5 | 132.7 | 49.7 | 8% | 11% | 2.72 | 48.7 | 0.0 | 85.2 | 997.4 |
+| 2023-06-03 | 3,146.2 | 967.7 | 758.0 | 722.2 | 31% | 58% | 15.52 | 48.8 | 0.0 | 379.3 | 1,321.0 |
+| 2024-06-01 | 2,326.4 | 312.5 | 277.9 | 299.9 | 13% | 15% | 5.69 | 48.9 | 0.0 | 567.8 | 1,626.4 |
+| 2025-05-31 | 4,261.9 | 1,536.5 | 1,220.0 | 1,059.0 | 36% | 59% | 24.95 | 48.9 | 0.0 | 797.2 | 2,045.4 |
+| 2026-05-30 | 2,911.6 | 350.2 | 316.7 | 322.8 | 12% | 10% | 6.63 | 47.8 | 0.0 | 1,139.0 | 2,691.5 |
 
 ## Most recent figures
 
@@ -1887,4 +1887,4 @@ Source: 10-K filed 2026-07-22: https://www.sec.gov/Archives/edgar/data/16160/000
 
 ## How the upside figure is built
 
-Owner earnings of $330.8M blend recent free cash flow ($447.0M) with earning power at the ten-year typical cash margin ($214.6M). They grow 17% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-767.6M. This is a scenario, not a forecast.
+Owner earnings of $324.8M blend recent owner cash flow, meaning operating cash flow less capital spending and stock-based pay ($441.7M), with earning power at the ten-year typical cash margin ($207.9M). They grow 17% a year for 3 years (the company's own recent pace, capped at 25%). The business is then valued at 15x owner earnings, plus the cash generated along the way, less today's net debt of $-767.6M. This is a scenario, not a forecast.
