@@ -71,22 +71,24 @@ There is no historical backtest, on purpose. Free price data leaves out companie
 
 ## How it runs
 
-- **Laptop, every morning.** Task Scheduler runs `py -m screener.run_monthly`. It does real work only until the month's shortlist exists. If the laptop was asleep or on battery on the 1st, the run happens the next time the laptop is on. Logs are in `logs/`.
-- **Cloud, days 1 through 10 at 18:00 UTC** (1 PM Eastern in winter, 2 PM in summer). The "Buffett Screener Monthly" Claude routine judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+Nothing runs on your laptop.
 
-Manual commands, run from this folder:
+- **GitHub Actions, days 1 through 7 at 11:17 UTC.** The [Monthly data run](.github/workflows/monthly-data.yml) workflow screens the market, writes the shortlist and dossiers, updates the track record, and commits. It takes about half an hour. Runs after the first successful one each month stop within a minute. SEC downloads are cached between months. Each run's log is kept as an artifact for 30 days.
+- **Claude routine, days 1 through 10 at 18:00 UTC** (1 PM Eastern in winter, 2 PM in summer). "Buffett Screener Monthly" judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+
+To run it by hand, open the repo's **Actions** tab, choose **Monthly data run**, and click **Run workflow**. Tick "force" to redo a month, "dry run" to skip committing, or enter a "limit" to try a small sample. From a terminal:
 
 ```
-py -m screener.run_monthly --force                 # rerun this month
-py -m screener.run_monthly --limit 300 --no-git    # quick trial on a sample, no commit
-py -m pytest -q                                    # tests
+gh workflow run monthly-data.yml -f force=true          # redo this month on GitHub
+py -m screener.run_monthly --limit 300 --no-git          # local trial on a sample, no commit
+py -m pytest -q                                          # tests
 ```
 
 Change thresholds and weights in `config.toml`. No code edits are needed.
 
 ## Setup notes
 
-- The SEC requires a contact email on every request. Put one line in a file named `.env` in this folder, which git ignores: `SEC_USER_AGENT=Your Name you@example.com`.
+- The SEC requires a contact email on every request. On GitHub it comes from the repository secret `SEC_USER_AGENT`, set under Settings, then Secrets and variables, then Actions, in the form `Your Name you@example.com`. For local runs, set the same thing as a Windows user variable with `setx`, or in a git-ignored `.env` file.
 - Data sources are SEC EDGAR for financials and filings, Nasdaq Trader for listings, and Yahoo Finance for prices.
 
 ## Known limits
