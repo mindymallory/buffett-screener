@@ -44,8 +44,12 @@ def test_monthly_run_writes_every_output(tmp_path, monkeypatch):
     monkeypatch.setattr(sec, "company_facts", lambda cik, max_age_days=20: None)
     monkeypatch.setattr(sec, "business_excerpt", lambda s, cik, max_chars=12000: ("We make valves.", "10-K filed 2026-03-01"))
 
-    assert run_monthly.main(["--no-git", "--force"]) == 0
     month = pd.Timestamp.today().strftime("%Y-%m")
+    stale = tmp_path / "shortlists" / month / "OLD.md"           # left over from an earlier run this month
+    stale.parent.mkdir(parents=True)
+    stale.write_text("stale dossier", encoding="utf-8")
+    assert run_monthly.main(["--no-git", "--force"]) == 0
+    assert not stale.exists()
     sl = json.loads((tmp_path / "shortlists" / month / "shortlist.json").read_text(encoding="utf-8"))
     assert sl["universe_screened"] == 30 and 0 < len(sl["candidates"]) <= 25
     assert sl["passed_basic_gates"] >= sl["eligible"] >= len(sl["candidates"])

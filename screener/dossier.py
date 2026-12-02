@@ -207,6 +207,8 @@ def write_outputs(root: Path, month: str, screened: pd.DataFrame, scored: pd.Dat
 
     sl_dir = root / "shortlists" / month
     sl_dir.mkdir(parents=True, exist_ok=True)
+    for old in sl_dir.glob("*.md"):  # a rerun must not leave the previous run's dossiers behind
+        old.unlink()
     for ticker, text in dossiers.items():
         (sl_dir / f"{ticker}.md").write_text(text, encoding="utf-8")
     payload = {"month": month, **meta, "candidates": [shortlist_entry(r) for _, r in short.iterrows()]}

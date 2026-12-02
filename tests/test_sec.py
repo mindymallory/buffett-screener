@@ -156,6 +156,28 @@ def test_repair_uses_eps_times_shares_and_blanks_tiny_values():
     assert any("replaced by EPS" in n for n in out.loc[(1434588, 2025), "data_fixes"])
 
 
+def test_business_section_reads_20f_item_4():
+    body = "InMode designs radio-frequency aesthetic platforms sold to physicians. " * 40
+    text = ("Item 4. Information on the Company 25\nItem 4A. Unresolved Staff Comments 40\n"
+            f"PART I\nItem 4. Information on the Company\n{body}\nItem 4A. Unresolved Staff Comments\nNone.")
+    out = sec.business_section(text)
+    assert out.startswith("Item 4. Information on the Company") and "radio-frequency" in out
+    assert "Unresolved" not in out
+
+
+def test_june_fiscal_year_gets_its_own_year_end_balance_sheet(frames):
+    # Stride-like company: fiscal year ends June 30, so there is no December balance sheet yet.
+    g = "us-gaap"
+    frames[(g, "NetIncomeLoss", "CY2026")] = [row(7, 300e6, "2026-06-30", "2025-07-01")]
+    frames[(g, "Revenues", "CY2026")] = [row(7, 2.5e9, "2026-06-30", "2025-07-01")]
+    frames[(g, "Assets", "CY2026Q2I")] = [row(7, 2.0e9, "2026-06-30")]
+    frames[(g, "StockholdersEquity", "CY2026Q2I")] = [row(7, 1.4e9, "2026-06-30")]
+    frames[(g, "Assets", "CY2026Q3I")] = [row(7, 2.1e9, "2026-09-30")]
+    frames[(g, "StockholdersEquity", "CY2026Q3I")] = [row(7, 1.5e9, "2026-09-30")]
+    p = sec.annual_panel(2026, 2026, TODAY)
+    assert p.loc[(7, 2026), "assets"] == 2.0e9 and p.loc[(7, 2026), "equity"] == 1.4e9
+
+
 def test_ttm_ignores_values_from_non_periodic_filings():
     facts = {"facts": {"us-gaap": {"NetIncomeLoss": {"units": {"USD": [
         {"start": "2025-01-01", "end": "2025-12-31", "val": 201_000_000, "form": "10-K", "filed": "2026-02-19"},

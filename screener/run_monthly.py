@@ -179,13 +179,14 @@ def screen(cfg: dict, today: dt.date, limit: int | None = None) -> dict:
 def build_dossiers(res: dict, cfg: dict, month: str) -> dict[str, str]:
     out = {}
     tax = cfg["valuation"]["tax_rate"]
+    oldest = (dt.date.today() - dt.timedelta(days=460)).isoformat()  # older "recent" figures are worse than none
     for cik, r in res["short"].iterrows():
         cik = int(cik)
         facts = sec.company_facts(cik)
         ttm = {}
         for key, (field, unit) in TTM_FIELDS.items():
             t = sec.ttm(facts, sec.DURATION[field], unit) if facts else None
-            if t:
+            if t and t["end"] >= oldest:
                 ttm[key] = t
         sub = sec.submissions(cik) or {}
         try:

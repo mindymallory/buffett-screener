@@ -28,7 +28,11 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("tickers", nargs="+")
     ap.add_argument("--fields", default="net_income,revenue,operating_income,eps_diluted,shares_diluted")
     ap.add_argument("--years", type=int, default=6)
+    ap.add_argument("--debt", action="store_true",
+                    help="list every debt-like balance-sheet tag in the company's latest 10-K/20-F instead")
     args = ap.parse_args(argv)
+    if args.debt:
+        return show_debt_tags(args.tickers)
     load_env()
     today = dt.date.today()
     tick = load_sec_tickers().set_index("ticker")
@@ -59,6 +63,36 @@ def main(argv: list[str] | None = None) -> None:
                     print(f"-- 10-K facts  {field} <- {tag}")
                     for x in annual:
                         print(f"   {x['start']}..{x['end']} {x['val']:>18,.0f}  filed {x.get('filed')}  frame {x.get('frame', '')}")
+
+
+DEBT_LIKE = ("Debt", "Notes", "Borrowing", "LineOfCredit", "Loan", "Lease")
+FLOW_WORDS = ("Payments", "Proceeds", "Repayments", "Repayment", "Issuance", "Interest", "Expense", "Amortization")
+
+
+def show_debt_tags(tickers: list[str]) -> None:
+    """Debt-like instant values from each company's latest annual report, largest first."""
+    load_env()
+    tick = load_sec_tickers().set_index("ticker")
+    for t in (x.upper() for x in tickers):
+        if t not in tick.index:
+            print(f"{t}: not in the SEC ticker list")
+            continue
+        cik = int(tick.loc[t, "cik"])
+        gaap = (sec.company_facts(cik) or {}).get("facts", {}).get("us-gaap", {})
+        rows = []
+        for tag, body in gaap.items():
+            if not any(w in tag for w in DEBT_LIKE) or any(w in tag for w in FLOW_WORDS):
+                continue
+            vals = [x for x in body.get("units", {}).get("USD", [])
+                    if "start" not in x and x.get("form") in ("10-K", "20-F", "40-F")]
+            if vals:
+                last = max(vals, key=lambda x: (x["end"], x.get("filed", "")))
+                rows.append((last["end"], float(last["val"]), tag))
+        latest_end = max((r[0] for r in rows), default="")
+        print(f"\n===== {t}  CIK {cik}: debt-like tags at {latest_end} =====")
+        in_screen = {tag for tags in sec.INSTANT.values() for tag in tags}
+        for end, val, tag in sorted((r for r in rows if r[0] == latest_end), key=lambda r: -abs(r[1])):
+            print(f"   {val:>18,.0f}  {tag}{'   <- used by the screener' if tag in in_screen else ''}")
 
 
 if __name__ == "__main__":

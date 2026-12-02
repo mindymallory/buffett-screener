@@ -172,6 +172,14 @@ def total_debt(row: pd.Series | dict) -> float:
     return max(candidates)
 
 
+def _fy_quarter(fy_end: str | None) -> int | None:
+    """Calendar quarter (1-4) in which a fiscal year ends, from its end date."""
+    try:
+        return (int(str(fy_end)[5:7]) - 1) // 3 + 1
+    except (TypeError, ValueError):
+        return None
+
+
 def annual_panel(first_year: int, last_year: int, today: dt.date) -> pd.DataFrame:
     """One row per (cik, year): fiscal-year flows plus the balance sheet nearest that year's end."""
     records: dict[tuple, dict] = defaultdict(dict)
@@ -186,6 +194,28 @@ def annual_panel(first_year: int, last_year: int, today: dt.date) -> pd.DataFram
             for cik, (val, _end) in _collect(field, tags, "USD", f"CY{year}Q4I", today).items():
                 records[(cik, year)][field] = val
         log.info("SEC frames: %d done", year)
+    # A fiscal year that ends mid-year (Stride: June) has no December balance sheet yet for its
+    # latest year. Fill those rows from the quarter-end nearest the fiscal year end instead.
+    for year in range(max(first_year, last_year - 1), last_year + 1):
+        missing = {cik for (cik, y), rec in records.items() if y == year and "assets" not in rec}
+        if not missing:
+            continue
+        has_assets = {q: _collect("assets", INSTANT["assets"], "USD", f"CY{year}Q{q}I", today) for q in (3, 2, 1)}
+        choice: dict[int, int] = {}
+        for cik in missing:
+            pref = _fy_quarter(records[(cik, year)].get("fy_end"))
+            for q in ([pref] if pref in (1, 2, 3) else []) + [3, 2, 1]:
+                if cik in has_assets[q]:
+                    choice[cik] = q
+                    break
+        for q in (3, 2, 1):
+            take = {c for c, chosen in choice.items() if chosen == q}
+            if not take:
+                continue
+            for field, tags in INSTANT.items():
+                for cik, (val, _end) in _collect(field, tags, "USD", f"CY{year}Q{q}I", today).items():
+                    if cik in take:
+                        records[(cik, year)][field] = val
     df = pd.DataFrame.from_dict(records, orient="index")
     df.index = pd.MultiIndex.from_tuples(df.index, names=["cik", "year"])
     for col in list(DURATION) + list(INSTANT) + ["fy_end"]:
@@ -314,7 +344,7 @@ def red_flags(sub: dict, today: dt.date, spac_lookback_years: int = 6) -> list[s
 
 def latest_10k_url(sub: dict, cik: int) -> tuple[str, str] | None:
     f = _recent_filings(sub)
-    tenk = f[f["form"].isin(["10-K", "10-KT"])]
+    tenk = f[f["form"].isin(["10-K", "10-KT", "20-F", "40-F"])]  # 20-F/40-F: foreign filers' annual reports
     if tenk.empty:
         return None
     r = tenk.iloc[0]
@@ -398,21 +428,29 @@ def html_to_text(html: bytes) -> str:
 ITEM1 = re.compile(r"item\s*1\s*[\.:\-–—]?\s*business\b", re.I)
 ITEM1A = re.compile(r"item\s*1a\s*[\.:\-–—]?\s*risk\s+factors", re.I)
 ITEM2 = re.compile(r"item\s*2\s*[\.:\-–—]?\s*properties", re.I)
+# Foreign companies file a 20-F, where the business description is Item 4.
+ITEM4 = re.compile(r"item\s*4\s*[\.:\-–—]?\s*information\s+on\s+the\s+company", re.I)
+ITEM4A_5 = re.compile(r"item\s*(4a\s*[\.:\-–—]?\s*unresolved|5\s*[\.:\-–—]?\s*operating\s+and\s+financial)", re.I)
 
 
-def business_section(text: str, max_chars: int = 12000) -> str:
-    """The 10-K's Item 1 (Business), skipping the table of contents, trimmed to max_chars."""
-    starts = [m.start() for m in ITEM1.finditer(text)]
-    ends = sorted([m.start() for m in ITEM1A.finditer(text)] + [m.start() for m in ITEM2.finditer(text)])
+def _longest_section(text: str, start_re, end_res) -> tuple[int, int] | None:
+    starts = [m.start() for m in start_re.finditer(text)]
+    ends = sorted(m.start() for r in end_res for m in r.finditer(text))
     best = None
     for s in starts:
         e = next((x for x in ends if x > s), None)
         if e is not None and (best is None or e - s > best[1] - best[0]):
             best = (s, e)
     if best is None or best[1] - best[0] < 1500:
-        if not starts:
-            return ""
-        best = (starts[-1], starts[-1] + max_chars)
+        return (starts[-1], starts[-1] + 12000) if starts else None
+    return best
+
+
+def business_section(text: str, max_chars: int = 12000) -> str:
+    """The business description (10-K Item 1, or 20-F Item 4), skipping the table of contents."""
+    best = _longest_section(text, ITEM1, [ITEM1A, ITEM2]) or _longest_section(text, ITEM4, [ITEM4A_5])
+    if best is None:
+        return ""
     section = text[best[0]:best[1]].strip()
     if len(section) > max_chars:
         cut = section.rfind(". ", 0, max_chars)
@@ -424,7 +462,7 @@ def business_excerpt(sub: dict, cik: int, max_chars: int = 12000) -> tuple[str, 
     """(excerpt, source line) from the latest 10-K; empty excerpt if none could be read."""
     found = latest_10k_url(sub, cik)
     if not found:
-        return "", "No 10-K on file."
+        return "", "No 10-K or 20-F on file."
     url, filed = found
     cache = CACHE_DIR / "sec" / "tenk" / f"CIK{cik:010d}_{filed}.txt"
     if cache.exists():
@@ -432,8 +470,8 @@ def business_excerpt(sub: dict, cik: int, max_chars: int = 12000) -> tuple[str, 
     else:
         html = sec_bytes(url)
         if not html:
-            return "", f"10-K filed {filed} could not be downloaded: {url}"
+            return "", f"Annual report filed {filed} could not be downloaded: {url}"
         text = html_to_text(html)
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(text, encoding="utf-8")
-    return business_section(text, max_chars), f"10-K filed {filed}: {url}"
+    return business_section(text, max_chars), f"Annual report filed {filed}: {url}"
