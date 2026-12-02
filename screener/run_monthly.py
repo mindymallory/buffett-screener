@@ -124,7 +124,11 @@ def screen(cfg: dict, today: dt.date, limit: int | None = None) -> dict:
     # One ticker per company: the most traded class.
     uni = uni.sort_values("avg_dollar_volume_kusd", ascending=False, na_position="last").drop_duplicates("cik")
     uni["company"] = uni["security_name"].map(clean_name)
+    coverage = uni["price"].notna().mean()
     log.info("Prices for %d of %d companies (%.0fs)", uni["price"].notna().sum(), len(uni), time.time() - t0)
+    if coverage < cfg["universe"].get("min_price_coverage", 0.85):
+        raise RuntimeError(f"Yahoo returned prices for only {coverage:.0%} of companies (throttled?); "
+                           "the next scheduled run will retry.")
 
     panel = sec.annual_panel(today.year - 12, today.year, today)
     bs = sec.latest_balance_sheets(today)
