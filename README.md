@@ -72,7 +72,7 @@ There is no historical backtest, on purpose. Free price data leaves out companie
 ## How it runs
 
 - **Laptop, every morning.** Task Scheduler runs `py -m screener.run_monthly`. It does real work only until the month's shortlist exists. If the laptop was asleep or on battery on the 1st, the run happens the next time the laptop is on. Logs are in `logs/`.
-- **Cloud, days 1 through 10 at 1 PM Eastern.** The "Buffett Screener Monthly" Claude routine judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
+- **Cloud, days 1 through 10 at 18:00 UTC** (1 PM Eastern in winter, 2 PM in summer). The "Buffett Screener Monthly" Claude routine judges the shortlist once it appears, commits the report, and sends a push notification with the five tickers. If no shortlist has appeared by the 8th, it tells you that instead.
 
 Manual commands, run from this folder:
 
