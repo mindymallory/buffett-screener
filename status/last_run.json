@@ -1,0 +1,6 @@
+{
+ "month": "2026-12",
+ "ok": false,
+ "message": "HttpError: The SEC requires a contact email in the User-Agent header. Set the SEC_USER_AGENT environment variable, for example 'Jane Doe jane@example.com'.",
+ "finished_at": "2026-12-02T12:39:11"
+}
