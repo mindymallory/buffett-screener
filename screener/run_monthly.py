@@ -243,7 +243,8 @@ def main(argv: list[str] | None = None) -> int:
         write_status(True, month, summary, {"shortlisted": len(short)})
         log.info("Data run complete: %s", summary)
         if not args.no_git:
-            git("add", "results", "shortlists", "status/last_run.json", "picks", "docs")
+            outputs = [p for p in ("results", "shortlists", "status/last_run.json", "picks", "docs") if (ROOT / p).exists()]
+            git("add", *outputs)  # "picks" only exists once a month has been judged
             git("commit", "-q", "-m", f"Data run for {month}: {summary}")
             if subprocess.run(["git", "push", "-q"], cwd=ROOT, creationflags=NO_WINDOW).returncode != 0:
                 git("pull", "--rebase", "--autostash", "--quiet")
