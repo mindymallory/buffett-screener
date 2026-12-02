@@ -44,7 +44,10 @@ DURATION = {
             "DepreciationAmortizationAndAccretionNet", "Depreciation"],
     "ocf": ["NetCashProvidedByUsedInOperatingActivities",
             "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
-    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
+    # Oil and gas producers report drilling spending under their own tags; the largest figure is used.
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets",
+              "PaymentsToAcquireOilAndGasPropertyAndEquipment", "PaymentsToExploreAndDevelopOilAndGasProperties",
+              "PaymentsToAcquireOilAndGasProperty"],
     "sbc": ["ShareBasedCompensation", "AllocatedShareBasedCompensationExpense"],
     "dividends_paid": ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"],
     "buybacks": ["PaymentsForRepurchaseOfCommonStock"],
@@ -79,7 +82,7 @@ INSTANT = {
                    "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"],
 }
 UNITS = {"eps_diluted": "USD-per-shares", "shares_diluted": "shares"}
-TAKE_MAX = {"revenue"}  # totals and contract revenue can both be tagged; the larger is the total
+TAKE_MAX = {"revenue", "capex"}  # the larger is the total (or, for capex, the conservative choice)
 DEBT_FIELDS = ["lt_debt", "lt_debt_noncurrent", "debt_current", "lt_debt_current", "st_borrowings",
                "commercial_paper", "line_of_credit", "notes_payable", "convertible_debt", "debt_total"]
 

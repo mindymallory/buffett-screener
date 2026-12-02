@@ -156,6 +156,16 @@ def test_repair_uses_eps_times_shares_and_blanks_tiny_values():
     assert any("replaced by EPS" in n for n in out.loc[(1434588, 2025), "data_fixes"])
 
 
+def test_oil_and_gas_drilling_counts_as_capex(frames):
+    # An E&P reports a little corporate PP&E and its real drilling budget under an oil-and-gas tag.
+    g = "us-gaap"
+    frames[(g, "PaymentsToAcquirePropertyPlantAndEquipment", "CY2025")] = [row(821189, 40e6, "2025-12-31", "2025-01-01")]
+    frames[(g, "PaymentsToAcquireOilAndGasPropertyAndEquipment", "CY2025")] = [row(821189, 6.2e9, "2025-12-31", "2025-01-01")]
+    frames[(g, "Revenues", "CY2025")] = [row(821189, 23e9, "2025-12-31", "2025-01-01")]
+    p = sec.annual_panel(2025, 2025, TODAY)
+    assert p.loc[(821189, 2025), "capex"] == 6.2e9
+
+
 def test_total_debt_reads_single_line_totals():
     # Trinity tags only a combined total; LKQ tags debt including finance leases.
     assert sec.total_debt({"debt_total": 5_442_500_000.0}) == 5_442_500_000.0
